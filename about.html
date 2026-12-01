@@ -15,6 +15,7 @@
   <link  href="assets/style.css"    rel="stylesheet"/>
   <link  href="assets/css/main.css" rel="stylesheet"/>
   <script src="assets/js/pageLoader.js"></script>
+  <script src="assets/js/site.js" defer></script>
 
   <script>
     tailwind.config = {
@@ -417,6 +418,7 @@
               <h5 class="font-bold text-primary">3+</h5><p class="text-sm text-gray-600">Environmentalists</p>
             </div>
           </div>
+          <a href="#keystaff" class="inline-flex items-center mt-6 text-secondary font-semibold hover:underline"><i class="fas fa-id-badge mr-2"></i>Meet our key professional staff</a>
         </div>
       </div>
     </div>
@@ -470,6 +472,67 @@
   </div>
 </section>
 
+<!-- ===== Key professional staff (from assets/staff.json) ===== -->
+<section id="keystaff" class="py-16 bg-gray-50 dark:bg-gray-900"
+         x-data="{staff:[],error:false,yrs(v){return (!v||/^[≥>]\s*$/.test(v))?'—':v}}"
+         x-init="fetch('assets/staff.json').then(r=>{if(!r.ok)throw r;return r.json()}).then(d=>staff=d).catch(()=>error=true)">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-primary dark:text-blue-300 mb-4">Key Professional Staff</h2>
+      <div class="w-24 h-1 bg-secondary mx-auto mb-6"></div>
+      <p class="text-gray-700 dark:text-gray-300 max-w-3xl mx-auto">The permanent professionals behind our projects, with their qualifications and experience.</p>
+    </div>
+
+    <p x-show="error" class="text-center text-gray-600 dark:text-gray-400">The staff list could not be loaded. Please refresh the page.</p>
+
+    <!-- desktop table -->
+    <div x-show="staff.length" class="hidden md:block overflow-x-auto bg-white dark:bg-gray-800 rounded-lg shadow-md">
+      <table class="min-w-full text-sm text-left">
+        <thead class="bg-primary text-white">
+          <tr>
+            <th scope="col" class="px-4 py-3 font-semibold">#</th>
+            <th scope="col" class="px-4 py-3 font-semibold">Name</th>
+            <th scope="col" class="px-4 py-3 font-semibold">Position</th>
+            <th scope="col" class="px-4 py-3 font-semibold">Education</th>
+            <th scope="col" class="px-4 py-3 font-semibold whitespace-nowrap">Total experience</th>
+            <th scope="col" class="px-4 py-3 font-semibold whitespace-nowrap">In this position</th>
+            <th scope="col" class="px-4 py-3 font-semibold whitespace-nowrap">Years with HITCON</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200 dark:divide-gray-700">
+          <template x-for="(s,i) in staff" :key="s.name">
+            <tr class="hover:bg-gray-50 dark:hover:bg-gray-700/50">
+              <td class="px-4 py-3 text-gray-500 dark:text-gray-400" x-text="i+1"></td>
+              <th scope="row" class="px-4 py-3 font-semibold text-primary dark:text-blue-300 whitespace-nowrap" x-text="s.name"></th>
+              <td class="px-4 py-3 text-gray-700 dark:text-gray-200" x-text="s.profession"></td>
+              <td class="px-4 py-3 text-gray-700 dark:text-gray-200" x-text="s.education"></td>
+              <td class="px-4 py-3 text-gray-700 dark:text-gray-200" x-text="yrs(s.total_experience)"></td>
+              <td class="px-4 py-3 text-gray-700 dark:text-gray-200" x-text="yrs(s.position_experience)"></td>
+              <td class="px-4 py-3 text-gray-700 dark:text-gray-200" x-text="yrs(s.years_with_firm)"></td>
+            </tr>
+          </template>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- mobile cards -->
+    <div x-show="staff.length" class="md:hidden grid gap-4">
+      <template x-for="s in staff" :key="s.name">
+        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4">
+          <p class="font-bold text-primary dark:text-blue-300" x-text="s.name"></p>
+          <p class="text-secondary text-sm font-medium mb-2" x-text="s.profession"></p>
+          <p class="text-sm text-gray-700 dark:text-gray-300 mb-3" x-text="s.education"></p>
+          <dl class="grid grid-cols-3 gap-2 text-center">
+            <div class="bg-gray-50 dark:bg-gray-700 rounded p-2"><dt class="text-[10px] uppercase text-gray-500 dark:text-gray-400">Total</dt><dd class="text-sm font-semibold text-gray-800 dark:text-gray-100" x-text="yrs(s.total_experience)"></dd></div>
+            <div class="bg-gray-50 dark:bg-gray-700 rounded p-2"><dt class="text-[10px] uppercase text-gray-500 dark:text-gray-400">In position</dt><dd class="text-sm font-semibold text-gray-800 dark:text-gray-100" x-text="yrs(s.position_experience)"></dd></div>
+            <div class="bg-gray-50 dark:bg-gray-700 rounded p-2"><dt class="text-[10px] uppercase text-gray-500 dark:text-gray-400">With HITCON</dt><dd class="text-sm font-semibold text-gray-800 dark:text-gray-100" x-text="yrs(s.years_with_firm)"></dd></div>
+          </dl>
+        </div>
+      </template>
+    </div>
+  </div>
+</section>
+
 <!-- ============== Office Facilities ============== -->
 <section class="py-16 bg-gray-100">
   <div class="container mx-auto px-4">
@@ -517,7 +580,6 @@
   </div>
 </section>
 
-<!-- (Optional staff table section remains commented out) -->
 
 <!-- ===== Footer ===== -->
 <div hx-get="components/footer.html" hx-trigger="load"></div>
