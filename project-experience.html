@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Experience – Hitcon Engineering</title>
+
+  <!-- Frameworks -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/htmx.org@1.9.5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+  <link  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+
+  <!-- Your bundles -->
+  <link  href="assets/style.css"    rel="stylesheet"/>
+  <link  href="assets/css/main.css" rel="stylesheet"/>
+  <script src="assets/js/pageLoader.js"></script>
+  <script src="assets/js/theme.js"></script>
+
+  <!-- Tailwind colour palette -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary:   '#1a365d',
+            secondary: '#f97316',
+            dark:      '#0f172a',
+            light:     '#f8fafc'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Minimal nav-specific CSS -->
+  <style>
+    /* slide-in panel */
+    .mobile-menu{
+      position:fixed;top:0;left:0;height:100vh;width:85vw;max-width:320px;z-index:50;padding:1.5rem;
+      overflow-y:auto;background:#fff;box-shadow:2px 0 10px rgba(0,0,0,.1);
+      transform:translateX(-100%);transition:transform .3s ease-in-out;
+    }
+    .mobile-menu.open{transform:translateX(0)}
+    .dark .mobile-menu{background:#1e293b;box-shadow:2px 0 10px rgba(0,0,0,.3)}
+
+    .mobile-menu-overlay{
+      position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.5);backdrop-filter:blur(3px);
+      opacity:0;pointer-events:none;transition:opacity .3s;
+    }
+    .mobile-menu-overlay.open{opacity:1;pointer-events:auto}
+
+    /* nav links underline */
+    .nav-link{position:relative;transition:color .3s}
+    .nav-link:hover::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:2px;background:#f97316}
+
+    /* logo sizes */
+    .navbar-logo img{width:40px;height:40px}
+    @media(max-width:640px){.navbar-logo img{width:32px;height:32px}}
+  </style>
+</head>
+
+<body class="bg-gray-50 dark:bg-gray-900 min-h-screen flex flex-col">
+
+<!-- ══════════════════  TOP SOCIAL BAR + MAIN NAV  ══════════════════ -->
+<div x-data="navigationData()" x-init="init()">
+
+  <!-- Social bar -->
+  <div class="bg-primary dark:bg-blue-900 py-2">
+    <div class="container mx-auto px-4 flex justify-end">
+      <div class="flex space-x-4">
+        <a class="text-white hover:text-secondary transition-colors" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a class="text-white hover:text-secondary transition-colors" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a class="text-white hover:text-secondary transition-colors" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a class="text-white hover:text-secondary transition-colors" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky nav -->
+  <nav class="bg-white dark:bg-gray-800 shadow-lg sticky top-0 z-30">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-center h-16">
+        <!-- logo -->
+        <a href="index.html" class="flex items-center space-x-3 flex-shrink-0 navbar-logo">
+          <img src="/assets/logo.png" alt="HITCON Logo" class="rounded-full object-cover">
+          <div class="flex items-baseline space-x-1 leading-none logo-text">
+            <span class="font-bold text-primary dark:text-blue-300 text-base sm:text-lg">HITCON</span>
+            <span class="font-semibold text-secondary text-base sm:text-lg">ENGINEERING</span>
+          </div>                  
+        </a>
+
+        <!-- desktop links -->
+        <div class="hidden lg:flex items-center space-x-8">
+          <a href="index.html"              class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">HOME</a>
+          <a href="about.html"              class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">ABOUT&nbsp;US</a>
+          <a href="about.html#ourexpertise" class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">SERVICES</a>
+          <a href="projects.html"           class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">PROJECTS</a>
+          <a href="#contact"                class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">CONTACT</a>
+          <a href="https://hitcon1.com:2096" target="_blank" rel="noopener" title="Staff email login – sign in with your full email address"
+             class="inline-flex items-center px-4 py-1.5 border-2 border-secondary text-secondary rounded-lg text-sm font-semibold hover:bg-secondary hover:text-white transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2 dark:focus:ring-offset-gray-800">
+            <i class="fas fa-sign-in-alt mr-2"></i>LOGIN</a>
+        </div>
+
+        <!-- desktop dark-mode -->
+        <button  @click="toggleDarkMode()"
+                 class="hidden lg:flex p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-white transition-colors hover:bg-gray-300 dark:hover:bg-gray-600"
+                 aria-label="Toggle dark mode">
+          <i class="fas" :class="darkMode ? 'fa-sun' : 'fa-moon'"></i>
+        </button>
+
+        <!-- burger -->
+        <button @click="toggleMobileMenu()"
+                class="lg:hidden p-2 rounded-md text-primary dark:text-gray-200 hover:text-secondary focus:outline-none focus:ring-2 focus:ring-secondary"
+                aria-label="Toggle mobile menu"
+                :aria-expanded="mobileMenuOpen">
+          <i class="fas text-xl" :class="mobileMenuOpen ? 'fa-times' : 'fa-bars'"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- overlay & slide-in panel -->
+  <div  class="mobile-menu-overlay" :class="{open:mobileMenuOpen}" @click="closeMobileMenu()"></div>
+
+  <div  class="mobile-menu dark:bg-gray-800" :class="{open:mobileMenuOpen}" aria-label="Mobile navigation">
+    <div class="flex justify-between items-center mb-8 pb-4 border-b border-gray-200 dark:border-gray-700">
+      <span class="text-xl font-bold text-primary dark:text-blue-300">MENU</span>
+      <button @click="closeMobileMenu()" class="p-2 text-primary dark:text-gray-200 hover:text-secondary" aria-label="Close">
+        <i class="fas fa-times text-lg"></i>
+      </button>
+    </div>
+
+    <div class="space-y-2 mb-8">
+      <a href="index.html"              class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-home mr-3"></i>HOME</a>
+      <a href="about.html"              class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-info-circle mr-3"></i>ABOUT&nbsp;US</a>
+      <a href="about.html#ourexpertise" class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-cogs mr-3"></i>SERVICES</a>
+      <a href="projects.html"           class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-briefcase mr-3"></i>PROJECTS</a>
+      <a href="#contact"                class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-envelope mr-3"></i>CONTACT</a>
+      <a href="https://hitcon1.com:2096" target="_blank" rel="noopener" title="Staff email login – sign in with your full email address" class="mobile-menu-item py-3 px-4 block text-secondary font-semibold border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-sign-in-alt mr-3"></i>LOGIN</a>
+    </div>
+
+    <button @click="toggleDarkMode()"
+            class="flex items-center w-full py-3 px-4 text-primary dark:text-gray-200 hover:text-secondary border-b border-gray-200 dark:border-gray-700">
+      <i class="fas mr-3" :class="darkMode ? 'fa-sun' : 'fa-moon'"></i>
+      <span x-text="darkMode ? 'Switch to Light Mode' : 'Switch to Dark Mode'"></span>
+    </button>
+
+    <div class="pt-4">
+      <p class="text-sm font-medium text-gray-600 dark:text-gray-400 mb-4">FOLLOW US</p>
+      <div class="flex space-x-6">
+        <a class="text-primary dark:text-gray-200 hover:text-secondary" aria-label="Facebook"><i class="fab fa-facebook-f text-lg"></i></a>
+        <a class="text-primary dark:text-gray-200 hover:text-secondary" aria-label="LinkedIn"><i class="fab fa-linkedin-in text-lg"></i></a>
+        <a class="text-primary dark:text-gray-200 hover:text-secondary" aria-label="Twitter"><i class="fab fa-twitter text-lg"></i></a>
+        <a class="text-primary dark:text-gray-200 hover:text-secondary" aria-label="Instagram"><i class="fab fa-instagram text-lg"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+
+<!-- ===== Page header ===== -->
+<div class="bg-primary py-12">
+  <div class="container mx-auto px-4 text-center text-white">
+    <h1 class="text-4xl font-bold">Project Experience</h1>
+    <div class="w-24 h-1 bg-secondary mx-auto mt-4"></div>
+    <p class="max-w-2xl mx-auto mt-4">
+      Road, bridge and development consulting across Ethiopia. Open any project to see what the client needed,
+      how our expertise delivered it, and the facts behind the assignment.
+    </p>
+  </div>
+</div>
+
+<div class="container mx-auto px-4 pb-16 flex-grow" x-data="experienceApp()" x-cloak>
+  <!-- stats -->
+  <div x-show="!loading && !error" class="grid grid-cols-3 gap-4 max-w-3xl mx-auto -mt-8 mb-8">
+    <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4 text-center">
+      <div class="text-3xl font-bold text-secondary" x-text="sheets.length"></div>
+      <div class="text-xs uppercase tracking-wide text-gray-600 dark:text-gray-300">Project data sheets</div></div>
+    <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4 text-center">
+      <div class="text-3xl font-bold text-secondary" x-text="sheets.filter(s=>s.ds.statusKey==='ongoing').length"></div>
+      <div class="text-xs uppercase tracking-wide text-gray-600 dark:text-gray-300">Ongoing assignments</div></div>
+    <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4 text-center">
+      <div class="text-3xl font-bold text-secondary" x-text="sheets.reduce((n,s)=>n+s.ds.testimonials.length,0)"></div>
+      <div class="text-xs uppercase tracking-wide text-gray-600 dark:text-gray-300">Testimonial letter pages</div></div>
+  </div>
+
+  <div x-show="loading" class="text-center py-16">
+    <div class="inline-block animate-spin rounded-full h-16 w-16 border-t-4 border-b-4 border-primary mb-4"></div>
+    <p class="text-lg text-gray-600 dark:text-gray-300">Loading project data sheets…</p>
+  </div>
+  <div x-show="error" class="bg-red-100 border-l-4 border-red-500 text-red-700 p-4 rounded shadow-md mx-auto max-w-2xl mt-8" role="alert">
+    <p class="font-bold">Error loading project data sheets</p><p x-text="error"></p>
+  </div>
+
+  <!-- filters -->
+  <div x-show="!loading && !error" class="bg-white dark:bg-gray-800 rounded-lg shadow-sm p-4 mb-6">
+    <div class="flex flex-col md:flex-row gap-3">
+      <div class="relative flex-1 min-w-0">
+        <input type="search" x-model="q" placeholder="Search projects, clients, places…" aria-label="Search projects"
+               class="w-full py-2 pl-10 pr-4 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-primary dark:bg-gray-700 dark:text-white"/>
+        <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+      </div>
+      <select x-model="status" aria-label="Filter by status"
+              class="w-full md:w-52 py-2 px-3 border border-gray-300 dark:border-gray-700 rounded-lg dark:bg-gray-700 dark:text-white">
+        <option value="all">All statuses</option><option value="ongoing">Ongoing</option>
+        <option value="completed">Completed</option><option value="design">Design completed</option>
+      </select>
+      <button @click="toggleAll()" class="whitespace-nowrap px-4 py-2 border-2 border-secondary text-secondary rounded-lg font-semibold hover:bg-secondary hover:text-white transition-colors"
+              x-text="allOpen ? 'Collapse all' : 'Expand all'"></button>
+    </div>
+    <div class="flex flex-wrap gap-2 mt-3">
+      <template x-for="c in categories" :key="c">
+        <button @click="toggleCat(c)" :aria-pressed="cats.includes(c)"
+                :class="cats.includes(c) ? 'bg-secondary text-white' : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-600'"
+                class="px-4 py-2 rounded text-sm" x-text="c"></button>
+      </template>
+    </div>
+    <p class="text-sm text-gray-500 dark:text-gray-400 mt-3" x-text="filtered.length+' of '+sheets.length+' projects'"></p>
+  </div>
+
+  <p x-show="!loading && !error && !filtered.length" class="text-center text-gray-600 dark:text-gray-300 py-12">
+    No projects match. Try a different search or filter.</p>
+
+  <!-- cards -->
+  <div class="space-y-6">
+    <template x-for="s in filtered" :key="s.ds.no">
+      <article :id="'pds-'+s.ds.no" class="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden scroll-mt-24">
+        <div class="p-6">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <span class="bg-primary text-white text-sm font-bold px-2.5 py-0.5 rounded" x-text="String(s.ds.no).padStart(2,'0')"></span>
+            <template x-for="c in s.ds.category" :key="c"><span class="bg-primary/10 text-primary dark:text-blue-300 text-xs px-3 py-1 rounded-full" x-text="c"></span></template>
+            <span class="text-xs px-3 py-1 rounded-full"
+                  :class="{'bg-secondary/20 text-secondary':s.ds.statusKey==='ongoing','bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300':s.ds.statusKey==='completed','bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300':s.ds.statusKey==='design','bg-gray-100 text-gray-600 dark:bg-gray-700 dark:text-gray-300':s.ds.statusKey==='other'}"
+                  x-text="s.ds.status"></span>
+          </div>
+          <h2 class="text-xl font-bold text-primary dark:text-blue-300 mb-1" x-text="s.ds.title"></h2>
+          <p class="text-gray-600 dark:text-gray-400 mb-4" x-text="s.ds.meta"></p>
+          <dl class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+            <template x-for="[k,v] in Object.entries(s.ds.tiles)" :key="k">
+              <div class="bg-gray-50 dark:bg-gray-700 rounded-lg p-3">
+                <dt class="text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400" x-text="k"></dt>
+                <dd class="font-semibold text-gray-800 dark:text-gray-100" x-text="v"></dd></div>
+            </template>
+          </dl>
+          <button @click="toggle(s.ds.no)" class="mt-4 inline-flex items-center text-secondary font-semibold hover:underline" :aria-expanded="isOpen(s.ds.no)">
+            <i class="fas mr-2" :class="isOpen(s.ds.no)?'fa-chevron-up':'fa-chevron-down'"></i>
+            <span x-text="isOpen(s.ds.no)?'Hide project data sheet':'View project data sheet'"></span></button>
+        </div>
+
+        <div x-show="isOpen(s.ds.no)" x-transition.opacity class="border-t border-gray-200 dark:border-gray-700 p-6 space-y-8">
+          <div>
+            <h3 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center"><i class="fas fa-bullseye mr-2 text-secondary"></i>Assignment objectives</h3>
+            <p class="text-gray-700 dark:text-gray-300 mb-3" x-text="s.ds.objectivesIntro"></p>
+            <ul class="grid gap-2"><template x-for="o in s.ds.objectives" :key="o">
+              <li class="flex items-start"><i class="fas fa-angle-right text-secondary mt-1 mr-2"></i><span class="text-gray-700 dark:text-gray-300" x-text="o"></span></li></template></ul>
+          </div>
+          <div x-show="s.ds.expertise.length">
+            <h3 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center"><i class="fas fa-hard-hat mr-2 text-secondary"></i>How our expertise helped deliver the objectives</h3>
+            <p class="text-gray-700 dark:text-gray-300 mb-3" x-text="s.ds.expertiseIntro"></p>
+            <div class="overflow-x-auto"><table class="w-full text-sm text-left border border-gray-200 dark:border-gray-700">
+              <thead class="bg-primary text-white"><tr><th class="p-2">Objective</th><th class="p-2">What HITCON brought</th><th class="p-2">Disciplines involved</th></tr></thead>
+              <tbody><template x-for="e in s.ds.expertise" :key="e.objective"><tr class="border-t border-gray-200 dark:border-gray-700 align-top">
+                <th scope="row" class="p-2 font-semibold text-primary dark:text-blue-300" x-text="e.objective"></th>
+                <td class="p-2 text-gray-700 dark:text-gray-300" x-text="e.brought"></td><td class="p-2 text-gray-700 dark:text-gray-300" x-text="e.disciplines"></td></tr></template></tbody>
+            </table></div>
+          </div>
+          <div x-show="s.ds.scope.length">
+            <h3 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center"><i class="fas fa-tasks mr-2 text-secondary"></i>Scope of services provided</h3>
+            <ul class="grid sm:grid-cols-2 gap-2"><template x-for="o in s.ds.scope" :key="o">
+              <li class="flex items-start"><i class="fas fa-check text-secondary mt-1 mr-2"></i><span class="text-gray-700 dark:text-gray-300" x-text="o"></span></li></template></ul>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center"><i class="fas fa-clipboard-list mr-2 text-secondary"></i>Project snapshot</h3>
+            <dl class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg grid sm:grid-cols-2 gap-x-6 gap-y-3">
+              <template x-for="[k,v] in Object.entries(s.ds.snapshot)" :key="k">
+                <div><dt class="text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400" x-text="k"></dt><dd class="text-gray-700 dark:text-gray-200" x-text="v"></dd></div></template>
+            </dl>
+          </div>
+          <template x-for="(tb,ti) in s.ds.structures" :key="ti">
+            <div>
+              <h3 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center"><i class="fas fa-archway mr-2 text-secondary"></i>Structures</h3>
+              <div class="overflow-x-auto"><table class="w-full text-sm text-left border border-gray-200 dark:border-gray-700">
+                <thead class="bg-primary text-white"><tr><template x-for="h in tb.headers" :key="h"><th class="p-2" x-text="h"></th></template></tr></thead>
+                <tbody><template x-for="(row,ri) in tb.rows" :key="ri"><tr class="border-t border-gray-200 dark:border-gray-700">
+                  <template x-for="(c,ci) in row" :key="ci"><td class="p-2 text-gray-700 dark:text-gray-300" x-text="c"></td></template></tr></template></tbody>
+              </table></div>
+            </div>
+          </template>
+          <div x-show="s.ds.team.length">
+            <h3 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center"><i class="fas fa-users mr-2 text-secondary"></i>Team composition</h3>
+            <div class="flex flex-wrap gap-2"><template x-for="m in s.ds.team" :key="m">
+              <span class="bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 text-sm px-3 py-1 rounded-full" x-text="m"></span></template></div>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center"><i class="fas fa-award mr-2 text-secondary"></i>Client testimonials</h3>
+            <div x-show="s.ds.testimonials.length" class="flex flex-wrap gap-4">
+              <template x-for="l in s.ds.testimonials" :key="l.caption">
+                <button type="button" @click="openLetter(l)" class="w-32 text-left group" :title="l.caption">
+                  <img :src="l.image" :alt="l.caption" loading="lazy" class="w-32 h-44 object-cover object-top rounded border border-gray-200 dark:border-gray-600 shadow-sm group-hover:shadow-md">
+                  <span class="block text-xs mt-1 text-gray-600 dark:text-gray-400 line-clamp-3" x-text="l.caption"></span>
+                </button>
+              </template>
+            </div>
+            <p x-show="!s.ds.testimonials.length" class="text-gray-600 dark:text-gray-400" x-text="s.ds.note || 'Client testimonial available on request.'"></p>
+          </div>
+        </div>
+      </article>
+    </template>
+  </div>
+
+  <div class="text-center mt-10">
+    <a href="projects.html" class="btn btn-primary"><i class="fas fa-arrow-left mr-2"></i>Back to all projects</a>
+  </div>
+
+  <!-- letter viewer -->
+  <div x-show="letter" x-transition class="fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4"
+       @click.self="letter=null" @keydown.escape.window="letter=null" role="dialog" aria-modal="true">
+    <figure class="relative max-h-full max-w-3xl w-full flex flex-col items-center">
+      <button @click="letter=null" class="absolute -top-2 -right-2 bg-white rounded-full w-10 h-10 shadow" aria-label="Close"><i class="fas fa-times text-gray-700"></i></button>
+      <img :src="letter?.image" :alt="letter?.caption" class="max-h-[80vh] w-auto rounded shadow-lg bg-white">
+      <figcaption class="text-white text-sm mt-3 text-center" x-text="letter?.caption"></figcaption>
+      <a :href="letter?.image" target="_blank" rel="noopener" class="text-secondary text-sm mt-1 hover:underline">Open full size</a>
+    </figure>
+  </div>
+</div>
+
+<!-- ===== Footer ===== -->
+<div hx-get="components/footer.html" hx-trigger="load"></div>
+
+<!-- ==========================================================
+     Shared nav store (same block on every page)
+     ========================================================== -->
+<script>
+  function navigationData(){
+    return{
+      mobileMenuOpen:false,
+      darkMode:false,
+
+      init(){
+        const stored=localStorage.getItem('darkMode');
+        this.darkMode= stored?stored==='true':window.matchMedia('(prefers-color-scheme: dark)').matches;
+        this.applyDark();
+      },
+
+      toggleMobileMenu(){
+        this.mobileMenuOpen=!this.mobileMenuOpen;
+        document.body.style.overflow=this.mobileMenuOpen?'hidden':'';
+      },
+      closeMobileMenu(){ this.mobileMenuOpen=false; document.body.style.overflow=''; },
+
+      toggleDarkMode(){ this.darkMode=!this.darkMode; this.persist(); this.applyDark(); },
+      applyDark(){ document.documentElement.classList.toggle('dark',this.darkMode); },
+      persist(){ localStorage.setItem('darkMode',this.darkMode); },
+    }
+  }
+</script>
+
+<script>
+document.addEventListener('alpine:init',()=>{
+  Alpine.data('experienceApp',()=>({
+    sheets:[],loading:true,error:'',q:'',status:'all',cats:[],open:[],allOpen:false,letter:null,
+    categories:['Construction supervision','Road and bridge asset management','Studies, surveys and data','Design and tender documents'],
+    async init(){
+      try{
+        const res=await fetch('assets/projects.json');
+        if(!res.ok) throw new Error(res.status+' '+res.statusText);
+        const data=await res.json();
+        this.sheets=data.filter(p=>p.dataSheet).map(p=>({p,ds:p.dataSheet,
+          text:[p.dataSheet.title,p.dataSheet.meta,p.projectName,p.client,p.projectLocation,...p.dataSheet.category].join(' ').toLowerCase()}))
+          .sort((a,b)=>a.ds.no-b.ds.no);
+      }catch(e){this.error=e.message;}
+      finally{this.loading=false;}
+      this.$nextTick(()=>this.openFromHash());
+      window.addEventListener('hashchange',()=>this.openFromHash());
+    },
+    get filtered(){
+      const q=this.q.trim().toLowerCase();
+      return this.sheets.filter(s=>(!q||s.text.includes(q))&&(this.status==='all'||s.ds.statusKey===this.status)
+        &&(!this.cats.length||this.cats.some(c=>s.ds.category.includes(c))));
+    },
+    toggleCat(c){this.cats=this.cats.includes(c)?this.cats.filter(x=>x!==c):[...this.cats,c];},
+    isOpen(n){return this.open.includes(n);},
+    toggle(n){this.open=this.isOpen(n)?this.open.filter(x=>x!==n):[...this.open,n];},
+    toggleAll(){this.allOpen=!this.allOpen;this.open=this.allOpen?this.sheets.map(s=>s.ds.no):[];},
+    openLetter(l){this.letter=l;},
+    openFromHash(){
+      const m=location.hash.match(/^#pds-(\d+)$/);if(!m)return;
+      const n=+m[1];this.q='';this.status='all';this.cats=[];
+      if(!this.isOpen(n))this.open=[...this.open,n];
+      this.$nextTick(()=>document.getElementById('pds-'+n)?.scrollIntoView({behavior:'smooth'}));
+    }
+  }));
+});
+</script>
+</body>
+</html>

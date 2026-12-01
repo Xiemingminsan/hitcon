@@ -16,12 +16,86 @@
     ],
     "projectDurationMonths": "24 Months",
     "contractValue": "12,556,608.50 ETB",
-    "consultancyRole": "Sole Consultant",
-    "projectStatus": "Completed (100%)",
+    "consultancyRole": "Sole consultant",
+    "projectStatus": "Ongoing (90%)",
     "roadLengthKm": 1079,
     "pavementType": "Paved",
     "referenceNo": "S/112/NCB/RFP/GOE/2010EFY",
-    "sourceTestimony": "Am8/28/7-169"
+    "sourceTestimony": "Am8/28/7-169",
+    "dataSheet": {
+      "no": 1,
+      "title": "Construction Supervision of Road Safety Works Package I Projects: Adigrat, Combolcha and Alemgena Road Network Management Directorate (Two Project)",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia Regions",
+      "status": "Ongoing · 90% complete",
+      "statusKey": "ongoing",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia Regions",
+        "Value of our services": "12.5 million ETB",
+        "Duration · status": "24 Months · Ongoing · 90% complete"
+      },
+      "category": [
+        "Construction supervision"
+      ],
+      "objectivesIntro": "ERA needed supervision of the maintenance of road safety furniture (painting, guard rails, traffic signs, speed breakers, guide posts and similar items) across a paved network of 1,079 km in Oromia. The assignment set out to:",
+      "objectives": [
+        "Establish the condition of the existing road safety furniture and check the Bill of Quantities against it.",
+        "Keep the quality of materials and workmanship under control through sampling and testing.",
+        "Handle design changes as they arise.",
+        "Review the contractor’s proposed work programme."
+      ],
+      "expertiseIntro": "As sole consultant, HITCON mobilised 240 professional staff-months (33 key, 207 support), with a resident engineer, work inspectors and laboratory technicians on the project.",
+      "expertise": [
+        {
+          "objective": "Establish what needs maintaining",
+          "brought": "Condition survey; assessment of the Bill of Quantities",
+          "disciplines": "Highway engineer, senior surveyors"
+        },
+        {
+          "objective": "Quality of materials and works",
+          "brought": "Quality control; material sampling and testing",
+          "disciplines": "Pavement/material engineer, laboratory technicians, work inspectors"
+        },
+        {
+          "objective": "Changes and programme",
+          "brought": "Preparation of design changes; review of the contractor’s work programme",
+          "disciplines": "Resident engineer, highway engineer"
+        }
+      ],
+      "scope": [
+        "Condition Survey",
+        "Assessment on the Bill of Quantities",
+        "Quality Control",
+        "Material Sampling and testing",
+        "Prepare any design change",
+        "Review the contractor’s proposed work program"
+      ],
+      "snapshot": {
+        "Our role": "Sole consultant",
+        "Period": "February, 2021 – February 11,2024",
+        "Duration": "24 Months",
+        "Road length": "1,079 Km",
+        "Pavement type": "Paved",
+        "Width": "7 m Except town sections",
+        "Professional staff-months": "HITCON: 240 staff-months (33 key, 207 support)",
+        "Contract value": "12,556,608.50 ETB"
+      },
+      "structures": [],
+      "team": [
+        "Resident Engineer",
+        "Pavement/Material Engineer",
+        "Highway Engineer",
+        "Work Inspector I",
+        "Work Inspector II",
+        "Work Inspector III",
+        "Senior Surveyor I",
+        "Senior Surveyor II",
+        "Lab Technician I",
+        "Lab Technician II"
+      ],
+      "testimonials": [],
+      "note": "Client testimonial available on request."
+    }
   },
   {
     "projectName": "Consultancy service for Construction Supervision of Koshe – Mito – Werabe Design and Build Road Project",
@@ -41,13 +115,125 @@
       "Final Inspection & Certification of Works"
     ],
     "projectDurationMonths": "36 Months",
-    "contractValue": "73,838,819.00 ETB",
-    "consultancyRole": "Sub Consultancy",
-    "projectStatus": "Ongoing (98%)",
+    "contractValue": "73.8 Million ETB and 307.4USD",
+    "consultancyRole": "Sub-consultant to Sheladia Associates Inc. (USA)",
+    "projectStatus": "Ongoing (42.73%)",
     "roadLengthKm": 72.91,
     "pavementType": "AC",
     "referenceNo": "S/40/ICB/RFP/GOE/2012EFY",
-    "sourceTestimony": "Am8/28/20-170, Am8/22/24-137"
+    "sourceTestimony": "Am8/28/20-170, Am8/22/24-137",
+    "dataSheet": {
+      "no": 2,
+      "title": "Construction Supervision of Koshe – Mito – Werabe Design and Build Road Project",
+      "meta": "Ethiopian Roads Authority (ERA) · SNNP Region",
+      "status": "Ongoing · 42.73% complete",
+      "statusKey": "ongoing",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "SNNP Region",
+        "Value of our services": "73.8 million ETB",
+        "Duration · status": "36 Months · Ongoing · 42.73% complete"
+      },
+      "category": [
+        "Construction supervision"
+      ],
+      "objectivesIntro": "The Ethiopian Roads Authority needed an independent supervisor for the upgrading of 72.91 km of existing road in the SNNP Region. The works are procured as a design and build contract, so the contractor, Yenkomad, designs and constructs. In that setting the client depends on the supervising consultant to check that the finished road matches the approved design and quality requirements. The assignment set out to:",
+      "objectives": [
+        "Confirm that the works are built in line with the reviewed design documents and the working drawings issued for construction.",
+        "Monitor and control construction activities and coordinate the contractor from the pre-construction stage.",
+        "Protect the quality of materials and workmanship through systematic quality control.",
+        "Keep reliable project records: progress reports and as-built records.",
+        "Control project finances and certify completed works through final inspection."
+      ],
+      "expertiseIntro": "HITCON joined the project as sub-consultant to Sheladia Associates Inc. (USA) and provided 802 of the 872 professional staff-months, covering the full supervision team from highway, structural and geotechnical engineering to surveying, quantity surveying and contract claims.",
+      "expertise": [
+        {
+          "objective": "Design compliance in a design-and-build contract",
+          "brought": "Review of design documents and issuance of working drawings",
+          "disciplines": "Highway, structural, geotechnical and hydraulic engineers"
+        },
+        {
+          "objective": "Programme and construction control",
+          "brought": "Pre-construction contractor monitoring and coordination; monitoring and control of construction activities",
+          "disciplines": "Resident and deputy resident engineers, senior surveyor"
+        },
+        {
+          "objective": "Quality of materials and works",
+          "brought": "Quality control of materials",
+          "disciplines": "Pavement and material engineer, resident engineer"
+        },
+        {
+          "objective": "Reliable records and cost control",
+          "brought": "Preparation of reports and as-built records; fiscal control",
+          "disciplines": "Quantity surveyor, claim expert"
+        },
+        {
+          "objective": "Safe and responsible delivery",
+          "brought": "Specialist input on the project team",
+          "disciplines": "Environmental, road safety audit, right-of-way and gender specialists"
+        },
+        {
+          "objective": "Acceptance of the works",
+          "brought": "Final inspection and certification of works",
+          "disciplines": "Resident engineer and supervision team"
+        }
+      ],
+      "scope": [
+        "Construction Supervision",
+        "Review of designs documents and issuance of working drawings",
+        "Pre-construction contractor monitoring and coordination",
+        "Monitoring and control of construction activities",
+        "Quality control of materials",
+        "Preparation of reports and maintenance of as-built records",
+        "Fiscal control",
+        "Final inspection and certification of works"
+      ],
+      "snapshot": {
+        "Our role": "Sub-consultant to Sheladia Associates Inc. (USA)",
+        "Remark": "Design and Build Project",
+        "Contractor": "Yenkomad",
+        "Period": "August, 2020",
+        "Duration": "36 Months",
+        "Road length": "72.91Km",
+        "Pavement type": "AC",
+        "Width": "7 m & 13 m Span",
+        "Bridge / structure length": "2 bridges with span of 10m and 1 bridge with span of 24m",
+        "Professional staff-months": "Sheladia Ass.Inc: 70 staff-months (70 key) · HITCON: 802 staff-months (246 key, 556 support)",
+        "Contract value": "73.8 Million ETB and 307.4USD"
+      },
+      "structures": [],
+      "team": [
+        "Resident Engineer",
+        "Pavement and Material Engineer",
+        "Deputy Resident Engineer",
+        "Structural Engineer",
+        "Highway Engineer",
+        "Geotechnical Engineer",
+        "Quantity Surveyor",
+        "Claim Expert",
+        "Senior Surveyor",
+        "Environmentalist",
+        "Hydraulic Engineer",
+        "Road Safety Audit Specialist",
+        "Right-of-Way Management Specialist",
+        "Gender Specialist"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-62.jpg",
+          "caption": "Koshe – Mito – Werabe · letter of testimony, March 2022"
+        },
+        {
+          "image": "assets/testimonials/letter-68.jpg",
+          "caption": "Koshe – Mito – Werabe · letter of testimony, November 2023"
+        },
+        {
+          "image": "assets/testimonials/letter-83.jpg",
+          "caption": "Koshe – Mito – Werabe · letter of testimony (second copy)"
+        }
+      ],
+      "note": ""
+    }
   },
   {
     "projectName": "Consultancy Service for Road Management Support Services II; Lot-1: Road Network Under Adigrat, Combolcha, Debremarkos & Gonder Road Network Safety Management Directorates",
@@ -66,12 +252,90 @@
     ],
     "projectDurationMonths": "24 Months",
     "contractValue": "59,872,881.92 ETB",
-    "consultancyRole": "Sole Consultant",
+    "consultancyRole": "Sole consultant",
     "projectStatus": "Ongoing (90%)",
     "roadLengthKm": 9543,
     "pavementType": "Paved & Unpaved Roads",
     "referenceNo": "S/57/NCB/RFP/GOE/2012EFY",
-    "sourceTestimony": "December/2023"
+    "sourceTestimony": "December/2023",
+    "dataSheet": {
+      "no": 3,
+      "title": "Road Management Support Services II; Lot- 1: Road Network Under Adigrat, Combolcha, Debre Markos and Gonder Road Network and Safety Management Branch Directorates (RNMDS)",
+      "meta": "Ethiopian Roads Authority (ERA) · Adigrat, Afar, Amhara Region",
+      "status": "Ongoing · 90% complete",
+      "statusKey": "ongoing",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Adigrat, Afar, Amhara Region",
+        "Value of our services": "59.87 million ETB",
+        "Duration · status": "24 Months · Ongoing · 90% complete"
+      },
+      "category": [
+        "Road and bridge asset management"
+      ],
+      "objectivesIntro": "ERA needed support in achieving its road asset management objectives, at its head office and at the Road Network and Safety Management Directorates, across 9,543 km of paved and unpaved roads in the Adigrat, Combolcha, Debre Markos and Gonder networks. The assignment set out to:",
+      "objectives": [
+        "Build a reliable picture of the network through inventory and condition surveys of paved and unpaved roads.",
+        "Analyse the condition of the network and identify the appropriate treatment for each section.",
+        "Produce a road maintenance action plan.",
+        "Provide traffic counts and as-built drawings to complete the asset record."
+      ],
+      "expertiseIntro": "HITCON delivered this assignment as sole consultant with 282 key staff-months, led by a team leader and four pavement engineers.",
+      "expertise": [
+        {
+          "objective": "Know the network",
+          "brought": "Road inventory and condition surveys, paved and unpaved",
+          "disciplines": "Team leader, pavement engineers"
+        },
+        {
+          "objective": "Decide what to treat",
+          "brought": "Analysis of road network condition; identification of appropriate treatment types",
+          "disciplines": "Pavement engineers"
+        },
+        {
+          "objective": "Plan the work",
+          "brought": "Road maintenance action plan for paved and unpaved roads",
+          "disciplines": "Team leader, pavement engineers"
+        },
+        {
+          "objective": "Complete the record",
+          "brought": "Traffic count; collection of as-built drawings",
+          "disciplines": "Survey and engineering team"
+        }
+      ],
+      "scope": [
+        "Study the areas (both for Paved and Unpaved Roads)",
+        "Road Inventory survey (both for Paved and Unpaved Roads)",
+        "Road Conditional Survey (both for Paved and Unpaved Roads)",
+        "Analyzing the condition of road Network (both for Paved and Unpaved Roads)",
+        "Identifying Appropriate Treatment Type (both for Paved and Unpaved Roads)",
+        "Provide Road Maintenance Action Plan (both for Paved and Unpaved Roads)",
+        "Conduct Traffic Count",
+        "Collecting as Built Drawing"
+      ],
+      "snapshot": {
+        "Our role": "Sole consultant",
+        "Period": "December, 2020",
+        "Duration": "24 Months",
+        "Road length": "9,543 Km",
+        "Pavement type": "Paved and Unpaved Roads",
+        "Width": "Various",
+        "Professional staff-months": "HITCON: 282 staff-months (282 key)",
+        "Contract value": "59,872,881.92"
+      },
+      "structures": [],
+      "team": [
+        "Team Leader",
+        "Pavement Engineer ×4"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-66.jpg",
+          "caption": "Road Management Support Services II, Lot 1 · testimonial, December 2023"
+        }
+      ],
+      "note": ""
+    }
   },
   {
     "projectName": "Consultancy service for Construction Supervision of Bilalo – Kersa – Arsi Negelle Road Project",
@@ -91,13 +355,96 @@
       "Final Inspection & Certification of Works"
     ],
     "projectDurationMonths": "24 Months",
-    "contractValue": "29.99 Million ETB",
-    "consultancyRole": "Sub Consultancy",
+    "contractValue": "29.99 million ETB and 1.9 million USD",
+    "consultancyRole": "Sub-consultant; associated consultants Sheladia Associates Inc. and Ensirad Civil System Engineering PLC",
     "projectStatus": "Ongoing (93.10%)",
     "roadLengthKm": 93,
     "pavementType": "AC with DC-5 Standard",
     "referenceNo": "S/104/ICB/RFP/GOE/2010EFY",
-    "sourceTestimony": "Am8/28/17-167"
+    "sourceTestimony": "Am8/28/17-167",
+    "dataSheet": {
+      "no": 4,
+      "title": "Construction Supervision of Bilalo – Kersa – Arsi Negelle Road Project",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia Region",
+      "status": "Ongoing · 93.10% complete",
+      "statusKey": "ongoing",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia Region",
+        "Value of our services": "29.9 million ETB",
+        "Duration · status": "24 Months · Ongoing · 93.10% complete"
+      },
+      "category": [
+        "Construction supervision"
+      ],
+      "objectivesIntro": "ERA needed independent supervision of the construction of the Bilalo – Kersa – Arsi Negelle road in the Oromia Region (about 93 km, AC with DC-5 standard), with works undertaken by the contractor Yenkomad. The assignment set out to:",
+      "objectives": [
+        "Check that construction follows the reviewed designs and the working drawings issued.",
+        "Monitor and control construction activities and coordinate the contractor from the pre-construction stage.",
+        "Control the quality of materials.",
+        "Keep project reports and as-built records, and control costs.",
+        "Inspect and certify the completed works."
+      ],
+      "expertiseIntro": "HITCON provided 338 professional staff-months (78 key, 260 support) in association with Sheladia Associates Inc. and Ensirad Civil System Engineering PLC.",
+      "expertise": [
+        {
+          "objective": "Design compliance",
+          "brought": "Review of design documents and issuance of working drawings",
+          "disciplines": "Highway engineer, hydrologist/hydraulic engineer"
+        },
+        {
+          "objective": "Programme and construction control",
+          "brought": "Pre-construction contractor monitoring and coordination; monitoring and control of construction activities",
+          "disciplines": "Assistant resident engineer, senior surveyor"
+        },
+        {
+          "objective": "Quality of materials",
+          "brought": "Quality control of materials",
+          "disciplines": "Assistant resident engineer, highway engineer"
+        },
+        {
+          "objective": "Records, cost control and environment",
+          "brought": "Reports and as-built records; fiscal control",
+          "disciplines": "Environmentalist and supervision team"
+        },
+        {
+          "objective": "Acceptance of the works",
+          "brought": "Final inspection and certification of works",
+          "disciplines": "Supervision team"
+        }
+      ],
+      "scope": [
+        "Construction Supervision",
+        "Review of designs documents and issuance of working drawings",
+        "Pre-construction contractor monitoring and coordination",
+        "Monitoring and control of construction activities",
+        "Quality control of materials",
+        "Preparation of reports and maintenance of as-built records",
+        "Fiscal control",
+        "Final inspection and certification of works"
+      ],
+      "snapshot": {
+        "Our role": "Sub-consultant; associated consultants Sheladia Associates Inc. and Ensirad Civil System Engineering PLC",
+        "Contractor": "Yenkomad",
+        "Period": "August, 2019 – August, 2022 plus 24 months of DLP",
+        "Duration": "24 Months",
+        "Road length": "93 Km",
+        "Pavement type": "AC with DC-5 Standard",
+        "Width": "7 m and 13 m",
+        "Professional staff-months": "Sheladia: 69 staff-months (69 key) · HITCON: 338 staff-months (78 key, 260 support) · Ensirad: 390 staff-months (92 key, 298 support)",
+        "Contract value": "29.99 million ETB and 1.9 million USD"
+      },
+      "structures": [],
+      "team": [
+        "Assistant Resident Engineer",
+        "Highway Engineer",
+        "Senior Surveyor",
+        "Environmentalist",
+        "Hydrologist/Hydraulic Engineer"
+      ],
+      "testimonials": [],
+      "note": "Client testimonial available on request."
+    }
   },
   {
     "projectName": "Consultancy service for Impact Assessment of Universal Rural Road Access Program (URRAP), Lot 2: Oromia, Harari, Gambella & Dire Dawa",
@@ -114,12 +461,85 @@
     ],
     "projectDurationMonths": "36 Months",
     "contractValue": "19.1 Million ETB",
-    "consultancyRole": "JV & Sub Consultancy",
+    "consultancyRole": "Joint venture and sub-consultant; associated consultants Afri Geo Engineering PLC and Assefa Addisu Development Consultant",
     "projectStatus": "Completed (100%)",
     "roadLengthKm": null,
     "pavementType": null,
     "referenceNo": "S/111/NCB/RFP/GOE/2010EFY",
-    "sourceTestimony": "Am8/22/11-137"
+    "sourceTestimony": "Am8/22/11-137",
+    "dataSheet": {
+      "no": 5,
+      "title": "Impact Assessment of Universal Rural Road Access Program (URRAP), Lot 2: Oromia, Harari, Gambella Regional States and Dire Dawa City Administration",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia, Harari, Gambella Regions and Dire Dawa City Administration",
+      "status": "Completed · 100%",
+      "statusKey": "completed",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia, Harari, Gambella Regions and Dire Dawa City Administration",
+        "Value of our services": "19 million ETB",
+        "Duration · status": "36 Months · Completed · 100%"
+      },
+      "category": [
+        "Studies, surveys and data"
+      ],
+      "objectivesIntro": "ERA needed an impact evaluation of the Universal Rural Road Access Program (URRAP), Lot 2, covering the Oromia, Harari and Gambella regions and Dire Dawa City Administration. The study set out to determine how rural household welfare changes in communes with road project interventions compared with those without. The assignment set out to:",
+      "objectives": [
+        "Describe and analyse the social baseline before the projects.",
+        "Provide information on demographic, economic, educational, political, cultural and living conditions that the projects might influence.",
+        "Develop social outcome indicators to monitor socio-economic change over the study period.",
+        "Follow the projects and their area of influence through successive data-collection rounds and recurrent analysis."
+      ],
+      "expertiseIntro": "HITCON provided the project manager within a joint venture with Afri Geo Engineering PLC, with Assefa Addisu Development Consultant as sub-consultant.",
+      "expertise": [
+        {
+          "objective": "Baseline",
+          "brought": "Detailed description and analysis of the pre-project social situation",
+          "disciplines": "Team leader, survey coordinator"
+        },
+        {
+          "objective": "Measurable indicators",
+          "brought": "Development of social outcome indicators",
+          "disciplines": "Lead data analyst, team leader"
+        },
+        {
+          "objective": "Evidence over time",
+          "brought": "Successive data-collection rounds and recurrent analyses of welfare impact",
+          "disciplines": "Survey coordinator, lead data analyst, GIS expert"
+        }
+      ],
+      "scope": [
+        "Provide a detail description and analysis of the social pre project baseline situation as a basis",
+        "Provide information on demographic, economic conditions,trends, education, political structures, local organizations, cultural traits, living conditions and other factors that might be influenced by the project",
+        "Develop social outcome indicators to monitor socio-economic changes over the study period",
+        "Following the projects and area of influence long enough (through successive data collection rounds) and undertaking recurrent analyses to capture their full welfare impact."
+      ],
+      "snapshot": {
+        "Our role": "Joint venture and sub-consultant; associated consultants Afri Geo Engineering PLC and Assefa Addisu Development Consultant",
+        "Period": "February, 2020 – March 2022",
+        "Duration": "36 Months",
+        "Professional staff-months": "Afri-Geo: 17 staff-months (2 key, 15 support) · Assefa: 17 staff-months (2 key, 15 support)",
+        "Contract value": "19.1 Million"
+      },
+      "structures": [],
+      "team": [
+        "Project Manager",
+        "Team Leader",
+        "Survey Coordinator",
+        "Lead Data Analyst",
+        "GIS Expert"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-64.jpg",
+          "caption": "URRAP impact assessment, Lot 2 · letter of testimony"
+        },
+        {
+          "image": "assets/testimonials/letter-84.jpg",
+          "caption": "URRAP impact assessment, Lot 2 · letter of testimony (second copy)"
+        }
+      ],
+      "note": ""
+    }
   },
   {
     "projectName": "Detailed Engineering Design & Tender Document Preparation of Bridges under Shashemene Road Network & Safety Directorate (Package XI)",
@@ -136,12 +556,141 @@
     ],
     "projectDurationMonths": "6 Months",
     "contractValue": "5.9 Million ETB",
-    "consultancyRole": "Sole Consultant",
+    "consultancyRole": "Sole consultant",
     "projectStatus": "Completed (100%)",
     "roadLengthKm": null,
     "pavementType": null,
     "referenceNo": "S/70/NCB/RFP/GOE/2011EFY",
-    "sourceTestimony": "Amg/22/10-137"
+    "sourceTestimony": "Amg/22/10-137",
+    "dataSheet": {
+      "no": 6,
+      "title": "Detailed Engineering Design and Tender Document Preparation of Bridge under Shashemene Road Network & Safety Branch Management Directorate-Package XI(11)",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia Region",
+      "status": "Completed · 100%",
+      "statusKey": "completed",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia Region",
+        "Value of our services": "5.9 million ETB",
+        "Duration · status": "6 Months · Completed · 100%"
+      },
+      "category": [
+        "Design and tender documents"
+      ],
+      "objectivesIntro": "ERA needed complete designs and tender documents for five bridges under the Shashemene Road Network and Safety Branch Management Directorate (Package XI) in the Oromia Region. The assignment set out to:",
+      "objectives": [
+        "Survey the existing sites in detail.",
+        "Prepare geometric, structural, hydrological and geotechnical designs for the bridges and the approach-road pavement.",
+        "Prepare a complete Environmental Impact Assessment.",
+        "Produce a complete set of tender documents for the new bridges."
+      ],
+      "expertiseIntro": "All five bridges were designed in six months by HITCON as sole consultant, with 48 professional staff-months (24 key, 24 support).",
+      "expertise": [
+        {
+          "objective": "Accurate site data",
+          "brought": "Study of the areas; detailed topographic surveying of the existing sites",
+          "disciplines": "Senior surveyor"
+        },
+        {
+          "objective": "Sound bridge designs",
+          "brought": "Geometric, structural, hydrology and geotechnical design of bridges and approach pavement",
+          "disciplines": "Structural engineer/team leader, geotechnical/material engineer, hydrologist/hydraulic engineer, highway engineer"
+        },
+        {
+          "objective": "Environmental compliance",
+          "brought": "Preparation of the Environmental Impact Assessment",
+          "disciplines": "Environmentalist"
+        },
+        {
+          "objective": "Ready for procurement",
+          "brought": "Complete set of tender documents for the new bridges",
+          "disciplines": "Contract engineer, team leader"
+        }
+      ],
+      "scope": [
+        "Study the areas",
+        "Make detail topographic surveying of the existing sites",
+        "Prepare Geometric, Structural, Hydrology and Geotechnical Design for the bridges and pavement for approach roads",
+        "Preparation of complete Environmental Impact Assessment",
+        "Preparation of A complete set of Tender Documents for the new proposed Bridges"
+      ],
+      "snapshot": {
+        "Our role": "Sole consultant",
+        "Period": "January, 2020 – March, 2021",
+        "Duration": "6 Months",
+        "Bridge / structure length": "Various",
+        "Professional staff-months": "HITCON: 48 staff-months (24 key, 24 support)",
+        "Contract value": "5.9Million"
+      },
+      "structures": [
+        {
+          "headers": [
+            "No.",
+            "Name of Structure",
+            "Total Length (m)",
+            "Span Arrangement",
+            "Type of Superstructure"
+          ],
+          "rows": [
+            [
+              "1.",
+              "Bridge at Hegol River",
+              "27.99 m",
+              "6x6.0 +6 x15.90 + 6x 6.0",
+              "RCC Girder/ RCC Slab"
+            ],
+            [
+              "2.",
+              "Bridge at Hara Gureti River",
+              "23.24 m",
+              "6x6.0 +6 x10.80+ 6x 6.0",
+              "RCC Girder/ RCC Slab"
+            ],
+            [
+              "3",
+              "Bridge at C83-2-007 River",
+              "16.80 m",
+              "6x6.0 +6 x4.80+ 6x 6.05",
+              "RCC Girder/ RCC Slab"
+            ],
+            [
+              "4",
+              "Bridge at Aredu River",
+              "27.99m",
+              "6x6.0 +6 x15.90+ 6x 6.0",
+              "RCC Girder/ RCC Slab"
+            ],
+            [
+              "5",
+              "Bridge at Frwalei River",
+              "27.99m",
+              "6x6.0 +6 x15.90+ 6x 6.0",
+              "RCC Girder/ RCC Slab"
+            ]
+          ]
+        }
+      ],
+      "team": [
+        "Structural Engineer/Team Leader",
+        "Geotechnical/Material Engineer",
+        "Hydrologist/Hydraulic Engineer",
+        "Highway Engineer",
+        "Senior Surveyor",
+        "Environmentalist",
+        "Contract Engineer"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-69.jpg",
+          "caption": "Bridge design, Shashemene Package XI · letter of testimony (page 1)"
+        },
+        {
+          "image": "assets/testimonials/letter-70.jpg",
+          "caption": "Bridge design, Shashemene Package XI · letter of testimony (page 2)"
+        }
+      ],
+      "note": ""
+    }
   },
   {
     "projectName": "Consultancy Service for Construction Supervision of Sansusi – Tatek Kella Town Road Project",
@@ -162,12 +711,124 @@
     ],
     "projectDurationMonths": "36 Months",
     "contractValue": "12.4 Million ETB",
-    "consultancyRole": "Sub Consultancy",
+    "consultancyRole": "Sub-consultant to Alert Engineering PLC",
     "projectStatus": "Completed (100%)",
     "roadLengthKm": 13.56,
     "pavementType": "AC",
     "referenceNo": "S/75/NCB/RFP/GOE/2009EFY",
-    "sourceTestimony": "Amg/22/16-137"
+    "sourceTestimony": "Amg/22/16-137",
+    "dataSheet": {
+      "no": 7,
+      "title": "Construction Supervision of Sansusi – Tatek Kella Town Road Project",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia Region",
+      "status": "Completed · 100%",
+      "statusKey": "completed",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia Region",
+        "Value of our services": "12.4 million ETB (contract)",
+        "Duration · status": "36 Months · Completed · 100%"
+      },
+      "category": [
+        "Construction supervision"
+      ],
+      "objectivesIntro": "ERA needed supervision of the construction of the Sansusi – Tatek Kella town road, an urban road of six lanes (32.50 m to 20.50 m wide) built by ASER Construction Company, including a major bridge at the Gefersa River. The assignment set out to:",
+      "objectives": [
+        "Check construction against the reviewed designs and working drawings.",
+        "Monitor and control construction activities, and coordinate the contractor from the pre-construction stage.",
+        "Control the quality of materials.",
+        "Keep reports and as-built records, and control costs.",
+        "Inspect and certify the completed works."
+      ],
+      "expertiseIntro": "HITCON provided 127 professional staff-months (37 key, 90 support) alongside Alert Engineering PLC.",
+      "expertise": [
+        {
+          "objective": "Design compliance",
+          "brought": "Review of design documents and issuance of working drawings",
+          "disciplines": "Highway, structural and geotechnical engineers"
+        },
+        {
+          "objective": "Programme and construction control",
+          "brought": "Pre-construction contractor monitoring and coordination; monitoring and control of construction activities",
+          "disciplines": "Resident and assistant resident engineers, senior surveyor"
+        },
+        {
+          "objective": "Quality of materials",
+          "brought": "Quality control of materials",
+          "disciplines": "Pavement/material engineer"
+        },
+        {
+          "objective": "Records and cost control",
+          "brought": "Reports and as-built records; fiscal control",
+          "disciplines": "Quantity surveyor, claim expert"
+        },
+        {
+          "objective": "Acceptance of the works",
+          "brought": "Final inspection and certification of works",
+          "disciplines": "Resident engineers"
+        }
+      ],
+      "scope": [
+        "Construction Supervision",
+        "Review of designs documents and issuance of working drawings",
+        "Pre-construction contractor monitoring and coordination",
+        "Monitoring and control of construction activities",
+        "Quality control of materials",
+        "Preparation of reports and maintenance of as-built records",
+        "Fiscal control",
+        "Final inspection and certification of works"
+      ],
+      "snapshot": {
+        "Our role": "Sub-consultant to Alert Engineering PLC",
+        "Contractor": "ASER Construction Company",
+        "Period": "November 2017 – June, 2021",
+        "Duration": "36 Months",
+        "Road length": "13.56 Km",
+        "Pavement type": "AC",
+        "Width": "32.50 m from Km 0+000 to 7+000 and Km 11+560 to 13+554 and 20.50m from 7+000 to 11+560",
+        "Bridge / structure length": "16m",
+        "Professional staff-months": "HITCON: 127 staff-months (37 key, 90 support) · Alert Engineering PLC: 489 staff-months (189 key, 300 support)",
+        "Contract value": "12.4 Million ETB"
+      },
+      "structures": [
+        {
+          "headers": [
+            "No.",
+            "Name of Structure",
+            "Total Length (m)",
+            "Span Arrangement",
+            "Type of Superstructure"
+          ],
+          "rows": [
+            [
+              "1.",
+              "Major Bridge at Gefersa River (9+140)",
+              "16m",
+              "6x20.0 + 1 x 10.0",
+              "RCC Girder/ RCC Slab"
+            ]
+          ]
+        }
+      ],
+      "team": [
+        "Resident Engineer ×3",
+        "Assistant Resident Engineer",
+        "Pavement/Material Engineer",
+        "Structural Engineer ×2",
+        "Highway Engineer",
+        "Quantity Surveyor",
+        "Geotechnical Engineer",
+        "Senior Surveyor",
+        "Claim Expert"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-86.jpg",
+          "caption": "Sansusi – Tatek Kella road · letter of testimony"
+        }
+      ],
+      "note": ""
+    }
   },
   {
     "projectName": "Consultancy service for Road Network Management Support (RNMS) Lot 1: Alemgena, Debre Markos, Combolcha, Adigrat & Gonder",
@@ -188,17 +849,92 @@
     ],
     "projectDurationMonths": "24 Months",
     "contractValue": "13.67 Million ETB",
-    "consultancyRole": "Sole Consultant",
+    "consultancyRole": "Sole consultant",
     "projectStatus": "Completed (100%)",
     "roadLengthKm": 12655,
     "pavementType": "Paved & Unpaved",
     "referenceNo": "S/84/NCB/RFP/GOE/2006EFY",
-    "sourceTestimony": "Am8/13/13-91"
+    "sourceTestimony": "Am8/13/13-91",
+    "dataSheet": {
+      "no": 8,
+      "title": "Road Network Management Support (RNMS) Lot-1:Alemgena, Debre Markos, Combolcha, Adigrat and Gonder Road Network Management Directorates (RNMDS)",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia, Amhara and Tigray Regions",
+      "status": "Completed · 100%",
+      "statusKey": "completed",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia, Amhara and Tigray Regions",
+        "Value of our services": "13.67 million ETB",
+        "Duration · status": "24 Months · Completed · 100%"
+      },
+      "category": [
+        "Road and bridge asset management"
+      ],
+      "objectivesIntro": "ERA needed support in achieving its road asset management objectives across 12,655 km of paved and unpaved roads in the Alemgena, Debre Markos, Combolcha, Adigrat and Gonder directorates. The assignment set out to:",
+      "objectives": [
+        "Assess road condition and analyse the condition of the network.",
+        "Identify the appropriate treatment and estimate quantities and costs.",
+        "Prioritise projects and produce a road maintenance action plan.",
+        "Prepare bidding documents for maintenance projects.",
+        "Identify black spot areas and propose a strategy for safe and green roads."
+      ],
+      "expertiseIntro": "HITCON completed the assignment as sole consultant with 60 professional staff-months (50 key, 10 support) over 24 months.",
+      "expertise": [
+        {
+          "objective": "Understand condition",
+          "brought": "Road condition survey",
+          "disciplines": "Team leader, pavement engineer"
+        },
+        {
+          "objective": "Treatments and costs",
+          "brought": "Identification of maintenance treatments; estimation of quantities and cost",
+          "disciplines": "Pavement engineer"
+        },
+        {
+          "objective": "Priorities and plan",
+          "brought": "Prioritisation and project formulation; road maintenance action plan; bidding documents",
+          "disciplines": "Team leader, pavement engineer"
+        },
+        {
+          "objective": "Safety and sustainability",
+          "brought": "Identification of black spot areas; strategy for safe and green roads",
+          "disciplines": "Transport economist"
+        }
+      ],
+      "scope": [
+        "Make Road Condition Survey",
+        "Identify Required Maintenance treatments",
+        "Estimate Quantity and Cost of the Projects",
+        "Prioritization and Project Formulation",
+        "Prepare Road Maintenance Action Plan",
+        "Prepare Biding Document for Maintenance Projects",
+        "Identify Black Spot Areas on Roads",
+        "Propose a strategy for safe and green Roads"
+      ],
+      "snapshot": {
+        "Our role": "Sole consultant",
+        "Period": "March, 2015 – July, 2017",
+        "Duration": "24 Months",
+        "Road length": "12,655 km",
+        "Pavement type": "paved & Unpaved",
+        "Width": "Various",
+        "Professional staff-months": "HITCON: 60 staff-months (50 key, 10 support)",
+        "Contract value": "13.6Million"
+      },
+      "structures": [],
+      "team": [
+        "Team Leader",
+        "Pavement Engineer",
+        "Transport Economist"
+      ],
+      "testimonials": [],
+      "note": "Client testimonial available on request."
+    }
   },
   {
     "projectName": "Consultancy Services for Establishing National Road Database on Web-based Application & Harmonization at National Level",
     "client": "MOFED",
-    "projectLocation": "SNNP, Amhara, Tigray, Gambella, Benishangul-Gumuz & Afar Regions",
+    "projectLocation": "Amhara, Tigray, Gambella, Benishangul and Gumuz and Afar Regions",
     "serviceCategory": [
       "Technical Assistance Services"
     ],
@@ -211,17 +947,99 @@
     ],
     "projectDurationMonths": "12 Months",
     "contractValue": "27.9 Million ETB",
-    "consultancyRole": "JV",
+    "consultancyRole": "Joint venture with AfriGeoinformation Engineering PLC; Alert Engineering PLC as associate",
     "projectStatus": "Completed (100%)",
     "roadLengthKm": 47500,
     "pavementType": "Paved & Unpaved",
     "referenceNo": "PBS3B3/COP/C-8/1",
-    "sourceTestimony": "Am8/11/20-79"
+    "sourceTestimony": "Am8/11/20-79",
+    "dataSheet": {
+      "no": 9,
+      "title": "Establishing National Road Database On Web Based Application System And Harmonization The System At National Level",
+      "meta": "Ministry of Finance and Economic Development (MoFED) · Amhara, Tigray, Gambella, Benishangul and Gumuz and Afar Regions",
+      "status": "Completed · 100%",
+      "statusKey": "completed",
+      "tiles": {
+        "Client": "MoFED",
+        "Location": "Amhara, Tigray, Gambella, Benishangul and Gumuz and Afar Regions",
+        "Value of our services": "27.9 million ETB",
+        "Duration · status": "12 Months · Completed · 100%"
+      },
+      "category": [
+        "Studies, surveys and data"
+      ],
+      "objectivesIntro": "The Ministry of Finance and Economic Development (MoFED) needed an organised national road inventory and condition survey, recorded on an online web-based application, for roads in the Amhara, Tigray, Gambella, Benishangul-Gumuz and Afar regions. The assignment set out to:",
+      "objectives": [
+        "Develop a web-based GIS application system (ERIMS).",
+        "Carry out the inventory and road condition survey of all roads in the regions covered.",
+        "Edit and encode all the data into the web-based application.",
+        "Assess and analyse the field data in line with the terms of reference.",
+        "Engage stakeholders through steering committee meetings and workshops."
+      ],
+      "expertiseIntro": "The 47,500 km road database was delivered in 12 months through a joint venture with AfriGeoinformation Engineering PLC, with Alert Engineering PLC as associate.",
+      "expertise": [
+        {
+          "objective": "A working national database",
+          "brought": "Development of the web-based GIS application ERIMS using open-source tools",
+          "disciplines": "Project coordinator/team leader, engineers"
+        },
+        {
+          "objective": "Complete field data",
+          "brought": "Inventory and road condition survey of all roads in the regions",
+          "disciplines": "Engineers, survey teams"
+        },
+        {
+          "objective": "Clean, usable data",
+          "brought": "Editing in Arc-GIS, QGIS and map source; encoding of all roads into the application",
+          "disciplines": "Project coordinator/team leader, engineers"
+        },
+        {
+          "objective": "Buy-in and handover",
+          "brought": "Steering committee and stakeholder workshops; soft copies to concerned stakeholders",
+          "disciplines": "Project director, project coordinator"
+        }
+      ],
+      "scope": [
+        "Development of Web based GIS application system (ERIMS) using open source such as postgis and sever",
+        "Inventory and road condition survey for all roads in six regions (SNNPR, Tigray, Afar, Gambela and Bensshangul Gumuz regional state) which consist of major highways (paved and unpaved), urban roads regional roads, URRAP and community roads of above 47,500 km",
+        "Editing all the data using map source, Arc-GIS and QGIS and Encoding of all roads into the web based application system",
+        "Assessment and analysis of the filed in line with TOR requirement",
+        "Submit all softcopies for all concerned stakeholders",
+        "Organize intensive steering committed and stakeholders workshops to incorporate all concerns"
+      ],
+      "snapshot": {
+        "Our role": "Joint venture with AfriGeoinformation Engineering PLC; Alert Engineering PLC as associate",
+        "Period": "Aug. 2014 – Nov. 2015",
+        "Duration": "12 Months",
+        "Road length": "47,500 km",
+        "Pavement type": "Paved & Unpaved",
+        "Width": "7m",
+        "Professional staff-months": "AfriGeoinformation Engineering PLC: 24 staff-months (12 key, 12 support)",
+        "Contract value": "27.9 Million"
+      },
+      "structures": [],
+      "team": [
+        "Project Director",
+        "Project Coordinator/Team Leader ×2",
+        "Engineer ×3"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-74.jpg",
+          "caption": "National road database · testimonial (page 1)"
+        },
+        {
+          "image": "assets/testimonials/letter-75.jpg",
+          "caption": "National road database · testimonial (page 2)"
+        }
+      ],
+      "note": ""
+    }
   },
   {
     "projectName": "Consultancy Services for Bridge Management Support Services Lot 3: Combolcha, Dire Dawa & Shashemene Districts",
     "client": "ERA",
-    "projectLocation": "Combolcha, Dire Dawa & Shashemene Districts",
+    "projectLocation": "Oromia and South Regions",
     "serviceCategory": [
       "Technical Assistance Services"
     ],
@@ -235,543 +1053,1617 @@
     "roadLengthKm": 2964,
     "pavementType": null,
     "referenceNo": "S/79/NCB/RP/GOE/2006EFY",
-    "sourceTestimony": "T-09"
+    "sourceTestimony": "T-09",
+    "dataSheet": {
+      "no": 10,
+      "title": "Bridge Management Support Services Lot:3, Combolcha, Dire Dawa and Shashemene Districts",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia and South Regions",
+      "status": "Completed · 100%",
+      "statusKey": "completed",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia and South Regions",
+        "Value of our services": "11,207,900.00 ETB",
+        "Duration · status": "24 Months · Completed · 100%"
+      },
+      "category": [
+        "Road and bridge asset management"
+      ],
+      "objectivesIntro": "ERA needed to sustain bridge asset management at district level by regular inspection and updating of the bridge database, and to make sure correct and current information and design documents were available for the bridges and culverts along the federal road network. The assignment set out to:",
+      "objectives": [
+        "Update the bridge and culvert database.",
+        "Carry out regular and major inspections of bridges and culverts on the federal roads.",
+        "Assess rehabilitation and replacement needs.",
+        "Revise bridge damage repair specifications and cost analysis documents.",
+        "Supervise bridge and culvert maintenance works."
+      ],
+      "expertiseIntro": "HITCON served the Combolcha, Dire Dawa and Shashemene districts under a two-year contract, led by a project director and project coordinator with bridge engineers and inspectors.",
+      "expertise": [
+        {
+          "objective": "Current information",
+          "brought": "Update of the bridge and culvert database",
+          "disciplines": "Project coordinator/team leader, bridge engineers"
+        },
+        {
+          "objective": "Condition knowledge",
+          "brought": "Regular and major inspection of bridges and culverts",
+          "disciplines": "Bridge inspectors, bridge engineers"
+        },
+        {
+          "objective": "Informed investment",
+          "brought": "Rehabilitation and replacement needs assessment; revision of repair specifications and cost analysis",
+          "disciplines": "Bridge engineers"
+        },
+        {
+          "objective": "Sound repairs",
+          "brought": "Supervision of bridge and culvert maintenance works",
+          "disciplines": "Bridge engineers, bridge inspectors"
+        }
+      ],
+      "scope": [
+        "Update bridge and culvert database.",
+        "Conduct Regular and Major inspection for all bridges/culverts along the Federal roads.",
+        "Make Rehabilitation /Replacement needs assessment.",
+        "Revision of bridge damage repair specification and cost analysis documents.",
+        "Supervise the Bridge/Culvert maintenance works"
+      ],
+      "snapshot": {
+        "Period": "Dec. 2014 – Jan. 2017",
+        "Duration": "24 Months",
+        "Road length": "2964 km",
+        "Width": "Various",
+        "Bridge / structure length": "Various"
+      },
+      "structures": [],
+      "team": [
+        "Project Director",
+        "Project Coordinator/Team Leader",
+        "Bridge Engineer ×3",
+        "Bridge Inspector ×3"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-73.jpg",
+          "caption": "Bridge Management Support Services, Lot 3 · testimonial"
+        },
+        {
+          "image": "assets/testimonials/letter-72.jpg",
+          "caption": "Bridge Management Support Services · testimony of work experience"
+        }
+      ],
+      "note": ""
+    }
   },
-    {
-      "projectName": "Consultancy Services for The Topographic Survey and Study of Gogecha, Modjo And Awash Bridges & Supervision of Awash Bridge",
-      "client": "JICA",
-      "projectLocation": "Afar and Oromia Regions",
-      "serviceCategory": [
-        "Technical Assistance Services",
-        "Construction Supervision Services"
-      ],
-      "specificServicesRendered": [
-        "Topographic Survey",
-        "Study of Existing Bridges",
-        "Supervision of Awash Bridge"
-      ],
-      "projectDurationMonths": "33 Months (April 2010 – January 2013)",
-      "contractValue": "912,800.00 ETB",
-      "consultancyRole": "Sub Consultant",
-      "projectStatus": "Completed (100%)",
-      "roadLengthKm": null,
-      "pavementType": null,
-      "referenceNo": null,
-      "sourceTestimony": "Testimony Reference No. CCI-46A4003-OTH-012-2015"
-    },
-    {
-      "projectName": "Consultancy service for Construction Supervision of Routine and periodic Maintenance Projects under Sodo Road Network and Safety Management Branch Directorates",
-      "client": "ERA",
-      "projectLocation": "Sodo Road Network and Safety Management Branch Directorates",
-      "serviceCategory": [
-        "Construction Supervision Services"
-      ],
-      "specificServicesRendered": [
-        "Supervision of Road maintenance works"
-      ],
-      "projectDurationMonths": "24 Months",
-      "contractValue": "519 million ETB",
-      "consultancyRole": "JV",
-      "projectStatus": "Ongoing (15%)",
-      "roadLengthKm": 3917,
-      "pavementType": "Paved and Unpaved",
-      "referenceNo": null,
-      "sourceTestimony": null
-    },
-    {
-      "projectName": "Consultancy service for Construction Supervision of Routine and periodic Maintenance Projects under Shashemene Road Network and Safety Management Branch Directorates",
-      "client": "ERA",
-      "projectLocation": "Shashemene Road Network and Safety Management Branch Directorates",
-      "serviceCategory": [
-        "Construction Supervision Services"
-      ],
-      "specificServicesRendered": [
-        "Supervision of Road maintenance works"
-      ],
-      "projectDurationMonths": "24 Months",
-      "contractValue": "454 million ETB (including DLP)",
-      "consultancyRole": "Sole Consultant",
-      "projectStatus": "Completed (100%)",
-      "roadLengthKm": 2067,
-      "pavementType": "Paved & Unpaved",
-      "referenceNo": null,
-      "sourceTestimony": null
-    },
-    {
-      "projectName": "Consultancy service for the Construction Supervision of Meno – Fejej - Heavy Maintenance Road Project under Sodo Road Network and Safety Management Directorates",
-      "client": "ERA",
-      "projectLocation": "Sodo Road Network and Safety Management Directorates",
-      "serviceCategory": [
-        "Construction Supervision Services"
-      ],
-      "specificServicesRendered": [
-        "Construction Supervision"
-      ],
-      "projectDurationMonths": "24 Months",
-      "contractValue": "399 million ETB",
-      "consultancyRole": "Joint Venture",
-      "projectStatus": "Completed (100%)",
-      "roadLengthKm": 38,
-      "pavementType": "Unpaved",
-      "referenceNo": null,
-      "sourceTestimony": null
-    },
-    {
-      "projectName": "Consultancy service for the ReCAP Impact case study of low volume roads in Ethiopia",
-      "client": "Cardno Emerging Market (UK) Ltd",
-      "projectLocation": "Ethiopia",
-      "serviceCategory": [
-        "Technical Assistance Services"
-      ],
-      "specificServicesRendered": [
-        "Study"
-      ],
-      "projectDurationMonths": "7 Months",
-      "contractValue": null,
-      "consultancyRole": "Sole Consultant",
-      "projectStatus": "Completed (90%)",
-      "roadLengthKm": null,
-      "pavementType": null,
-      "referenceNo": null,
-      "sourceTestimony": null
-    },
-    {
-      "projectName": "Consultancy service for Monitoring and Evaluation of low volume roads Trial section in Ethiopia",
-      "client": "Cardno Emerging Market (UK) Ltd",
-      "projectLocation": "Ethiopia",
-      "serviceCategory": [
-        "Technical Assistance Services"
-      ],
-      "specificServicesRendered": [
-        "Monitoring and Evaluation"
-      ],
-      "projectDurationMonths": "12 Months",
-      "contractValue": null,
-      "consultancyRole": "JV",
-      "projectStatus": "Completed (100%)",
-      "roadLengthKm": null,
-      "pavementType": null,
-      "referenceNo": null,
-      "sourceTestimony": null
-    },
-    {
-      "projectName": "Consultancy Services For Design and Build of Modjo - Hawassa Highway Project; Phase I: Modjo – Zeway, Lot II: Meki – Zeway Section",
-      "client": "ERA",
-      "projectLocation": "Modjo – Zeway & Meki – Zeway Sections",
-      "serviceCategory": [
-        "Technical Assistance Services"
-      ],
-      "specificServicesRendered": [
-        "Topographic Survey"
-      ],
-      "projectDurationMonths": "4 Months",
-      "contractValue": null,
-      "consultancyRole": "Sub-Consultant",
-      "projectStatus": "Ongoing (15%)",
-      "roadLengthKm": null,
-      "pavementType": null,
-      "referenceNo": null,
-      "sourceTestimony": null
-    },
-    {
-      "projectName": "Consultancy Services For Feasibility Study for possible Financing Consideration of Mieso - Dire Dawa Road Upgrading Project",
-      "client": "ERA",
-      "projectLocation": "Mieso - Dire Dawa",
-      "serviceCategory": [
-        "Technical Assistance Services"
-      ],
-      "specificServicesRendered": [
-        "Feasibility Study"
-      ],
-      "projectDurationMonths": "2 Months",
-      "contractValue": null,
-      "consultancyRole": "Sub-Consultant",
-      "projectStatus": "Completed (100%)",
-      "roadLengthKm": null,
-      "pavementType": null,
-      "referenceNo": null,
-      "sourceTestimony": null
-    },
-    {
-      "projectName": "Consultancy Services For the baseline Environmental Study for Jimma – Agaro – Dedessa River Road Rehabilitation Feasibility Study",
-      "client": "ERA",
-      "projectLocation": "Jimma – Agaro – Dedessa River Road Rehabilitation",
-      "serviceCategory": [
-        "Technical Assistance Services"
-      ],
-      "specificServicesRendered": [
-        "Baseline Environmental Study"
-      ],
-      "projectDurationMonths": "1 Month",
-      "contractValue": null,
-      "consultancyRole": "Sub-Consultant",
-      "projectStatus": "Completed (100%)",
-      "roadLengthKm": null,
-      "pavementType": null,
-      "referenceNo": null,
-      "sourceTestimony": null
-    },
-    {
-      "projectName": "Continuation of Consultancy Services for the Construction Supervision of Mekenajo – Dembidolo Road Upgrading Project (Contract 1: Mekenajo – Ayra)",
-      "client": "ERA",
-      "projectLocation": "Oromia Regions",
-      "serviceCategory": [
-        "Construction Supervision Services"
-      ],
-      "specificServicesRendered": [
-        "Supervision of Road Project"
-      ],
-      "projectDurationMonths": "36 Months (July 2014 – July 2017)",
-      "contractValue": "6 000 000 ETB and 334 800 USD",
-      "consultancyRole": "Sub-Consultant",
-      "projectStatus": "Completed (100%)",
-      "roadLengthKm": 52.06,
-      "pavementType": "AC",
-      "referenceNo": "S/79/ICB/RP/GOE/2006EFY",
-      "sourceTestimony": "Testimony No. T-13"
-    },
-
-      {
-        "projectName": "Consultancy Services for Bridge Management Support Services Lot:1: Alemgena, Sodo, Nekempte and Jimma District",
-        "client": "ERA",
-        "projectLocation": "Oromia and South Regions",
-        "serviceCategory": [
-          "Technical Assistance Services"
-        ],
-        "specificServicesRendered": [
-          "Bridge asset management support services"
-        ],
-        "projectDurationMonths": "24 Months",
-        "contractValue": "11,483,900.00 ETB",
-        "consultancyRole": "Sole Consultant",
-        "projectStatus": "Completed (100%)",
-        "roadLengthKm": 10098,
-        "pavementType": null,
-        "referenceNo": null,
-        "sourceTestimony": null
+  {
+    "projectName": "Consultancy Services for The Topographic Survey and Study of Gogecha, Modjo And Awash Bridges & Supervision of Awash Bridge",
+    "client": "JICA",
+    "projectLocation": "Afar and Oromia Regions",
+    "serviceCategory": [
+      "Technical Assistance Services",
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Topographic Survey",
+      "Study of Existing Bridges",
+      "Supervision of Awash Bridge"
+    ],
+    "projectDurationMonths": "33 Months (April 2010 – January 2013)",
+    "contractValue": "912,800.00 ETB",
+    "consultancyRole": "Sub-consultant to Central Consultants Inc. (Japan)",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": null,
+    "pavementType": null,
+    "referenceNo": null,
+    "sourceTestimony": "Testimony Reference No. CCI-46A4003-OTH-012-2015",
+    "dataSheet": {
+      "no": 14,
+      "title": "Topographic Survey and Study of Gogecha, Modjo And Awash Bridges & Supervision of Awash Bridge",
+      "meta": "JICA · Afar and Oromia Regions",
+      "status": "Completed · 100%",
+      "statusKey": "completed",
+      "tiles": {
+        "Client": "JICA",
+        "Location": "Afar and Oromia Regions",
+        "Value of our services": "912,800.00 ETB",
+        "Duration · status": "Completed · 100%"
       },
-      {
-        "projectName": "Consultancy Services for Detailed Engineering Design and Tender Document Preparation (Phase I) and Construction Supervision (Phase II) of Bridges under Combolcha-3 District (Package, Two Bridges)",
-        "client": "ERA",
-        "projectLocation": "Afar Region",
-        "serviceCategory": [
-          "Engineering Design Services",
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Detailed engineering design of 3 bridges",
-          "Tender document preparation",
-          "Construction supervision"
-        ],
-        "projectDurationMonths": "Phase I: 4 Months; Phase II: 9 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Phase I 100%; Phase II Yet to be Commenced",
-        "roadLengthKm": null,
-        "pavementType": null,
-        "referenceNo": "S/32/NCB/RP/GE/2003EFY",
-        "sourceTestimony": "Testimony No. T-03"
+      "category": [
+        "Studies, surveys and data"
+      ],
+      "objectivesIntro": "JICA’s project for the replacement of the Awash Bridge on the A1 trunk road needed topographic surveys and studies of three bridges (Gogecha, Modjo and Awash), and supervision of the Awash Bridge. The assignment set out to study the three bridges and survey them in detail so that each could be replaced with a new one. It set out to:",
+      "objectives": [
+        "Study the project areas.",
+        "Survey the existing bridge sites in detail.",
+        "Survey the new sites in detail.",
+        "Prepare a detailed report."
+      ],
+      "expertiseIntro": "HITCON worked as sub-consultant to Central Consultants Inc. (Japan) for JICA in the Afar and Oromia regions.",
+      "expertise": [
+        {
+          "objective": "Understand the sites",
+          "brought": "Study of the areas",
+          "disciplines": "Project coordinator/team leader, engineer"
+        },
+        {
+          "objective": "Accurate survey data",
+          "brought": "Detailed topographic surveying of existing and new sites",
+          "disciplines": "Senior surveyor, inspector"
+        },
+        {
+          "objective": "Usable drawings and report",
+          "brought": "Preparation of the detailed report",
+          "disciplines": "CADD engineer, engineer"
+        }
+      ],
+      "scope": [
+        "Study the areas",
+        "Make detail topographic surveying of the existing sites",
+        "Make detail topographic surveying of the new sites",
+        "Preparation of Detail Report"
+      ],
+      "snapshot": {
+        "Our role": "Sub-consultant to Central Consultants Inc. (Japan)",
+        "Period": "April 2010 – Jan. 2013"
       },
-      {
-        "projectName": "Consultancy Services for Detailed Engineering Design and Tender Document Preparation (Phase I) and Construction Supervision (Phase II) of Bridge under Adigrat District (64 m Span Bridge)",
-        "client": "ERA",
-        "projectLocation": "Tigray Region",
-        "serviceCategory": [
-          "Engineering Design Services",
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Detailed engineering design of bridge",
-          "Tender document preparation",
-          "Construction supervision"
-        ],
-        "projectDurationMonths": "Phase I: 4 Months; Phase II: 9 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Phase I 100%; Phase II 100%",
-        "roadLengthKm": null,
-        "pavementType": null,
-        "referenceNo": "S/29/NCB/RP/GE/2003EFY",
-        "sourceTestimony": "Testimony No. T-03"
+      "structures": [
+        {
+          "headers": [
+            "No.",
+            "Name of Structure",
+            "Total Length (m)",
+            "Span Arrangement",
+            "Type of Superstructure"
+          ],
+          "rows": [
+            [
+              "1.",
+              "Major Bridge at ____ River (43+500)",
+              "130",
+              "6x20.0 + 1 x 10.0",
+              "RCC Girder/ RCC Slab"
+            ],
+            [
+              "2.",
+              "Flyover at Ch. 49+500",
+              "200",
+              "3 x 32.0",
+              "PCC Slab"
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "team": [
+        "Project Coordinator/Team Leader",
+        "Engineer",
+        "CADD Engineer",
+        "Senior Surveyor",
+        "Inspector"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-76.jpg",
+          "caption": "Awash Bridge replacement · letter of confirmation (Central Consultant Inc.)"
+        }
+      ],
+      "note": ""
+    }
+  },
+  {
+    "projectName": "Consultancy service for Construction Supervision of Routine and periodic Maintenance Projects under Sodo Road Network and Safety Management Branch Directorates",
+    "client": "ERA",
+    "projectLocation": "Sodo Road Network and Safety Management Branch Directorates",
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of Road maintenance works"
+    ],
+    "projectDurationMonths": "24 Months",
+    "contractValue": "519 million ETB",
+    "consultancyRole": "JV",
+    "projectStatus": "Ongoing (15%)",
+    "roadLengthKm": 3917,
+    "pavementType": "Paved and Unpaved",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Consultancy service for Construction Supervision of Routine and periodic Maintenance Projects under Shashemene Road Network and Safety Management Branch Directorates",
+    "client": "ERA",
+    "projectLocation": "Shashemene Road Network and Safety Management Branch Directorates",
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of Road maintenance works"
+    ],
+    "projectDurationMonths": "24 Months",
+    "contractValue": "454 million ETB (including DLP)",
+    "consultancyRole": "Sole Consultant",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": 2067,
+    "pavementType": "Paved & Unpaved",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Consultancy service for the Construction Supervision of Meno – Fejej - Heavy Maintenance Road Project under Sodo Road Network and Safety Management Directorates",
+    "client": "ERA",
+    "projectLocation": "Sodo Road Network and Safety Management Directorates",
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Construction Supervision"
+    ],
+    "projectDurationMonths": "24 Months",
+    "contractValue": "399 million ETB",
+    "consultancyRole": "Joint Venture",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": 38,
+    "pavementType": "Unpaved",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Consultancy service for the ReCAP Impact case study of low volume roads in Ethiopia",
+    "client": "Cardno Emerging Market (UK) Ltd",
+    "projectLocation": "Ethiopia",
+    "serviceCategory": [
+      "Technical Assistance Services"
+    ],
+    "specificServicesRendered": [
+      "Study"
+    ],
+    "projectDurationMonths": "7 Months",
+    "contractValue": null,
+    "consultancyRole": "Sole Consultant",
+    "projectStatus": "Completed (90%)",
+    "roadLengthKm": null,
+    "pavementType": null,
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Consultancy service for Monitoring and Evaluation of low volume roads Trial section in Ethiopia",
+    "client": "Cardno Emerging Market (UK) Ltd",
+    "projectLocation": "Ethiopia",
+    "serviceCategory": [
+      "Technical Assistance Services"
+    ],
+    "specificServicesRendered": [
+      "Monitoring and Evaluation"
+    ],
+    "projectDurationMonths": "12 Months",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": null,
+    "pavementType": null,
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Consultancy Services For Design and Build of Modjo - Hawassa Highway Project; Phase I: Modjo – Zeway, Lot II: Meki – Zeway Section",
+    "client": "ERA",
+    "projectLocation": "Modjo – Zeway & Meki – Zeway Sections",
+    "serviceCategory": [
+      "Technical Assistance Services"
+    ],
+    "specificServicesRendered": [
+      "Topographic Survey"
+    ],
+    "projectDurationMonths": "4 Months",
+    "contractValue": null,
+    "consultancyRole": "Sub-Consultant",
+    "projectStatus": "Ongoing (15%)",
+    "roadLengthKm": null,
+    "pavementType": null,
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Consultancy Services For Feasibility Study for possible Financing Consideration of Mieso - Dire Dawa Road Upgrading Project",
+    "client": "ERA",
+    "projectLocation": "Mieso - Dire Dawa",
+    "serviceCategory": [
+      "Technical Assistance Services"
+    ],
+    "specificServicesRendered": [
+      "Feasibility Study"
+    ],
+    "projectDurationMonths": "2 Months",
+    "contractValue": null,
+    "consultancyRole": "Sub-Consultant",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": null,
+    "pavementType": null,
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Consultancy Services For the baseline Environmental Study for Jimma – Agaro – Dedessa River Road Rehabilitation Feasibility Study",
+    "client": "ERA",
+    "projectLocation": "Jimma – Agaro – Dedessa River Road Rehabilitation",
+    "serviceCategory": [
+      "Technical Assistance Services"
+    ],
+    "specificServicesRendered": [
+      "Baseline Environmental Study"
+    ],
+    "projectDurationMonths": "1 Month",
+    "contractValue": null,
+    "consultancyRole": "Sub-Consultant",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": null,
+    "pavementType": null,
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Continuation of Consultancy Services for the Construction Supervision of Mekenajo – Dembidolo Road Upgrading Project (Contract 1: Mekenajo – Ayra)",
+    "client": "ERA",
+    "projectLocation": "Oromia Regions",
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of Road Project"
+    ],
+    "projectDurationMonths": "33 Months",
+    "contractValue": "6 000 000 ETB and 334 800 USD",
+    "consultancyRole": "Sub-consultant; Sheladia as associate",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": 52.06,
+    "pavementType": "AC",
+    "referenceNo": "S/79/ICB/RP/GOE/2006EFY",
+    "sourceTestimony": "Testimony No. T-13",
+    "dataSheet": {
+      "no": 11,
+      "title": "Continuation of Consultancy Services for the Construction Supervision of Mekenajo – Dembidolo Road Upgrading Project (Contract 1: Mekenajo – Ayra)",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia Regions",
+      "status": "Completed · 100%",
+      "statusKey": "completed",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia Regions",
+        "Value of our services": "9,144,160.00 ETB",
+        "Duration · status": "33 Months · Completed · 100%"
       },
-      {
-        "projectName": "Detailed Engineering Design and Construction Supervision of Zarema-Adiarkai-Shire Road Upgrading Project",
-        "client": "ERA",
-        "projectLocation": null,
-        "serviceCategory": [
-          "Engineering Design Services",
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Detailed engineering design",
-          "Construction supervision"
-        ],
-        "projectDurationMonths": "8 Months (Design) and 36 Months (Supervision)",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Design 100%; Supervision 80%",
-        "roadLengthKm": 140,
-        "pavementType": "AC",
-        "referenceNo": null,
-        "sourceTestimony": null
+      "category": [
+        "Construction supervision"
+      ],
+      "objectivesIntro": "ERA needed continued supervision of the upgrading of the Mekenajo – Dembidolo road, Contract 1 (Mekenajo – Ayra), from gravel to asphalt paved standard with geometric improvement of the alignment and improvement or reconstruction of minor structures. The road is 52.6 km in total, of which this lot covers about 30 km; works were undertaken by ERA’s own force. The assignment set out to:",
+      "objectives": [
+        "Monitor and coordinate the contractor from the pre-construction stage.",
+        "Monitor and control construction activities.",
+        "Control the quality of materials.",
+        "Prepare reports and as-built records, and control costs.",
+        "Carry out final inspection and certify the works."
+      ],
+      "expertiseIntro": "HITCON provided 337 professional staff-months (83 key, 254 support) with Sheladia providing 45 key staff-months.",
+      "expertise": [
+        {
+          "objective": "Programme and construction control",
+          "brought": "Pre-construction contractor monitoring and coordination; monitoring and control of construction activities",
+          "disciplines": "Assistant resident engineer, highway engineer"
+        },
+        {
+          "objective": "Quality of materials",
+          "brought": "Quality control of materials",
+          "disciplines": "Pavement/material engineer, geotechnical engineer"
+        },
+        {
+          "objective": "Records and cost control",
+          "brought": "Reports and as-built records; fiscal control",
+          "disciplines": "Quantity surveyor"
+        },
+        {
+          "objective": "Safe, sustainable works",
+          "brought": "Specialist input",
+          "disciplines": "Environmentalist, structural engineer"
+        },
+        {
+          "objective": "Acceptance of the works",
+          "brought": "Final inspection and certification of works",
+          "disciplines": "Supervision team"
+        }
+      ],
+      "scope": [
+        "Pre-construction contractor monitoring and coordination",
+        "Monitoring and control of construction activities",
+        "Quality control of materials",
+        "Preparation of reports and as-built records",
+        "Fiscal control",
+        "Final inspection and certification of works",
+        "Overall Construction Supervision"
+      ],
+      "snapshot": {
+        "Our role": "Sub-consultant; Sheladia as associate",
+        "Contractor": "ERA own force",
+        "Period": "July 2014 – July 2017",
+        "Duration": "33 Months",
+        "Road length": "52.06 km",
+        "Pavement type": "AC",
+        "Width": "7m",
+        "Professional staff-months": "Sheladia: 45 staff-months (45 key) · HITCON: 337 staff-months (83 key, 254 support)",
+        "Contract value": "6.0 million and 334,800 USD"
       },
-      {
-        "projectName": "Supervision of Periodic Maintenance Works of Assossa-Daleti-Baruda Road Project",
-        "client": "ERA",
-        "projectLocation": null,
-        "serviceCategory": [
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Supervision of periodic maintenance works"
-        ],
-        "projectDurationMonths": "12 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Completed (100%)",
-        "roadLengthKm": 120,
-        "pavementType": "Gravel",
-        "referenceNo": null,
-        "sourceTestimony": null
+      "structures": [
+        {
+          "headers": [
+            "No.",
+            "Name of Structure",
+            "Total Length (m)",
+            "Span Arrangement",
+            "Type of Superstructure"
+          ],
+          "rows": [
+            [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "team": [
+        "Assistant Resident Engineer",
+        "Pavement/Material Engineer",
+        "Geotechnical Engineer",
+        "Quantity Surveyor ×2",
+        "Environmentalist",
+        "Highway Engineer",
+        "Structural Engineer"
+      ],
+      "testimonials": [],
+      "note": "Client testimonial available on request."
+    }
+  },
+  {
+    "projectName": "Consultancy Services for Bridge Management Support Services Lot:1: Alemgena, Sodo, Nekempte and Jimma District",
+    "client": "ERA",
+    "projectLocation": "Oromia and South Regions",
+    "serviceCategory": [
+      "Technical Assistance Services"
+    ],
+    "specificServicesRendered": [
+      "Bridge asset management support services"
+    ],
+    "projectDurationMonths": "24 Months",
+    "contractValue": "11,483,900.00 ETB",
+    "consultancyRole": "Sole consultant",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": 10098,
+    "pavementType": null,
+    "referenceNo": null,
+    "sourceTestimony": null,
+    "dataSheet": {
+      "no": 12,
+      "title": "Bridge Management Support Services Lot:1, Alemgena, Sodo, Nekempte and Jimma District",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia & South Regions",
+      "status": "Completed · 100%",
+      "statusKey": "completed",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia & South Regions",
+        "Value of our services": "11,483,900.00 ETB",
+        "Duration · status": "24 Months · Completed · 100%"
       },
-      {
-        "projectName": "Supervision of Periodic Maintenance Works of Nekempt-Dedessa Road Project",
-        "client": "ERA",
-        "projectLocation": null,
-        "serviceCategory": [
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Supervision of periodic maintenance works"
-        ],
-        "projectDurationMonths": "12 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Completed (100%)",
-        "roadLengthKm": 32,
-        "pavementType": "Gravel",
-        "referenceNo": null,
-        "sourceTestimony": null
+      "category": [
+        "Road and bridge asset management"
+      ],
+      "objectivesIntro": "ERA needed to sustain bridge asset management at district level by regular inspection and updating of the bridge database, and to make sure correct and current information and design documents were available for the bridges and culverts along the federal road network. The assignment also aimed to build district capacity. It set out to:",
+      "objectives": [
+        "Update the bridge and culvert database and keep it current and reliable.",
+        "Carry out regular and major inspections of all bridges and culverts on the federal roads.",
+        "Assess rehabilitation and replacement needs and revise repair specifications and cost analysis.",
+        "Supervise bridge and culvert maintenance works.",
+        "Assist the ERA districts to implement the 5-year master plan for bridge rehabilitation, and build district capacity in inspection, repair and asset management."
+      ],
+      "expertiseIntro": "Across the Alemgena, Soddo, Nekempt and Jimma districts, HITCON provided 315 professional staff-months (243 key, 72 support) as sole consultant.",
+      "expertise": [
+        {
+          "objective": "Reliable data",
+          "brought": "Database update and current, reliable bridge information",
+          "disciplines": "Computer programmer, senior bridge engineers"
+        },
+        {
+          "objective": "Condition knowledge",
+          "brought": "Regular and major inspection of bridges and culverts",
+          "disciplines": "Bridge inspectors, senior bridge engineers"
+        },
+        {
+          "objective": "Investment planning",
+          "brought": "Rehabilitation/replacement needs; repair specifications and cost analysis; support to the 5-year master plan",
+          "disciplines": "Senior bridge engineers, contract engineer"
+        },
+        {
+          "objective": "Lasting capacity",
+          "brought": "Building district capacity in inspection, repair and asset management",
+          "disciplines": "Project director, senior bridge engineers"
+        }
+      ],
+      "scope": [
+        "Update bridge and culvert database.",
+        "Conduct Regular and Major inspection for all bridges/culverts along the Federal roads.",
+        "Make Rehabilitation /Replacement needs assessment.",
+        "Revision of bridge damage repair specification and cost analysis documents.",
+        "Supervise the Bridge/Culvert maintenance works.",
+        "To assist ERA district in implementation of the 5 years’ master plan for bridge’s rehabilitation",
+        "To assure availability of current and regularly updated reliable bridge",
+        "To build district capacity in bridge inspection repair and asset management activities"
+      ],
+      "snapshot": {
+        "Our role": "Sole consultant",
+        "Period": "August 2012 – July 2014",
+        "Duration": "24 Months",
+        "Road length": "10,098 km",
+        "Width": "Various",
+        "Bridge / structure length": "Various",
+        "Professional staff-months": "HITCON: 315 staff-months (243 key, 72 support)"
       },
-      {
-        "projectName": "Supervision of Periodic Maintenance Works of Dongoro-Makabilla Road Project",
-        "client": "ERA",
-        "projectLocation": null,
-        "serviceCategory": [
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Supervision of periodic maintenance works"
-        ],
-        "projectDurationMonths": "12 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Completed (100%)",
-        "roadLengthKm": 30,
-        "pavementType": "Gravel",
-        "referenceNo": null,
-        "sourceTestimony": null
+      "structures": [
+        {
+          "headers": [
+            "No.",
+            "District",
+            "Km coverage",
+            "Bridges",
+            "Culverts"
+          ],
+          "rows": [
+            [
+              "Lot 1",
+              "Alemgena",
+              "3540",
+              "575",
+              "4028"
+            ],
+            [
+              "",
+              "Soddo",
+              "1746",
+              "154",
+              "1468"
+            ],
+            [
+              "",
+              "Nekempt",
+              "1325",
+              "195",
+              "1503"
+            ],
+            [
+              "",
+              "Jimma",
+              "182",
+              "182",
+              "3315"
+            ]
+          ]
+        }
+      ],
+      "team": [
+        "Project Director",
+        "Senior Bridge Engineer ×4",
+        "Contract Engineer",
+        "Bridge Inspector ×4",
+        "Computer Programmer"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-72.jpg",
+          "caption": "Bridge Management Support Services · testimony of work experience"
+        }
+      ],
+      "note": ""
+    }
+  },
+  {
+    "projectName": "Consultancy Services for Detailed Engineering Design and Tender Document Preparation (Phase I) and Construction Supervision (Phase II) of Bridges under Combolcha-3 District (Package, Two Bridges)",
+    "client": "ERA",
+    "projectLocation": "Afar Region",
+    "serviceCategory": [
+      "Engineering Design Services",
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Detailed engineering design of 3 bridges",
+      "Tender document preparation",
+      "Construction supervision"
+    ],
+    "projectDurationMonths": "8 Months for Design and 36 Month Supervision",
+    "contractValue": "3.5 million ETB",
+    "consultancyRole": "Associated consultant: DETAR (joint venture)",
+    "projectStatus": "Design Completed (100%)",
+    "roadLengthKm": null,
+    "pavementType": null,
+    "referenceNo": "S/32/NCB/RP/GE/2003EFY",
+    "sourceTestimony": "Testimony No. T-03",
+    "dataSheet": {
+      "no": 18,
+      "title": "Detailed Engineering Design and Tender Document Preparation (as Phase I) and Construction Supervision (as Phase II) of Bridges project under Combolcha-3 District/Package (Two Bridges)",
+      "meta": "Ethiopian Roads Authority (ERA) · Afar Region",
+      "status": "Design completed · 100%",
+      "statusKey": "design",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Afar Region",
+        "Value of our services": "3.5 million ETB",
+        "Duration · status": "8 Months for Design and 36 Month Supervision · Design completed · 100%"
       },
-      {
-        "projectName": "Supervision of Periodic Maintenance Works of Gedo-Fincha Road Project",
-        "client": "ERA",
-        "projectLocation": null,
-        "serviceCategory": [
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Supervision of periodic maintenance works"
-        ],
-        "projectDurationMonths": "12 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Ongoing",
-        "roadLengthKm": 32,
-        "pavementType": "Gravel",
-        "referenceNo": null,
-        "sourceTestimony": null
+      "category": [
+        "Design and tender documents"
+      ],
+      "objectivesIntro": "ERA needed the detailed engineering design and tender documents for the Guma Bridge (29 m span) under the Combolcha-3 District/Package, as Phase I, with construction supervision as Phase II. The assignment set out to:",
+      "objectives": [
+        "Assess the surrounding area and prepare preliminary designs for the possible bridge types.",
+        "Prepare detailed construction drawings, plans and sections, technical specifications and design calculations.",
+        "Perform the environmental impact assessment and design mitigation measures.",
+        "Prepare final, complete tender documents for client approval."
+      ],
+      "expertiseIntro": "The design phase ran for 8 months, with 36 months of supervision as Phase II, and was delivered with DETAR.",
+      "expertise": [
+        {
+          "objective": "The right bridge type",
+          "brought": "Assessment of the surrounding area; preliminary designs for different types",
+          "disciplines": "Structural engineer, hydrologist, senior surveyor"
+        },
+        {
+          "objective": "Buildable design",
+          "brought": "Detailed construction drawings, technical specification and design calculations",
+          "disciplines": "Structural engineer, CADD engineer"
+        },
+        {
+          "objective": "Environmental compliance",
+          "brought": "Environmental impact assessment and mitigation design",
+          "disciplines": "Environmentalist"
+        },
+        {
+          "objective": "Ready for procurement",
+          "brought": "Final and complete tender documents",
+          "disciplines": "Contract engineer, quantity surveyor, project coordinator/team leader"
+        }
+      ],
+      "scope": [
+        "Asses the surrounding area of the project , prepare preliminary design for possible different types (at least 3 alternative s ) in order to select by comparing its length, cost, aesthetic value and other consideration.",
+        "Prepare the detailed construction drawings, plan and section, technical specification, detailed design calculation, BOQ and Engineer’s cost estimate for the new proposed s.",
+        "Perform environmental impact assessment, design of mitigation measures for their ultimate quantification and inclusion in the BOQ and technical specification.",
+        "Prepare final and complete tender documents for the new proposed with prior approval/agreement of the client."
+      ],
+      "snapshot": {
+        "Our role": "Associated consultant: DETAR (joint venture)",
+        "Period": "September 2011 – Jan. 2012 Design",
+        "Duration": "8 Months for Design and 36 Month Supervision",
+        "Bridge / structure length": "16.7"
       },
-      {
-        "projectName": "Supervision of Periodic Maintenance Works of Mendi-Daleti Road Project",
-        "client": "ERA",
-        "projectLocation": null,
-        "serviceCategory": [
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Supervision of periodic maintenance works"
-        ],
-        "projectDurationMonths": "12 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Ongoing",
-        "roadLengthKm": 38,
-        "pavementType": "Gravel",
-        "referenceNo": null,
-        "sourceTestimony": null
+      "structures": [
+        {
+          "headers": [
+            "No.",
+            "Name of Structure",
+            "Total Length (m)",
+            "Span Arrangement",
+            "Type of Superstructure"
+          ],
+          "rows": [
+            [
+              "1.",
+              "Major Bridge at Dear Bure River",
+              "16",
+              "7+2x16.3+7",
+              "RCDG"
+            ],
+            [
+              "2",
+              "Major Bridge at Gumma River",
+              "16",
+              "7+2x16.3+7",
+              "RCDG"
+            ]
+          ]
+        }
+      ],
+      "team": [
+        "Project Director",
+        "Project Coordinator/Team Leader",
+        "Hydrologist",
+        "CADD Engineer",
+        "Senior Surveyor",
+        "Contract Engineer",
+        "Resident Engineer",
+        "Structural Engineer",
+        "Quantity Surveyor",
+        "Environmentalist"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-79.jpg",
+          "caption": "Adigrat and Combolcha-3 bridges · office memo"
+        }
+      ],
+      "note": ""
+    }
+  },
+  {
+    "projectName": "Consultancy Services for Detailed Engineering Design and Tender Document Preparation (Phase I) and Construction Supervision (Phase II) of Bridge under Adigrat District (64 m Span Bridge)",
+    "client": "ERA",
+    "projectLocation": "Tigray Region",
+    "serviceCategory": [
+      "Engineering Design Services",
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Detailed engineering design of bridge",
+      "Tender document preparation",
+      "Construction supervision"
+    ],
+    "projectDurationMonths": "Phase I: 4 Months; Phase II: 9 Months",
+    "contractValue": "3.5 million",
+    "consultancyRole": "Joint venture with DETAR",
+    "projectStatus": "Design Completed (100%)",
+    "roadLengthKm": null,
+    "pavementType": null,
+    "referenceNo": "S/29/NCB/RP/GE/2003EFY",
+    "sourceTestimony": "Testimony No. T-03",
+    "dataSheet": {
+      "no": 19,
+      "title": "Detailed Engineering Design and Tender Document Preparation (as Phase I) and Construction Supervision (as Phase II) of a Bridge project under Adigrat District/Package (64m Span Bridge)",
+      "meta": "Ethiopian Roads Authority (ERA) · Tigray Region",
+      "status": "Design completed · 100%",
+      "statusKey": "design",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Tigray Region",
+        "Value of our services": "3.5 million ETB",
+        "Duration · status": "Design completed · 100%"
       },
-      {
-        "projectName": "Supervision of Periodic Maintenance Works of Jijiga-Teferiber Road Project",
-        "client": "ERA",
-        "projectLocation": null,
-        "serviceCategory": [
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Supervision of periodic maintenance works"
-        ],
-        "projectDurationMonths": "12 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Completed (100%)",
-        "roadLengthKm": 36,
-        "pavementType": "Gravel",
-        "referenceNo": null,
-        "sourceTestimony": null
+      "category": [
+        "Design and tender documents"
+      ],
+      "objectivesIntro": "ERA needed the detailed engineering design and tender documents for the Giba River bridge (64 m span) under the Adigrat District/Package, as Phase I, with construction supervision as Phase II. The assignment set out to:",
+      "objectives": [
+        "Assess the surrounding area and prepare preliminary designs for the possible bridge types.",
+        "Prepare detailed construction drawings, plans and sections, technical specifications and design calculations.",
+        "Perform the environmental impact assessment and design mitigation measures.",
+        "Prepare final, complete tender documents for client approval."
+      ],
+      "expertiseIntro": "HITCON delivered the design phase in a joint venture with DETAR, with 36 months of supervision as Phase II.",
+      "expertise": [
+        {
+          "objective": "The right bridge type",
+          "brought": "Assessment of the surrounding area; preliminary designs for different types",
+          "disciplines": "Structural engineer, hydrologist, senior surveyor"
+        },
+        {
+          "objective": "Buildable design",
+          "brought": "Detailed construction drawings, technical specification and design calculations",
+          "disciplines": "Structural engineer, CADD engineer"
+        },
+        {
+          "objective": "Environmental compliance",
+          "brought": "Environmental impact assessment and mitigation design",
+          "disciplines": "Environmentalist"
+        },
+        {
+          "objective": "Ready for procurement",
+          "brought": "Final and complete tender documents",
+          "disciplines": "Contract engineer, quantity surveyor, project coordinator/team leader"
+        }
+      ],
+      "scope": [
+        "Asses the surrounding area of the project , prepare preliminary design for possible different types (at least 3 alternative s ) in order to select by comparing its length, cost, aesthetic value and other consideration.",
+        "Prepare the detailed construction drawings, plan and section, technical specification, detailed design calculation, BOQ and Engineer’s cost estimate for the new proposed s.",
+        "Perform environmental impact assessment, design of mitigation measures for their ultimate quantification and inclusion in the BOQ and technical specification.",
+        "Prepare final and complete tender documents for the new proposed with prior approval/agreement of the client."
+      ],
+      "snapshot": {
+        "Our role": "Joint venture with DETAR",
+        "Period": "September 2011 – Jan. 2012 Design",
+        "Bridge / structure length": "64m",
+        "Contract value": "3.5 million"
       },
-    
-      {
-        "projectName": "Supervision of Periodic Maintenance Works of Harer-Jarso Road Project",
-        "client": "ERA",
-        "projectLocation": "Harer and Jarso Districts",
-        "serviceCategory": [
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Supervision of periodic maintenance works",
-          "Quality control",
-          "Progress monitoring"
-        ],
-        "projectDurationMonths": "12 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Completed (100%)",
-        "roadLengthKm": 25,
-        "pavementType": "Gravel",
-        "referenceNo": null,
-        "sourceTestimony": null
+      "structures": [
+        {
+          "headers": [
+            "No.",
+            "Name of Structure",
+            "Total Length (m)",
+            "Span Arrangement",
+            "Type of Superstructure"
+          ],
+          "rows": [
+            [
+              "1.",
+              "Major Bridge at Giba River",
+              "64",
+              "19.33+2x19.25 + 19.33",
+              "RCDG"
+            ]
+          ]
+        }
+      ],
+      "team": [
+        "Project Director",
+        "Project Coordinator/Team Leader",
+        "Hydrologist",
+        "CADD Engineer",
+        "Senior Surveyor",
+        "Contract Engineer",
+        "Resident Engineer",
+        "Structural Engineer",
+        "Quantity Surveyor",
+        "Environmentalist"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-79.jpg",
+          "caption": "Adigrat and Combolcha-3 bridges · office memo"
+        }
+      ],
+      "note": ""
+    }
+  },
+  {
+    "projectName": "Detailed Engineering Design and Construction Supervision of Zarema-Adiarkai-Shire Road Upgrading Project",
+    "client": "ERA",
+    "projectLocation": null,
+    "serviceCategory": [
+      "Engineering Design Services",
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Detailed engineering design",
+      "Construction supervision"
+    ],
+    "projectDurationMonths": "8 Months (Design) and 36 Months (Supervision)",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Design 100%; Supervision 80%",
+    "roadLengthKm": 140,
+    "pavementType": "AC",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Supervision of Periodic Maintenance Works of Assossa-Daleti-Baruda Road Project",
+    "client": "ERA",
+    "projectLocation": null,
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of periodic maintenance works"
+    ],
+    "projectDurationMonths": "12 Months",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": 120,
+    "pavementType": "Gravel",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Supervision of Periodic Maintenance Works of Nekempt-Dedessa Road Project",
+    "client": "ERA",
+    "projectLocation": null,
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of periodic maintenance works"
+    ],
+    "projectDurationMonths": "12 Months",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": 32,
+    "pavementType": "Gravel",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Supervision of Periodic Maintenance Works of Dongoro-Makabilla Road Project",
+    "client": "ERA",
+    "projectLocation": null,
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of periodic maintenance works"
+    ],
+    "projectDurationMonths": "12 Months",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": 30,
+    "pavementType": "Gravel",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Supervision of Periodic Maintenance Works of Gedo-Fincha Road Project",
+    "client": "ERA",
+    "projectLocation": null,
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of periodic maintenance works"
+    ],
+    "projectDurationMonths": "12 Months",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Ongoing",
+    "roadLengthKm": 32,
+    "pavementType": "Gravel",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Supervision of Periodic Maintenance Works of Mendi-Daleti Road Project",
+    "client": "ERA",
+    "projectLocation": null,
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of periodic maintenance works"
+    ],
+    "projectDurationMonths": "12 Months",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Ongoing",
+    "roadLengthKm": 38,
+    "pavementType": "Gravel",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Supervision of Periodic Maintenance Works of Jijiga-Teferiber Road Project",
+    "client": "ERA",
+    "projectLocation": null,
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of periodic maintenance works"
+    ],
+    "projectDurationMonths": "12 Months",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": 36,
+    "pavementType": "Gravel",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Supervision of Periodic Maintenance Works of Harer-Jarso Road Project",
+    "client": "ERA",
+    "projectLocation": "Harer and Jarso Districts",
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of periodic maintenance works",
+      "Quality control",
+      "Progress monitoring"
+    ],
+    "projectDurationMonths": "12 Months",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": 25,
+    "pavementType": "Gravel",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Supervision of Periodic Maintenance Works of Gelemso-Mechara Road Project",
+    "client": "ERA",
+    "projectLocation": "Gelemso and Mechara Districts",
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of periodic maintenance works",
+      "Quality control",
+      "Progress monitoring"
+    ],
+    "projectDurationMonths": "12 Months",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": 32,
+    "pavementType": "Gravel",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Supervision of Periodic Maintenance Works of Babile-Fik Road Project",
+    "client": "ERA",
+    "projectLocation": "Babile and Fik Districts",
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of periodic maintenance works",
+      "Quality control",
+      "Progress monitoring"
+    ],
+    "projectDurationMonths": "12 Months",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": 120,
+    "pavementType": "Gravel",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Supervision of Periodic Maintenance Works of Adele-Grawa Road Project",
+    "client": "ERA",
+    "projectLocation": "Adele and Grawa Districts",
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of periodic maintenance works",
+      "Quality control",
+      "Progress monitoring"
+    ],
+    "projectDurationMonths": "12 Months",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Ongoing",
+    "roadLengthKm": 30,
+    "pavementType": "Gravel",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Supervision of Periodic Maintenance Works of Bike-Afdem Road Project",
+    "client": "ERA",
+    "projectLocation": "Bike and Afdem Districts",
+    "serviceCategory": [
+      "Construction Supervision Services"
+    ],
+    "specificServicesRendered": [
+      "Supervision of periodic maintenance works",
+      "Quality control",
+      "Progress monitoring"
+    ],
+    "projectDurationMonths": "12 Months",
+    "contractValue": null,
+    "consultancyRole": "JV",
+    "projectStatus": "Ongoing",
+    "roadLengthKm": 30,
+    "pavementType": "Gravel",
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Procurement Of Consultants For Engineering Services Of Package IV Projects",
+    "client": "ERA",
+    "projectLocation": "Ethiopia",
+    "serviceCategory": [
+      "Technical Assistance Services"
+    ],
+    "specificServicesRendered": [
+      "Procurement of consultants for engineering services of Package IV Projects"
+    ],
+    "projectDurationMonths": "5 Months",
+    "contractValue": null,
+    "consultancyRole": "Sub-consultant",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": null,
+    "pavementType": null,
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Procurement Of Consultants For Engineering Services Of Package III Projects",
+    "client": "ERA",
+    "projectLocation": "Ethiopia",
+    "serviceCategory": [
+      "Technical Assistance Services"
+    ],
+    "specificServicesRendered": [
+      "Procurement of consultants for engineering services of Package III Projects"
+    ],
+    "projectDurationMonths": "5 Months",
+    "contractValue": null,
+    "consultancyRole": "Sub-consultant",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": null,
+    "pavementType": null,
+    "referenceNo": null,
+    "sourceTestimony": null
+  },
+  {
+    "projectName": "Bridge Management Support Services Lot:3, Jimma, Debre Markos And Nekempt District",
+    "client": "ERA",
+    "projectLocation": "Oromia Regions",
+    "serviceCategory": [
+      "Technical Assistance Services"
+    ],
+    "specificServicesRendered": [
+      "Maintain Inventory of structures, Major and regular inspection and supervision of maintenance works of defects identified during inspections. BMS Database updating and preparation of rehabilitation masterplan"
+    ],
+    "projectDurationMonths": "36 Months",
+    "contractValue": "12,914,500.00 ETB",
+    "consultancyRole": "Associated consultant: GEIC",
+    "projectStatus": "Completed (100%)",
+    "roadLengthKm": 4479,
+    "pavementType": null,
+    "referenceNo": null,
+    "sourceTestimony": null,
+    "dataSheet": {
+      "no": 13,
+      "title": "Bridge Management Support Services Lot:3, Jimma, Debre Markos And Nekempt District",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia Regions",
+      "status": "Completed · 100%",
+      "statusKey": "completed",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia Regions",
+        "Value of our services": "12,914,500.00 ETB",
+        "Duration · status": "36 Months · Completed · 100%"
       },
-      {
-        "projectName": "Supervision of Periodic Maintenance Works of Gelemso-Mechara Road Project",
-        "client": "ERA",
-        "projectLocation": "Gelemso and Mechara Districts",
-        "serviceCategory": [
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Supervision of periodic maintenance works",
-          "Quality control",
-          "Progress monitoring"
-        ],
-        "projectDurationMonths": "12 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Completed (100%)",
-        "roadLengthKm": 32,
-        "pavementType": "Gravel",
-        "referenceNo": null,
-        "sourceTestimony": null
+      "category": [
+        "Road and bridge asset management"
+      ],
+      "objectivesIntro": "ERA needed management support for bridges and culverts, with major and regular inspections and a maintained database, for the Jimma, Debre Markos and Nekempt Road and Safety Management directorates. The work produced the first nationwide database of structures (bridges and culverts). The assignment set out to:",
+      "objectives": [
+        "Maintain an inventory of structures.",
+        "Carry out major and regular inspections.",
+        "Supervise maintenance works to repair defects."
+      ],
+      "expertiseIntro": "HITCON provided 360 professional staff-months (144 key, 216 support) over 36 months, covering 500 bridges and 7,203 culverts in the three districts.",
+      "expertise": [
+        {
+          "objective": "A national structures database",
+          "brought": "Maintenance of the inventory of structures",
+          "disciplines": "Computer programmer, project coordinator"
+        },
+        {
+          "objective": "Condition knowledge",
+          "brought": "Major and regular inspection",
+          "disciplines": "Bridge engineers, bridge inspectors, material inspector"
+        },
+        {
+          "objective": "Defects repaired properly",
+          "brought": "Supervision of maintenance works",
+          "disciplines": "Bridge engineers"
+        }
+      ],
+      "scope": [
+        "Maintain Inventory of structures, Major and regular inspection and supervision of maintenance works of defects identified during inspections. BMS Database updating and preparation of rehabilitation masterplan"
+      ],
+      "snapshot": {
+        "Our role": "Associated consultant: GEIC",
+        "Remark": "The first nationwide developed database of structures (i.e. Bridges and Culverts)",
+        "Period": "July 2009 – September 2012",
+        "Duration": "36 Months",
+        "Road length": "4479 km",
+        "Professional staff-months": "HITCON: 360 staff-months (144 key, 216 support)"
       },
-      {
-        "projectName": "Supervision of Periodic Maintenance Works of Babile-Fik Road Project",
-        "client": "ERA",
-        "projectLocation": "Babile and Fik Districts",
-        "serviceCategory": [
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Supervision of periodic maintenance works",
-          "Quality control",
-          "Progress monitoring"
-        ],
-        "projectDurationMonths": "12 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Completed (100%)",
-        "roadLengthKm": 120,
-        "pavementType": "Gravel",
-        "referenceNo": null,
-        "sourceTestimony": null
+      "structures": [
+        {
+          "headers": [
+            "No.",
+            "District",
+            "Km coverage",
+            "Bridges",
+            "Culverts"
+          ],
+          "rows": [
+            [
+              "Lot 3",
+              "Debremarkos",
+              "1098",
+              "167",
+              "1385"
+            ],
+            [
+              "",
+              "Nekempt",
+              "1325",
+              "175",
+              "1503"
+            ],
+            [
+              "",
+              "Jimma",
+              "2056",
+              "158",
+              "3315"
+            ],
+            [
+              "",
+              "",
+              "4479",
+              "500",
+              "7203"
+            ]
+          ]
+        }
+      ],
+      "team": [
+        "Project Director",
+        "Project Coordinator",
+        "Bridge Engineer ×3",
+        "Bridge Inspector ×2",
+        "Computer Programmer",
+        "Material Inspector"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-72.jpg",
+          "caption": "Bridge Management Support Services · testimony of work experience"
+        }
+      ],
+      "note": ""
+    }
+  },
+  {
+    "projectName": "Detailed Engineering Design and construction supervision of Addis Ababa - Chancho Road upgrading project (flexible and Rigid Pavement options) (Lot1)",
+    "client": "ERA",
+    "projectLocation": "Oromia Regions",
+    "serviceCategory": [
+      "Engineering Design Services"
+    ],
+    "specificServicesRendered": [
+      "Topographic Surveying",
+      "Review of all available reports and site investigation",
+      "Environmental/social impact assessment",
+      "Traffic count and axle load survey",
+      "Pavement and Material Investigation",
+      "Detailed Engineering Design",
+      "Tender Document Preparation"
+    ],
+    "projectDurationMonths": "12 Months for Design and 36 Month Supervision",
+    "contractValue": "4.7Million",
+    "consultancyRole": "Sole consultant",
+    "projectStatus": "Design Completed (100%)",
+    "roadLengthKm": 34,
+    "pavementType": "Flexible and Rigid Pavement",
+    "referenceNo": null,
+    "sourceTestimony": null,
+    "dataSheet": {
+      "no": 15,
+      "title": "Detailed Engineering Design and construction supervision of Addis Ababa - Chancho Road upgrading project (flexible and Rigid Pavement options) (Lot1)",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia Regions",
+      "status": "Design completed · 100%",
+      "statusKey": "design",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia Regions",
+        "Value of our services": "4.5 million ETB",
+        "Duration · status": "12 Months for Design and 36 Month Supervision · Design completed · 100%"
       },
-      {
-        "projectName": "Supervision of Periodic Maintenance Works of Adele-Grawa Road Project",
-        "client": "ERA",
-        "projectLocation": "Adele and Grawa Districts",
-        "serviceCategory": [
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Supervision of periodic maintenance works",
-          "Quality control",
-          "Progress monitoring"
-        ],
-        "projectDurationMonths": "12 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Ongoing",
-        "roadLengthKm": 30,
-        "pavementType": "Gravel",
-        "referenceNo": null,
-        "sourceTestimony": null
+      "category": [
+        "Design and tender documents"
+      ],
+      "objectivesIntro": "ERA needed detailed engineering design and tender documents for Lot 1 of the Addis – Chancho – Gohatsion road, a corridor of 180 km. This lot covers 35 km from Addis Ababa to Chancho and is designed to DS2 standard with flexible and rigid pavement options. The assignment set out to:",
+      "objectives": [
+        "Survey the road corridor and review existing reports and site conditions.",
+        "Assess environmental and social impacts.",
+        "Establish traffic and axle load data and investigate pavement and materials.",
+        "Produce the detailed engineering design and the tender documents."
+      ],
+      "expertiseIntro": "HITCON completed the design phase in 12 months as sole consultant with 54.5 professional staff-months (32.5 key, 22 support).",
+      "expertise": [
+        {
+          "objective": "A sound design basis",
+          "brought": "Topographic surveying; review of available reports and site investigation",
+          "disciplines": "Senior surveyor, highway engineer"
+        },
+        {
+          "objective": "Pavement and structures that fit the ground",
+          "brought": "Traffic count and axle load survey; pavement and material investigation",
+          "disciplines": "Pavement engineer, geotechnical engineer, hydrologist"
+        },
+        {
+          "objective": "Responsible delivery",
+          "brought": "Environmental/social impact assessment",
+          "disciplines": "Environmentalist"
+        },
+        {
+          "objective": "Ready for procurement",
+          "brought": "Detailed engineering design; tender document preparation",
+          "disciplines": "Highway engineer, CADD engineer"
+        }
+      ],
+      "scope": [
+        "Topographic Surveying",
+        "Review of all available reports and site investigation",
+        "Environmental/social impact assessment",
+        "Traffic count and axle load survey",
+        "Pavement and Material Investigation",
+        "Detailed Engineering Design",
+        "Tender Document Preparation"
+      ],
+      "snapshot": {
+        "Our role": "Sole consultant",
+        "Period": "January 2012 – Oct. 2012 Design",
+        "Duration": "12 Months for Design and 36 Month Supervision",
+        "Road length": "34Km",
+        "Pavement type": "Flexible and Rigid Pavement",
+        "Width": "7m",
+        "Professional staff-months": "HITCON: 54.5 staff-months (32.5 key, 22 support)",
+        "Contract value": "4.7Million"
       },
-      {
-        "projectName": "Supervision of Periodic Maintenance Works of Bike-Afdem Road Project",
-        "client": "ERA",
-        "projectLocation": "Bike and Afdem Districts",
-        "serviceCategory": [
-          "Construction Supervision Services"
-        ],
-        "specificServicesRendered": [
-          "Supervision of periodic maintenance works",
-          "Quality control",
-          "Progress monitoring"
-        ],
-        "projectDurationMonths": "12 Months",
-        "contractValue": null,
-        "consultancyRole": "JV",
-        "projectStatus": "Ongoing",
-        "roadLengthKm": 30,
-        "pavementType": "Gravel",
-        "referenceNo": null,
-        "sourceTestimony": null
+      "structures": [],
+      "team": [
+        "Highway Engineer",
+        "Geotechnical Engineer",
+        "Quantity Surveyor",
+        "Environmentalist",
+        "Hydrologist",
+        "Pavement Engineer",
+        "Senior Surveyor",
+        "CADD Engineer"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-77.jpg",
+          "caption": "Addis – Chancho – Gohatsion road overlay · letter of confirmation"
+        }
+      ],
+      "note": ""
+    }
+  },
+  {
+    "projectName": "Detailed engineering design and construction Supervision of Chancho – Fiche Asphalt Overly and Upgrading Road Project (Lot 2)",
+    "client": "ERA",
+    "projectLocation": "Oromia Regions",
+    "serviceCategory": [
+      "Engineering Design Services"
+    ],
+    "specificServicesRendered": [
+      "Topographic Surveying",
+      "Review of all available reports and site investigation",
+      "Environmental/social impact assessment",
+      "Traffic count and axle load survey",
+      "Pavement and Material Investigation",
+      "Detailed Engineering Design",
+      "Tender Document Preparation"
+    ],
+    "projectDurationMonths": "8 Months for Design and 36 Month Supervision",
+    "contractValue": "3.5 million ETB",
+    "consultancyRole": "",
+    "projectStatus": "Design Completed (100%)",
+    "roadLengthKm": 75,
+    "pavementType": "AC",
+    "referenceNo": null,
+    "sourceTestimony": null,
+    "dataSheet": {
+      "no": 16,
+      "title": "Detailed engineering design and construction Supervision of Chancho – Fiche Asphalt Overly and Upgrading Road Project (Lot 2)",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia Regions",
+      "status": "Design completed · 100%",
+      "statusKey": "design",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia Regions",
+        "Value of our services": "3.5 million ETB",
+        "Duration · status": "8 Months for Design and 36 Month Supervision · Design completed · 100%"
       },
-      {
-        "projectName": "Procurement Of Consultants For Engineering Services Of Package IV Projects",
-        "client": "ERA",
-        "projectLocation": "Ethiopia",
-        "serviceCategory": [
-          "Technical Assistance Services"
-        ],
-        "specificServicesRendered": [
-          "Procurement of consultants for engineering services of Package IV Projects"
-        ],
-        "projectDurationMonths": "5 Months",
-        "contractValue": null,
-        "consultancyRole": "Sub-consultant",
-        "projectStatus": "Completed (100%)",
-        "roadLengthKm": null,
-        "pavementType": null,
-        "referenceNo": null,
-        "sourceTestimony": null
+      "category": [
+        "Design and tender documents"
+      ],
+      "objectivesIntro": "ERA needed detailed engineering design and tender documents for Lot 2 of the Addis – Chancho – Gohatsion road, a corridor of 180 km. This lot covers 75 km from Chancho to Fiche and is designed to DS3 standard with a flexible pavement option. The assignment set out to:",
+      "objectives": [
+        "Survey the road corridor and review existing reports and site conditions.",
+        "Assess environmental and social impacts.",
+        "Establish traffic and axle load data and investigate pavement and materials.",
+        "Produce the detailed engineering design and the tender documents."
+      ],
+      "expertiseIntro": "The design phase ran for 8 months, with supervision planned over 36 months.",
+      "expertise": [
+        {
+          "objective": "A sound design basis",
+          "brought": "Topographic surveying; review of available reports and site investigation",
+          "disciplines": "Senior surveyor, highway engineer"
+        },
+        {
+          "objective": "Pavement and structures that fit the ground",
+          "brought": "Traffic count and axle load survey; pavement and material investigation",
+          "disciplines": "Pavement engineer, geotechnical engineer, hydrologist"
+        },
+        {
+          "objective": "Responsible delivery",
+          "brought": "Environmental/social impact assessment",
+          "disciplines": "Environmentalist"
+        },
+        {
+          "objective": "Ready for procurement",
+          "brought": "Detailed engineering design; tender document preparation",
+          "disciplines": "Highway engineer, CADD engineer"
+        }
+      ],
+      "scope": [
+        "Topographic Surveying",
+        "Review of all available reports and site investigation",
+        "Environmental/social impact assessment",
+        "Traffic count and axle load survey",
+        "Pavement and Material Investigation",
+        "Detailed Engineering Design",
+        "Tender Document Preparation"
+      ],
+      "snapshot": {
+        "Period": "January 2012",
+        "Duration": "8 Months for Design and 36 Month Supervision",
+        "Road length": "75Km",
+        "Pavement type": "AC",
+        "Width": "7m"
       },
-      {
-        "projectName": "Procurement Of Consultants For Engineering Services Of Package III Projects",
-        "client": "ERA",
-        "projectLocation": "Ethiopia",
-        "serviceCategory": [
-          "Technical Assistance Services"
-        ],
-        "specificServicesRendered": [
-          "Procurement of consultants for engineering services of Package III Projects"
-        ],
-        "projectDurationMonths": "5 Months",
-        "contractValue": null,
-        "consultancyRole": "Sub-consultant",
-        "projectStatus": "Completed (100%)",
-        "roadLengthKm": null,
-        "pavementType": null,
-        "referenceNo": null,
-        "sourceTestimony": null
-      }
-    ]
-        
+      "structures": [
+        {
+          "headers": [
+            "No.",
+            "Name of Structure",
+            "Total Length (m)",
+            "Span Arrangement",
+            "Type of Superstructure"
+          ],
+          "rows": [
+            [
+              "1.",
+              "Major Bridge at Duber (43+500)",
+              "46.3",
+              "1x20.0 + 2 x 7.5",
+              "RCBG"
+            ]
+          ]
+        }
+      ],
+      "team": [
+        "Highway Engineer",
+        "Geotechnical Engineer",
+        "Environmentalist",
+        "Hydrologist",
+        "Pavement Engineer",
+        "Senior Surveyor",
+        "CADD Engineer"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-77.jpg",
+          "caption": "Addis – Chancho – Gohatsion road overlay · letter of confirmation"
+        }
+      ],
+      "note": ""
+    }
+  },
+  {
+    "projectName": "Detailed engineering design and construction supervision of Fiche- Gohatsion Asphalt Overlay and upgrading Road Project (Lot 3)",
+    "client": "ERA",
+    "projectLocation": "Oromia Regions",
+    "serviceCategory": [
+      "Construction Supervision Services",
+      "Engineering Design Services"
+    ],
+    "specificServicesRendered": [
+      "Topographic Surveying",
+      "Review of all available reports and site investigation",
+      "Environmental/social impact assessment",
+      "Traffic count and axle load survey",
+      "Pavement and Material Investigation",
+      "Detailed Engineering Design",
+      "Tender Document Preparation"
+    ],
+    "projectDurationMonths": "8 Months for Design and 36 Month Supervision",
+    "contractValue": "3.5 million ETB",
+    "consultancyRole": "",
+    "projectStatus": "",
+    "roadLengthKm": 69,
+    "pavementType": "AC",
+    "referenceNo": null,
+    "sourceTestimony": null,
+    "dataSheet": {
+      "no": 17,
+      "title": "Detailed engineering design and construction supervision of Fiche- Gohatsion Asphalt Overlay and upgrading Road Project (Lot 3)",
+      "meta": "Ethiopian Roads Authority (ERA) · Oromia Regions",
+      "status": "Status not stated",
+      "statusKey": "other",
+      "tiles": {
+        "Client": "ERA",
+        "Location": "Oromia Regions",
+        "Value of our services": "3.5 million ETB",
+        "Duration · status": "8 Months for Design and 36 Month Supervision"
+      },
+      "category": [
+        "Design and tender documents",
+        "Construction supervision"
+      ],
+      "objectivesIntro": "ERA needed detailed engineering design and tender documents for Lot 3 of the Addis – Chancho – Gohatsion road, a corridor of 180 km. This lot covers 70 km from Fiche to Gohatsion and is designed to DS3 standard with a flexible pavement option. The assignment set out to:",
+      "objectives": [
+        "Survey the road corridor and review existing reports and site conditions.",
+        "Assess environmental and social impacts.",
+        "Establish traffic and axle load data and investigate pavement and materials.",
+        "Produce the detailed engineering design and the tender documents."
+      ],
+      "expertiseIntro": "The design phase ran for 8 months and supervision for 36 months. The supervision team included resident and assistant resident engineers, a claims expert and a traffic engineer.",
+      "expertise": [
+        {
+          "objective": "A sound design basis",
+          "brought": "Topographic surveying; review of available reports and site investigation",
+          "disciplines": "Senior surveyor, highway engineer"
+        },
+        {
+          "objective": "Pavement and structures that fit the ground",
+          "brought": "Traffic count and axle load survey; pavement and material investigation",
+          "disciplines": "Pavement engineer, geotechnical engineer, hydrologist"
+        },
+        {
+          "objective": "Responsible delivery",
+          "brought": "Environmental/social impact assessment",
+          "disciplines": "Environmentalist"
+        },
+        {
+          "objective": "Ready for procurement",
+          "brought": "Detailed engineering design; tender document preparation",
+          "disciplines": "Highway engineer, CADD engineer"
+        }
+      ],
+      "scope": [
+        "Topographic Surveying",
+        "Review of all available reports and site investigation",
+        "Environmental/social impact assessment",
+        "Traffic count and axle load survey",
+        "Pavement and Material Investigation",
+        "Detailed Engineering Design",
+        "Tender Document Preparation"
+      ],
+      "snapshot": {
+        "Period": "January 2012 – June 2021",
+        "Duration": "8 Months for Design and 36 Month Supervision",
+        "Road length": "69Km",
+        "Pavement type": "AC",
+        "Width": "7K"
+      },
+      "structures": [],
+      "team": [
+        "Resident Engineer",
+        "Assistant Resident Engineer",
+        "Pavement/Material Engineer",
+        "Environmentalist",
+        "Hydrologist",
+        "Highway Engineer",
+        "Quantity Surveyor",
+        "Senior Surveyor",
+        "Claim Expert",
+        "Traffic Engineer"
+      ],
+      "testimonials": [
+        {
+          "image": "assets/testimonials/letter-71.jpg",
+          "caption": "Fiche – Gohatsion · overall performance rating memo"
+        },
+        {
+          "image": "assets/testimonials/letter-77.jpg",
+          "caption": "Addis – Chancho – Gohatsion road overlay · letter of confirmation"
+        },
+        {
+          "image": "assets/testimonials/letter-85.jpg",
+          "caption": "Fiche – Gohatsion overlay · letter of testimony"
+        }
+      ],
+      "note": ""
+    }
+  }
+]
