@@ -1,0 +1,12 @@
+{
+  "name": "hitcon-website",
+  "private": true,
+  "description": "Static site for HITCON Engineering. Run `npm run build:css` after changing any HTML/JS classes.",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i src/tailwind.css -o assets/css/tailwind.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i src/tailwind.css -o assets/css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

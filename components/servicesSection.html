@@ -1,351 +1,324 @@
-<html>
-    <!-- Services Section -->
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>HITCON Engineering Services</title>
-        <!-- Tailwind CSS -->
-        <script src="https://cdn.tailwindcss.com"></script>
-        <!-- Alpine.js -->
-        <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-        <!-- Font Awesome -->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-        <style>
-            .service-card {
-                transition: all 0.3s ease;
-            }
-            .service-card:hover {
-                transform: translateY(-5px);
-            }
-        </style>
-    </head>
-    <body class="bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-200">
-        <!-- Services Section -->
-        <section id="services" class="scroll-mt-24 py-16 bg-gradient-to-b from-white to-gray-100 dark:from-gray-800 dark:to-gray-900">
-            <div class="container mx-auto px-4">
-                <!-- Section Header -->
-                <div class="text-center mb-16">
-                    <h2 class="text-4xl font-bold mb-4 text-primary dark:text-blue-300">Our Services</h2>
-                    <div class="w-24 h-1 bg-secondary mx-auto mb-6 rounded-full"></div>
-                    <p class="max-w-2xl mx-auto text-gray-600 dark:text-gray-300">
-                        HITCON Engineering PLC delivers comprehensive services across the entire infrastructure lifecycle, from planning and design to project management and supervision.
-                    </p>
+<!-- Services section (htmx fragment, loaded into index.html) -->
+<section id="services" class="scroll-mt-24 py-16 bg-gradient-to-b from-white to-gray-100 dark:from-gray-800 dark:to-gray-900">
+    <div class="container mx-auto px-4">
+        <!-- Section Header -->
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4 text-primary dark:text-blue-300">Our Services</h2>
+            <div class="w-24 h-1 bg-secondary mx-auto mb-6 rounded-full"></div>
+            <p class="max-w-2xl mx-auto text-gray-600 dark:text-gray-300">
+                HITCON Engineering PLC delivers comprehensive services across the entire infrastructure lifecycle, from planning and design to project management and supervision.
+            </p>
+        </div>
+        
+        <!-- Services Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+            
+            <!-- Service Card 1 -->
+            <div id="svc-feasibility" class="scroll-mt-24 service-card bg-white dark:bg-gray-800 rounded-xl shadow-md hover:shadow-xl p-6" x-data="{ open: false }">
+                <div class="flex items-center justify-center w-16 h-16 bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-300 rounded-full mb-6">
+                    <i class="fas fa-road text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-primary dark:text-blue-300">Feasibility Studies & Design</h3>
+                <p class="text-gray-600 dark:text-gray-400 mb-4">Comprehensive planning and design services for infrastructure projects.</p>
+                
+                <div x-show="open" x-transition class="mt-4 mb-4">
+                    <ul class="space-y-2 text-gray-600 dark:text-gray-400">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Pre-feasibility and Feasibility Studies
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Road Network Studies
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Topographic Survey & Mapping
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Detailed Engineering Design
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Traffic Analysis & Forecasting
+                        </li>
+                    </ul>
                 </div>
                 
-                <!-- Services Grid -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
-                    
-                    <!-- Service Card 1 -->
-                    <div id="svc-feasibility" class="scroll-mt-24 service-card bg-white dark:bg-gray-800 rounded-xl shadow-md hover:shadow-xl p-6" x-data="{ open: false }">
-                        <div class="flex items-center justify-center w-16 h-16 bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-300 rounded-full mb-6">
-                            <i class="fas fa-road text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3 text-primary dark:text-blue-300">Feasibility Studies & Design</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-4">Comprehensive planning and design services for infrastructure projects.</p>
-                        
-                        <div x-show="open" x-transition class="mt-4 mb-4">
-                            <ul class="space-y-2 text-gray-600 dark:text-gray-400">
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Pre-feasibility and Feasibility Studies
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Road Network Studies
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Topographic Survey & Mapping
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Detailed Engineering Design
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Traffic Analysis & Forecasting
-                                </li>
-                            </ul>
-                        </div>
-                        
-                        <button @click="open = !open" class="mt-2 flex items-center text-secondary hover:text-secondary/80 font-medium">
-                            <span x-text="open ? 'Show Less' : 'Learn More'"></span>
-                            <svg class="w-4 h-4 ml-1 transition-transform" :class="open ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                            </svg>
-                        </button>
-                    </div>
-                    
-                    <!-- Service Card 2 -->
-                    <div id="svc-supervision" class="scroll-mt-24 service-card bg-white dark:bg-gray-800 rounded-xl shadow-md hover:shadow-xl p-6" x-data="{ open: false }">
-                        <div class="flex items-center justify-center w-16 h-16 bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-300 rounded-full mb-6">
-                            <i class="fas fa-hard-hat text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3 text-primary dark:text-blue-300">Construction Supervision</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-4">Expert oversight and management of construction projects.</p>
-                        
-                        <div x-show="open" x-transition class="mt-4 mb-4">
-                            <ul class="space-y-2 text-gray-600 dark:text-gray-400">
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Quality Control of Materials & Works
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Construction Management & Monitoring
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Contract Administration
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Progress & Financial Control
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Design Review & Value Engineering
-                                </li>
-                            </ul>
-                        </div>
-                        
-                        <button @click="open = !open" class="mt-2 flex items-center text-secondary hover:text-secondary/80 font-medium">
-                            <span x-text="open ? 'Show Less' : 'Learn More'"></span>
-                            <svg class="w-4 h-4 ml-1 transition-transform" :class="open ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                            </svg>
-                        </button>
-                    </div>
-                    
-                    <!-- Service Card 3 -->
-                    <div id="svc-bridges" class="scroll-mt-24 service-card bg-white dark:bg-gray-800 rounded-xl shadow-md hover:shadow-xl p-6" x-data="{ open: false }">
-                        <div class="flex items-center justify-center w-16 h-16 bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-300 rounded-full mb-6">
-                            <i class="fas fa-bridge text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3 text-primary dark:text-blue-300">Bridge & Structural Engineering</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-4">Specialized engineering for bridges and structural projects.</p>
-                        
-                        <div x-show="open" x-transition class="mt-4 mb-4">
-                            <ul class="space-y-2 text-gray-600 dark:text-gray-400">
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Bridge Design & Analysis
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Structural Assessment & Evaluation
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Hydraulic & Geotechnical Investigation
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Condition Surveys of Existing Bridges
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Bridge Maintenance Planning
-                                </li>
-                            </ul>
-                        </div>
-                        
-                        <button @click="open = !open" class="mt-2 flex items-center text-secondary hover:text-secondary/80 font-medium">
-                            <span x-text="open ? 'Show Less' : 'Learn More'"></span>
-                            <svg class="w-4 h-4 ml-1 transition-transform" :class="open ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                            </svg>
-                        </button>
-                    </div>
-                    
-                    <!-- Service Card 4 -->
-                    <div id="svc-asset" class="scroll-mt-24 service-card bg-white dark:bg-gray-800 rounded-xl shadow-md hover:shadow-xl p-6" x-data="{ open: false }">
-                        <div class="flex items-center justify-center w-16 h-16 bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-300 rounded-full mb-6">
-                            <i class="fas fa-layer-group text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3 text-primary dark:text-blue-300">Asset Management</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-4">Strategic management of infrastructure assets for optimal performance.</p>
-                        
-                        <div x-show="open" x-transition class="mt-4 mb-4">
-                            <ul class="space-y-2 text-gray-600 dark:text-gray-400">
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Road & Bridge Condition Surveys
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Asset Inventory & Database Management
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Maintenance Strategy Development
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Performance Monitoring Systems
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Road Maintenance Action Plans
-                                </li>
-                            </ul>
-                        </div>
-                        
-                        <button @click="open = !open" class="mt-2 flex items-center text-secondary hover:text-secondary/80 font-medium">
-                            <span x-text="open ? 'Show Less' : 'Learn More'"></span>
-                            <svg class="w-4 h-4 ml-1 transition-transform" :class="open ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                            </svg>
-                        </button>
-                    </div>
-                    
-                    <!-- Service Card 5 -->
-                    <div id="svc-environment" class="scroll-mt-24 service-card bg-white dark:bg-gray-800 rounded-xl shadow-md hover:shadow-xl p-6" x-data="{ open: false }">
-                        <div class="flex items-center justify-center w-16 h-16 bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-300 rounded-full mb-6">
-                            <i class="fas fa-tree text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3 text-primary dark:text-blue-300">Environmental Engineering</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-4">Sustainable solutions that minimize environmental impact.</p>
-                        
-                        <div x-show="open" x-transition class="mt-4 mb-4">
-                            <ul class="space-y-2 text-gray-600 dark:text-gray-400">
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Environmental Impact Assessment
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Mitigation & Management Plans
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Social Impact Studies
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Sustainable Design Solutions
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Environmental Compliance Monitoring
-                                </li>
-                            </ul>
-                        </div>
-                        
-                        <button @click="open = !open" class="mt-2 flex items-center text-secondary hover:text-secondary/80 font-medium">
-                            <span x-text="open ? 'Show Less' : 'Learn More'"></span>
-                            <svg class="w-4 h-4 ml-1 transition-transform" :class="open ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                            </svg>
-                        </button>
-                    </div>
-                    
-                    <!-- Service Card 6 -->
-                    <div id="svc-transport" class="scroll-mt-24 service-card bg-white dark:bg-gray-800 rounded-xl shadow-md hover:shadow-xl p-6" x-data="{ open: false }">
-                        <div class="flex items-center justify-center w-16 h-16 bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-300 rounded-full mb-6">
-                            <i class="fas fa-chart-line text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3 text-primary dark:text-blue-300">Transport Planning & Economics</h3>
-                        <p class="text-gray-600 dark:text-gray-400 mb-4">Strategic planning and economic analysis for transportation systems.</p>
-                        
-                        <div x-show="open" x-transition class="mt-4 mb-4">
-                            <ul class="space-y-2 text-gray-600 dark:text-gray-400">
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Transport Master Planning
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Economic Feasibility Analysis
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Traffic Impact Studies
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    URRAP Impact Assessment
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-                                    </svg>
-                                    Cost-Benefit Analysis
-                                </li>
-                            </ul>
-                        </div>
-                        
-                        <button @click="open = !open" class="mt-2 flex items-center text-secondary hover:text-secondary/80 font-medium">
-                            <span x-text="open ? 'Show Less' : 'Learn More'"></span>
-                            <svg class="w-4 h-4 ml-1 transition-transform" :class="open ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                            </svg>
-                        </button>
-                    </div>
-                </div>
-                
+                <button @click="open = !open" class="mt-2 flex items-center text-secondary hover:text-secondary/80 font-medium">
+                    <span x-text="open ? 'Show Less' : 'Learn More'"></span>
+                    <svg class="w-4 h-4 ml-1 transition-transform" :class="open ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
             </div>
-        </section>
-    </body>
-    </html>
-</html>
+            
+            <!-- Service Card 2 -->
+            <div id="svc-supervision" class="scroll-mt-24 service-card bg-white dark:bg-gray-800 rounded-xl shadow-md hover:shadow-xl p-6" x-data="{ open: false }">
+                <div class="flex items-center justify-center w-16 h-16 bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-300 rounded-full mb-6">
+                    <i class="fas fa-hard-hat text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-primary dark:text-blue-300">Construction Supervision</h3>
+                <p class="text-gray-600 dark:text-gray-400 mb-4">Expert oversight and management of construction projects.</p>
+                
+                <div x-show="open" x-transition class="mt-4 mb-4">
+                    <ul class="space-y-2 text-gray-600 dark:text-gray-400">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Quality Control of Materials & Works
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Construction Management & Monitoring
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Contract Administration
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Progress & Financial Control
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Design Review & Value Engineering
+                        </li>
+                    </ul>
+                </div>
+                
+                <button @click="open = !open" class="mt-2 flex items-center text-secondary hover:text-secondary/80 font-medium">
+                    <span x-text="open ? 'Show Less' : 'Learn More'"></span>
+                    <svg class="w-4 h-4 ml-1 transition-transform" :class="open ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Service Card 3 -->
+            <div id="svc-bridges" class="scroll-mt-24 service-card bg-white dark:bg-gray-800 rounded-xl shadow-md hover:shadow-xl p-6" x-data="{ open: false }">
+                <div class="flex items-center justify-center w-16 h-16 bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-300 rounded-full mb-6">
+                    <i class="fas fa-bridge text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-primary dark:text-blue-300">Bridge & Structural Engineering</h3>
+                <p class="text-gray-600 dark:text-gray-400 mb-4">Specialized engineering for bridges and structural projects.</p>
+                
+                <div x-show="open" x-transition class="mt-4 mb-4">
+                    <ul class="space-y-2 text-gray-600 dark:text-gray-400">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Bridge Design & Analysis
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Structural Assessment & Evaluation
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Hydraulic & Geotechnical Investigation
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Condition Surveys of Existing Bridges
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Bridge Maintenance Planning
+                        </li>
+                    </ul>
+                </div>
+                
+                <button @click="open = !open" class="mt-2 flex items-center text-secondary hover:text-secondary/80 font-medium">
+                    <span x-text="open ? 'Show Less' : 'Learn More'"></span>
+                    <svg class="w-4 h-4 ml-1 transition-transform" :class="open ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Service Card 4 -->
+            <div id="svc-asset" class="scroll-mt-24 service-card bg-white dark:bg-gray-800 rounded-xl shadow-md hover:shadow-xl p-6" x-data="{ open: false }">
+                <div class="flex items-center justify-center w-16 h-16 bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-300 rounded-full mb-6">
+                    <i class="fas fa-layer-group text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-primary dark:text-blue-300">Asset Management</h3>
+                <p class="text-gray-600 dark:text-gray-400 mb-4">Strategic management of infrastructure assets for optimal performance.</p>
+                
+                <div x-show="open" x-transition class="mt-4 mb-4">
+                    <ul class="space-y-2 text-gray-600 dark:text-gray-400">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Road & Bridge Condition Surveys
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Asset Inventory & Database Management
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Maintenance Strategy Development
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Performance Monitoring Systems
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Road Maintenance Action Plans
+                        </li>
+                    </ul>
+                </div>
+                
+                <button @click="open = !open" class="mt-2 flex items-center text-secondary hover:text-secondary/80 font-medium">
+                    <span x-text="open ? 'Show Less' : 'Learn More'"></span>
+                    <svg class="w-4 h-4 ml-1 transition-transform" :class="open ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Service Card 5 -->
+            <div id="svc-environment" class="scroll-mt-24 service-card bg-white dark:bg-gray-800 rounded-xl shadow-md hover:shadow-xl p-6" x-data="{ open: false }">
+                <div class="flex items-center justify-center w-16 h-16 bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-300 rounded-full mb-6">
+                    <i class="fas fa-tree text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-primary dark:text-blue-300">Environmental Engineering</h3>
+                <p class="text-gray-600 dark:text-gray-400 mb-4">Sustainable solutions that minimize environmental impact.</p>
+                
+                <div x-show="open" x-transition class="mt-4 mb-4">
+                    <ul class="space-y-2 text-gray-600 dark:text-gray-400">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Environmental Impact Assessment
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Mitigation & Management Plans
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Social Impact Studies
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Sustainable Design Solutions
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Environmental Compliance Monitoring
+                        </li>
+                    </ul>
+                </div>
+                
+                <button @click="open = !open" class="mt-2 flex items-center text-secondary hover:text-secondary/80 font-medium">
+                    <span x-text="open ? 'Show Less' : 'Learn More'"></span>
+                    <svg class="w-4 h-4 ml-1 transition-transform" :class="open ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Service Card 6 -->
+            <div id="svc-transport" class="scroll-mt-24 service-card bg-white dark:bg-gray-800 rounded-xl shadow-md hover:shadow-xl p-6" x-data="{ open: false }">
+                <div class="flex items-center justify-center w-16 h-16 bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-300 rounded-full mb-6">
+                    <i class="fas fa-chart-line text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-primary dark:text-blue-300">Transport Planning & Economics</h3>
+                <p class="text-gray-600 dark:text-gray-400 mb-4">Strategic planning and economic analysis for transportation systems.</p>
+                
+                <div x-show="open" x-transition class="mt-4 mb-4">
+                    <ul class="space-y-2 text-gray-600 dark:text-gray-400">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Transport Master Planning
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Economic Feasibility Analysis
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Traffic Impact Studies
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            URRAP Impact Assessment
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-secondary mr-2 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Cost-Benefit Analysis
+                        </li>
+                    </ul>
+                </div>
+                
+                <button @click="open = !open" class="mt-2 flex items-center text-secondary hover:text-secondary/80 font-medium">
+                    <span x-text="open ? 'Show Less' : 'Learn More'"></span>
+                    <svg class="w-4 h-4 ml-1 transition-transform" :class="open ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+    </div>
+</section>
