@@ -292,9 +292,9 @@
           <i class="fas fa-times text-gray-600 dark:text-gray-300"></i>
         </button>
         <div class="h-64 overflow-hidden">
-          <img :src="getImageUrl(state.selectedProject.imageIndex,state.selectedProject)"
+          <img :src="getImageUrl(state.selectedProject?.imageIndex,state.selectedProject)"
                class="w-full h-full object-cover"
-               :alt="state.selectedProject.projectName+' image'">
+               :alt="state.selectedProject?.projectName+' image'">
         </div>
       </div>
 
@@ -303,20 +303,20 @@
         <div class="flex flex-wrap gap-2 mb-4">
           <span class="bg-primary/10 text-primary dark:text-blue-300 text-xs px-3 py-1 rounded-full">
             <i class="fas fa-map-marker-alt mr-1"></i>
-            <span x-text="state.selectedProject.projectLocation||'Various Locations'"></span>
+            <span x-text="state.selectedProject?.projectLocation||'Various Locations'"></span>
           </span>
           <span class="bg-secondary/10 text-secondary text-xs px-3 py-1 rounded-full">
             <i class="fas fa-calendar-alt mr-1"></i>
-            <span x-text="state.selectedProject.projectDurationMonths"></span>
+            <span x-text="state.selectedProject?.projectDurationMonths"></span>
           </span>
           <span class="bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300 text-xs px-3 py-1 rounded-full">
             <i class="fas fa-check-circle mr-1"></i>
-            <span x-text="state.selectedProject.projectStatus"></span>
+            <span x-text="state.selectedProject?.projectStatus"></span>
           </span>
         </div>
 
         <h3 class="text-2xl font-bold text-primary dark:text-blue-300 mb-4"
-            x-text="state.selectedProject.projectName"></h3>
+            x-text="state.selectedProject?.projectName"></h3>
 
         <!-- details -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-6">
@@ -326,16 +326,16 @@
             </h4>
             <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg grid gap-3">
               <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Reference&nbsp;No:</span>
-                <span x-text="state.selectedProject.referenceNo||'N/A'"
+                <span x-text="state.selectedProject?.referenceNo||'N/A'"
                       class="text-gray-600 dark:text-gray-400"></span></div>
               <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Road&nbsp;Length:</span>
-                <span x-text="state.selectedProject.roadLengthKm ? state.selectedProject.roadLengthKm+' km':'N/A'"
+                <span x-text="state.selectedProject?.roadLengthKm ? state.selectedProject?.roadLengthKm+' km':'N/A'"
                       class="text-gray-600 dark:text-gray-400"></span></div>
               <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Pavement&nbsp;Type:</span>
-                <span x-text="state.selectedProject.pavementType||'N/A'"
+                <span x-text="state.selectedProject?.pavementType||'N/A'"
                       class="text-gray-600 dark:text-gray-400"></span></div>
               <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Status:</span>
-                <span x-text="state.selectedProject.projectStatus"
+                <span x-text="state.selectedProject?.projectStatus"
                       class="text-gray-600 dark:text-gray-400"></span></div>
             </div>
           </div>
@@ -346,16 +346,16 @@
             </h4>
             <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg grid gap-3">
               <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Client:</span>
-                <span x-text="state.selectedProject.client"
+                <span x-text="state.selectedProject?.client"
                       class="text-gray-600 dark:text-gray-400"></span></div>
               <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Contract&nbsp;Value:</span>
-                <span x-text="state.selectedProject.contractValue||'N/A'"
+                <span x-text="state.selectedProject?.contractValue||'N/A'"
                       class="text-gray-600 dark:text-gray-400"></span></div>
               <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Role:</span>
-                <span x-text="state.selectedProject.consultancyRole"
+                <span x-text="state.selectedProject?.consultancyRole"
                       class="text-gray-600 dark:text-gray-400"></span></div>
               <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Source:</span>
-                <span x-text="state.selectedProject.sourceTestimony||'N/A'"
+                <span x-text="state.selectedProject?.sourceTestimony||'N/A'"
                       class="text-gray-600 dark:text-gray-400"></span></div>
             </div>
           </div>
@@ -367,11 +367,11 @@
             <i class="fas fa-tasks mr-2 text-secondary"></i>Services Rendered
           </h4>
           <div class="grid gap-2">
-            <template x-for="service in state.selectedProject.specificServicesRendered" :key="service">
+            <template x-for="service in (state.selectedProject?.specificServicesRendered || [])" :key="service">
               <div class="flex items-start"><i class="fas fa-check text-secondary mt-1 mr-2"></i>
                 <span x-text="service" class="text-gray-700 dark:text-gray-300"></span></div>
             </template>
-            <div x-show="!state.selectedProject.specificServicesRendered?.length"
+            <div x-show="!state.selectedProject?.specificServicesRendered?.length"
                  class="text-gray-600 dark:text-gray-400">No specific services listed.</div>
           </div>
         </div>
@@ -382,7 +382,7 @@
             <i class="fas fa-tag mr-2 text-secondary"></i>Service Category
           </h4>
           <div class="flex flex-wrap gap-2">
-            <template x-for="cat in state.selectedProject.serviceCategory" :key="cat">
+            <template x-for="cat in (state.selectedProject?.serviceCategory || [])" :key="cat">
               <span class="bg-primary dark:bg-blue-900 text-white text-sm px-3 py-1 rounded-full" x-text="cat"></span>
             </template>
           </div>
