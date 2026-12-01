@@ -1,627 +1,531 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects - Hitcon Engineering</title>
-    <script src="https://unpkg.com/htmx.org@1.9.5"></script>
-    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="assets/style.css">
-    <link rel="stylesheet" href="assets/css/main.css">
-    <script src="assets/js/pageLoader.js"></script>
-    <script src="assets/js/theme.js"></script>
-    <script src="assets/js/mobileMenu.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/intersection-observer@0.12.2/intersection-observer.min.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects – Hitcon Engineering</title>
 
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#1a365d',
-                        secondary: '#f97316',
-                        dark: '#0f172a',
-                        light: '#f8fafc'
-                    }
-                }
-            },
-            darkMode: 'class'
+  <!-- Frameworks -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/htmx.org@1.9.5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+  <link  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+
+  <!-- Your bundles -->
+  <link  href="assets/style.css"    rel="stylesheet"/>
+  <link  href="assets/css/main.css" rel="stylesheet"/>
+  <script src="assets/js/pageLoader.js"></script>
+  <script src="assets/js/theme.js"></script>
+
+  <!-- Tailwind colour palette -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary:   '#1a365d',
+            secondary: '#f97316',
+            dark:      '#0f172a',
+            light:     '#f8fafc'
+          }
         }
-    </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      }
+    };
+  </script>
+
+  <!-- Minimal nav-specific CSS -->
+  <style>
+    /* slide-in panel */
+    .mobile-menu{
+      position:fixed;top:0;left:0;height:100vh;width:85vw;max-width:320px;z-index:50;padding:1.5rem;
+      overflow-y:auto;background:#fff;box-shadow:2px 0 10px rgba(0,0,0,.1);
+      transform:translateX(-100%);transition:transform .3s ease-in-out;
+    }
+    .mobile-menu.open{transform:translateX(0)}
+    .dark .mobile-menu{background:#1e293b;box-shadow:2px 0 10px rgba(0,0,0,.3)}
+
+    .mobile-menu-overlay{
+      position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.5);backdrop-filter:blur(3px);
+      opacity:0;pointer-events:none;transition:opacity .3s;
+    }
+    .mobile-menu-overlay.open{opacity:1;pointer-events:auto}
+
+    /* nav links underline */
+    .nav-link{position:relative;transition:color .3s}
+    .nav-link:hover::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:2px;background:#f97316}
+
+    /* logo sizes */
+    .navbar-logo img{width:40px;height:40px}
+    @media(max-width:640px){.navbar-logo img{width:32px;height:32px}}
+  </style>
 </head>
+
 <body class="bg-gray-50 dark:bg-gray-900 min-h-screen flex flex-col">
-    <!-- TopNavbar -->
-    <div hx-get="components/topNavBar.html" hx-trigger="load"></div>
-    
-    <!-- Page Header -->
-    <div class="bg-primary py-12 mb-8">
-        <div class="container mx-auto px-4">
-            <h1 class="text-4xl font-bold text-white text-center">Our Projects</h1>
-            <div class="w-24 h-1 bg-secondary mx-auto mt-4"></div>
-            <p class="text-white text-center mt-4 max-w-2xl mx-auto">
-                Explore our portfolio of successful projects across transportation, infrastructure, and engineering services.
-            </p>
-        </div>
+
+<!-- ═════════════════  NAVIGATION + SOCIAL BAR  ═════════════════ -->
+<div x-data="navStore()" x-init="init()">
+  <!-- Social bar -->
+  <div class="bg-primary dark:bg-blue-900 py-2">
+    <div class="container mx-auto px-4 flex justify-end">
+      <div class="flex space-x-4 text-white">
+        <a aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
     </div>
-    
-    <div class="container mx-auto px-4 pb-16 flex-grow" x-data="projectsApp()" x-cloak>
-        <!-- Loading State -->
-        <div x-show="state.isLoading" class="text-center py-16">
-            <div class="inline-block animate-spin rounded-full h-16 w-16 border-t-4 border-b-4 border-primary mb-4"></div>
-            <p class="text-lg text-gray-600 dark:text-gray-300">Loading projects...</p>
+  </div>
+
+  <!-- Main nav -->
+  <nav class="bg-white dark:bg-gray-800 shadow-lg sticky top-0 z-30">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-center h-16">
+        <!-- logo -->
+        <a href="index.html" class="flex items-center space-x-2 navbar-logo flex-shrink-0">
+          <img src="/assets/logo.png" alt="Hitcon logo" class="rounded-full object-cover">
+          <div class="flex items-baseline space-x-1 leading-none">
+            <span class="font-bold text-primary dark:text-blue-300 text-base sm:text-lg">HITCON</span>
+            <span class="font-semibold text-secondary text-base sm:text-lg">ENGINEERING</span>
+          </div>
+        </a>
+
+        <!-- desktop links -->
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="index.html"              class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">HOME</a>
+          <a href="about.html"              class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">ABOUT&nbsp;US</a>
+          <a href="about.html#ourexpertise" class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">SERVICES</a>
+          <a href="projects.html"           class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">PROJECTS</a>
+          <a href="#contact"                class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">CONTACT</a>
         </div>
 
-        <!-- Error State -->
-        <div x-show="state.hasError" class="bg-red-100 border-l-4 border-red-500 text-red-700 p-4 rounded shadow-md mx-auto max-w-2xl" role="alert">
-            <div class="flex">
-                <div class="flex-shrink-0">
-                    <i class="fas fa-exclamation-circle text-xl"></i>
-                </div>
-                <div class="ml-3">
-                    <p class="font-bold">Error Loading Projects</p>
-                    <p x-text="state.errorMessage">We couldn't load the project data. Please try refreshing the page or contact support if the problem persists.</p>
-                </div>
-            </div>
-            <div class="mt-3">
-                <button @click="loadProjects()" class="px-4 py-2 bg-red-600 text-white rounded hover:bg-red-700 transition-colors">
-                    Try Again
-                </button>
-            </div>
+        <!-- desktop dark-mode -->
+        <button @click="toggleDark()"
+                class="hidden md:flex p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-white
+                       hover:bg-gray-300 dark:hover:bg-gray-600" aria-label="Toggle dark mode">
+          <i class="fas" :class="dark ? 'fa-sun' : 'fa-moon'"></i>
+        </button>
+
+        <!-- burger -->
+        <button @click="toggleMenu()"
+                class="md:hidden p-2 rounded-md text-primary dark:text-gray-200 hover:text-secondary focus:outline-none
+                       focus:ring-2 focus:ring-secondary" aria-label="Toggle menu">
+          <i class="fas text-xl" :class="open ? 'fa-times' : 'fa-bars'"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- mobile drawer -->
+  <div class="mobile-menu-overlay" :class="{open}" @click="close()"></div>
+
+  <div class="mobile-menu dark:bg-gray-800" :class="{open}">
+    <div class="flex justify-between items-center mb-8 pb-4 border-b border-gray-200 dark:border-gray-700">
+      <span class="text-xl font-bold text-primary dark:text-blue-300">MENU</span>
+      <button @click="close()" class="p-2 text-primary dark:text-gray-200">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+    <nav class="space-y-2 mb-8">
+      <a href="index.html"              class="block py-3 px-4" @click="close()">HOME</a>
+      <a href="about.html"              class="block py-3 px-4" @click="close()">ABOUT&nbsp;US</a>
+      <a href="about.html#ourexpertise" class="block py-3 px-4" @click="close()">SERVICES</a>
+      <a href="projects.html"           class="block py-3 px-4" @click="close()">PROJECTS</a>
+      <a href="#contact"                class="block py-3 px-4" @click="close()">CONTACT</a>
+    </nav>
+
+    <button @click="toggleDark()" class="w-full py-3 px-4 flex items-center">
+      <i class="fas mr-3" :class="dark ? 'fa-sun' : 'fa-moon'"></i>
+      <span x-text="dark ? 'Switch to Light Mode' : 'Switch to Dark Mode'"></span>
+    </button>
+  </div>
+</div>
+<!-- ══════════════════════════════════════════ -->
+
+<!-- ===== Page header ===== -->
+<div class="bg-primary py-12 mb-8">
+  <div class="container mx-auto px-4 text-center text-white">
+    <h1 class="text-4xl font-bold">Our Projects</h1>
+    <div class="w-24 h-1 bg-secondary mx-auto mt-4"></div>
+    <p class="max-w-2xl mx-auto mt-4">
+      Explore our portfolio of successful projects across transportation, infrastructure and engineering services.
+    </p>
+  </div>
+</div>
+
+<!-- ===== Projects component ===== -->
+<div class="container mx-auto px-4 pb-16 flex-grow" x-data="projectsApp()" x-cloak>
+  <!-- Loading state -->
+  <div x-show="state.isLoading" class="text-center py-16">
+    <div class="inline-block animate-spin rounded-full h-16 w-16 border-t-4 border-b-4 border-primary mb-4"></div>
+    <p class="text-lg text-gray-600 dark:text-gray-300">Loading projects…</p>
+  </div>
+
+  <!-- Error state -->
+  <div x-show="state.hasError"
+       class="bg-red-100 border-l-4 border-red-500 text-red-700 p-4 rounded shadow-md mx-auto max-w-2xl" role="alert">
+    <div class="flex">
+      <i class="fas fa-exclamation-circle text-xl flex-shrink-0"></i>
+      <div class="ml-3">
+        <p class="font-bold">Error loading projects</p>
+        <p x-text="state.errorMessage"></p>
+      </div>
+    </div>
+    <div class="mt-3">
+      <button @click="loadProjects()" class="px-4 py-2 bg-red-600 text-white rounded hover:bg-red-700">
+        Try again
+      </button>
+    </div>
+  </div>
+
+  <!-- Search + filters -->
+  <div x-show="!state.isLoading && !state.hasError" class="mb-8">
+    <div class="bg-white dark:bg-gray-800 rounded-lg shadow-sm p-4 mb-6">
+      <div class="flex flex-col space-y-4">
+        <!-- search -->
+        <div class="relative">
+          <input type="text" x-model="filters.searchTerm"
+                 placeholder="Search projects…"
+                 class="w-full py-2 pl-10 pr-4 border border-gray-300 dark:border-gray-700 rounded-lg
+                        focus:ring-2 focus:ring-primary dark:bg-gray-700 dark:text-white"/>
+          <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
         </div>
 
-        <!-- Search and Filter -->
-        <div x-show="!state.isLoading && !state.hasError" class="mb-8">
-            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-sm p-4 mb-6">
-                <div class="flex flex-col space-y-4">
-                    <!-- Search Box -->
-                    <div class="w-full">
-                        <div class="relative">
-                            <input 
-                                type="text" 
-                                x-model="filters.searchTerm" 
-                                placeholder="Search projects..." 
-                                class="w-full py-2 px-4 pl-10 border border-gray-300 dark:border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary dark:bg-gray-700 dark:text-white"
-                                aria-label="Search projects"
-                            >
-                            <div class="absolute left-3 top-3 text-gray-400">
-                                <i class="fas fa-search"></i>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Category Filter -->
-                    <div>
-                        <h2 class="text-xl font-bold text-primary dark:text-blue-300 mb-3">Filter Projects</h2>
-                        <div class="filter-buttons-container flex flex-wrap gap-2">
-                            <button 
-                                @click="filters.category = 'all'" 
-                                class="filter-btn"
-                                :class="filters.category === 'all' ? 'filter-btn-active' : 'filter-btn-inactive'"
-                                aria-pressed="filters.category === 'all'"
-                            >
-                                All Projects
-                            </button>
-                            <button 
-                                @click="filters.category = 'Construction Supervision Services'" 
-                                class="filter-btn"
-                                :class="filters.category === 'Construction Supervision Services' ? 'filter-btn-active' : 'filter-btn-inactive'"
-                                aria-pressed="filters.category === 'Construction Supervision Services'"
-                            >
-                                Construction Supervision
-                            </button>
-                            <button 
-                                @click="filters.category = 'Technical Assistance Services'" 
-                                class="filter-btn"
-                                :class="filters.category === 'Technical Assistance Services' ? 'filter-btn-active' : 'filter-btn-inactive'"
-                                aria-pressed="filters.category === 'Technical Assistance Services'"
-                            >
-                                Technical Assistance
-                            </button>
-                            <button 
-                                @click="filters.category = 'Engineering Design Services'" 
-                                class="filter-btn"
-                                :class="filters.category === 'Engineering Design Services' ? 'filter-btn-active' : 'filter-btn-inactive'"
-                                aria-pressed="filters.category === 'Engineering Design Services'"
-                            >
-                                Engineering Design
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <!-- Project Grid -->
-        <div x-show="!state.isLoading && !state.hasError" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <template x-for="(project, index) in paginatedProjects" :key="index">
-                <div 
-                    class="project-card bg-white dark:bg-gray-800 rounded-lg overflow-hidden shadow-md hover:shadow-xl cursor-pointer" 
-                    @click="selectProject(project)"
-                    tabindex="0"
-                    @keydown.enter="selectProject(project)"
-                    role="button"
-                    :aria-label="`View details for ${project.projectName}`"
-                >
-                    <div class="h-48 overflow-hidden">
-                        <img 
-                            :src="getImageUrl(index, project)"
-                            class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
-                            :alt="`Project image: ${project.projectName}`"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="p-5">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-primary dark:text-blue-300 line-clamp-2" x-text="project.projectName"></h3>
-                            <span class="bg-secondary bg-opacity-20 text-secondary text-xs px-2 py-1 rounded-full" x-text="project.projectStatus"></span>
-                        </div>
-                        <p class="text-sm text-gray-600 dark:text-gray-300 mb-3" x-text="project.projectLocation || 'Various Locations'"></p>
-                        <div class="flex justify-between items-center">
-                            <span class="text-xs text-gray-500 dark:text-gray-400" x-text="project.projectDurationMonths"></span>
-                            <button class="text-primary dark:text-blue-300 hover:text-secondary transition-colors" aria-hidden="true">
-                                <i class="fas fa-arrow-right"></i>
-                            </button>
-                        </div>
-                    </div>
-                </div>
+        <!-- category buttons -->
+        <div>
+          <h2 class="text-xl font-bold text-primary dark:text-blue-300 mb-3">Filter Projects</h2>
+          <div class="flex flex-wrap gap-2">
+            <template x-for="cat in [
+              {key:'all',label:'All Projects'},
+              {key:'Construction Supervision Services',label:'Construction Supervision'},
+              {key:'Technical Assistance Services',     label:'Technical Assistance'},
+              {key:'Engineering Design Services',       label:'Engineering Design'}
+            ]" :key="cat.key">
+              <button @click="filters.category=cat.key"
+                      :class="filters.category===cat.key
+                               ? 'bg-secondary text-white px-4 py-2 rounded'
+                               : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 px-4 py-2 rounded hover:bg-gray-200 dark:hover:bg-gray-600'">
+                <span x-text="cat.label"></span>
+              </button>
             </template>
-            
-            <!-- Empty State -->
-            <div 
-                x-show="filteredProjects.length === 0 && !state.isLoading && !state.hasError" 
-                class="col-span-full text-center py-16 bg-white dark:bg-gray-800 rounded-lg shadow-sm"
-            >
-                <i class="fas fa-folder-open text-5xl text-gray-300 dark:text-gray-600 mb-4"></i>
-                <h3 class="text-xl font-semibold text-gray-600 dark:text-gray-300">No projects found</h3>
-                <p class="text-gray-500 dark:text-gray-400 mt-2">Try changing your filter criteria or search term</p>
-                <button 
-                    @click="resetFilters()" 
-                    class="mt-4 px-4 py-2 bg-primary text-white rounded-md hover:bg-blue-900 transition-colors"
-                >
-                    View All Projects
-                </button>
-            </div>
+          </div>
         </div>
-
-        <!-- Pagination Controls -->
-        <div x-show="!state.isLoading && !state.hasError && filteredProjects.length > pagination.itemsPerPage" class="mt-8 flex justify-center">
-            <nav class="flex items-center space-x-2" aria-label="Pagination">
-                <button 
-                    class="px-3 py-1 rounded border border-gray-300 dark:border-gray-700 text-sm font-medium"
-                    :class="pagination.currentPage === 1 ? 'opacity-50 cursor-not-allowed' : 'hover:bg-gray-100 dark:hover:bg-gray-700'"
-                    :disabled="pagination.currentPage === 1"
-                    @click="pagination.currentPage > 1 && pagination.currentPage--"
-                    aria-label="Previous page"
-                >
-                    <i class="fas fa-chevron-left"></i>
-                </button>
-                
-                <template x-for="page in getPaginationRange()" :key="page">
-                    <button 
-                        class="px-3 py-1 rounded text-sm font-medium"
-                        :class="page === pagination.currentPage ? 'bg-primary text-white' : 'border border-gray-300 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-700 dark:text-white'"
-                        @click="goToPage(page)"
-                        :aria-current="page === pagination.currentPage ? 'page' : null"
-                        aria-label="'Page ' + page"
-                    >
-                        <span x-text="page"></span>
-                    </button>
-                </template>
-                
-                <button 
-                    class="px-3 py-1 rounded border border-gray-300 dark:border-gray-700 text-sm font-medium"
-                    :class="pagination.currentPage >= pagination.totalPages ? 'opacity-50 cursor-not-allowed' : 'hover:bg-gray-100 dark:hover:bg-gray-700'"
-                    :disabled="pagination.currentPage >= pagination.totalPages"
-                    @click="pagination.currentPage < pagination.totalPages && pagination.currentPage++"
-                    aria-label="Next page"
-                >
-                    <i class="fas fa-chevron-right"></i>
-                </button>
-            </nav>
-        </div>
-
-        <!-- Project Details Modal -->
-        <div 
-            x-show="state.selectedProject !== null" 
-            class="fixed inset-0 z-50 overflow-y-auto modal-backdrop flex items-center justify-center p-4"
-            x-transition:enter="transition ease-out duration-300"
-            x-transition:enter-start="opacity-0"
-            x-transition:enter-end="opacity-100"
-            x-transition:leave="transition ease-in duration-200"
-            x-transition:leave-start="opacity-100"
-            x-transition:leave-end="opacity-0"
-            @click.self="closeModal()"
-            @keydown.escape.window="closeModal()"
-            role="dialog"
-            aria-modal="true"
-            :aria-labelledby="state.selectedProject ? 'project-title-' + projectIdSafe(state.selectedProject) : ''"
-        >
-            <div 
-                class="modal-content bg-white dark:bg-gray-800 rounded-lg shadow-xl max-w-4xl w-full max-h-[90vh] overflow-y-auto focus:outline-none"
-                tabindex="-1"
-                x-ref="modalContent"
-                @click.outside="closeModal()"
-            >
-                <div class="relative">
-                    <button 
-                        @click="closeModal()" 
-                        class="absolute top-4 right-4 bg-white dark:bg-gray-700 rounded-full p-2 shadow-md hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors z-10"
-                        aria-label="Close modal"
-                    >
-                        <i class="fas fa-times text-gray-600 dark:text-gray-300"></i>
-                    </button>
-                    
-                    <div class="h-64 overflow-hidden">
-                        <img 
-                            :src="getImageUrl(state.selectedProject?.imageIndex || 0, state.selectedProject)" 
-                            :alt="state.selectedProject?.projectName + ' featured image'"
-                            class="w-full h-full object-cover"
-                        >
-                    </div>
-                </div>
-                
-                <div class="p-6">
-                    <div class="flex flex-wrap gap-2 mb-4">
-                        <span class="bg-primary bg-opacity-10 text-primary dark:text-blue-300 text-xs px-3 py-1 rounded-full">
-                            <i class="fas fa-map-marker-alt mr-1"></i>
-                            <span x-text="state.selectedProject?.projectLocation || 'Various Locations'"></span>
-                        </span>
-                        <span class="bg-secondary bg-opacity-10 text-secondary text-xs px-3 py-1 rounded-full">
-                            <i class="fas fa-calendar-alt mr-1"></i>
-                            <span x-text="state.selectedProject?.projectDurationMonths"></span>
-                        </span>
-                        <span class="bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300 text-xs px-3 py-1 rounded-full">
-                            <i class="fas fa-check-circle mr-1"></i>
-                            <span x-text="state.selectedProject?.projectStatus"></span>
-                        </span>
-                    </div>
-                    
-                    <h3 class="text-2xl font-bold text-primary dark:text-blue-300 mb-4" :id="state.selectedProject ? 'project-title-' + projectIdSafe(state.selectedProject) : ''" x-text="state.selectedProject?.projectName"></h3>
-                    
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-6">
-                        <div>
-                            <h4 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center">
-                                <i class="fas fa-info-circle mr-2 text-secondary"></i>
-                                Project Details
-                            </h4>
-                            <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg">
-                                <div class="grid grid-cols-1 gap-3">
-                                    <div class="flex">
-                                        <span class="font-medium text-gray-700 dark:text-gray-300 w-32">Reference No:</span>
-                                        <span x-text="state.selectedProject?.referenceNo || 'N/A'" class="text-gray-600 dark:text-gray-400"></span>
-                                    </div>
-                                    <div class="flex">
-                                        <span class="font-medium text-gray-700 dark:text-gray-300 w-32">Road Length:</span>
-                                        <span x-text="state.selectedProject?.roadLengthKm ? state.selectedProject.roadLengthKm + ' km' : 'N/A'" class="text-gray-600 dark:text-gray-400"></span>
-                                    </div>
-                                    <div class="flex">
-                                        <span class="font-medium text-gray-700 dark:text-gray-300 w-32">Pavement Type:</span>
-                                        <span x-text="state.selectedProject?.pavementType || 'N/A'" class="text-gray-600 dark:text-gray-400"></span>
-                                    </div>
-                                    <div class="flex">
-                                        <span class="font-medium text-gray-700 dark:text-gray-300 w-32">Status:</span>
-                                        <span x-text="state.selectedProject?.projectStatus" class="text-gray-600 dark:text-gray-400"></span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div>
-                            <h4 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center">
-                                <i class="fas fa-building mr-2 text-secondary"></i>
-                                Client Information
-                            </h4>
-                            <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg">
-                                <div class="grid grid-cols-1 gap-3">
-                                    <div class="flex">
-                                        <span class="font-medium text-gray-700 dark:text-gray-300 w-32">Client:</span>
-                                        <span x-text="state.selectedProject?.client" class="text-gray-600 dark:text-gray-400"></span>
-                                    </div>
-                                    <div class="flex">
-                                        <span class="font-medium text-gray-700 dark:text-gray-300 w-32">Contract Value:</span>
-                                        <span x-text="state.selectedProject?.contractValue || 'N/A'" class="text-gray-600 dark:text-gray-400"></span>
-                                    </div>
-                                    <div class="flex">
-                                        <span class="font-medium text-gray-700 dark:text-gray-300 w-32">Role:</span>
-                                        <span x-text="state.selectedProject?.consultancyRole" class="text-gray-600 dark:text-gray-400"></span>
-                                    </div>
-                                    <div class="flex">
-                                        <span class="font-medium text-gray-700 dark:text-gray-300 w-32">Source:</span>
-                                        <span x-text="state.selectedProject?.sourceTestimony || 'N/A'" class="text-gray-600 dark:text-gray-400"></span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="border-t border-gray-200 dark:border-gray-700 pt-6">
-                        <h4 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center">
-                            <i class="fas fa-tasks mr-2 text-secondary"></i>
-                            Services Rendered
-                        </h4>
-                        <div class="grid grid-cols-1 gap-2">
-                            <template x-for="(service, index) in state.selectedProject?.specificServicesRendered" :key="index">
-                                <div class="flex items-start">
-                                    <i class="fas fa-check text-secondary mt-1 mr-2"></i>
-                                    <span x-text="service" class="text-gray-700 dark:text-gray-300"></span>
-                                </div>
-                            </template>
-                            <div x-show="!state.selectedProject?.specificServicesRendered || state.selectedProject.specificServicesRendered.length === 0" class="text-gray-600 dark:text-gray-400">
-                                No specific services listed.
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="border-t border-gray-200 dark:border-gray-700 pt-6 mt-6">
-                        <h4 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center">
-                            <i class="fas fa-tag mr-2 text-secondary"></i>
-                            Service Category
-                        </h4>
-                        <div class="flex flex-wrap gap-2">
-                            <template x-for="(category, index) in state.selectedProject?.serviceCategory" :key="index">
-                                <span class="bg-primary dark:bg-blue-900 text-white text-sm px-3 py-1 rounded-full">
-                                    <span x-text="category"></span>
-                                </span>
-                            </template>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="bg-gray-50 dark:bg-gray-900 p-6 flex justify-end items-center">
-                    <button 
-                        @click="closeModal()" 
-                        class="px-4 py-2 bg-secondary text-white rounded-md hover:bg-orange-600 transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-secondary"
-                    >
-                        Close
-                    </button>
-                </div>
-            </div>
-        </div>
+      </div>
     </div>
+  </div>
 
-    <!-- Footer Section -->
-    <div hx-get="components/footer.html" hx-trigger="load"></div>
+  <!-- grid -->
+  <div x-show="!state.isLoading && !state.hasError"
+       class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <template x-for="(project,index) in paginatedProjects" :key="index">
+      <div class="bg-white dark:bg-gray-800 rounded-lg overflow-hidden shadow-md hover:shadow-xl cursor-pointer"
+           @click="selectProject(project)" tabindex="0" @keydown.enter="selectProject(project)">
+        <div class="h-48 overflow-hidden">
+          <img :src="getImageUrl(index,project)" :alt="project.projectName"
+               class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"/>
+        </div>
+        <div class="p-5">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-lg font-bold text-primary dark:text-blue-300 line-clamp-2"
+                x-text="project.projectName"></h3>
+            <span class="bg-secondary/20 text-secondary text-xs px-2 py-1 rounded-full"
+                  x-text="project.projectStatus"></span>
+          </div>
+          <p class="text-sm text-gray-600 dark:text-gray-300 mb-3"
+             x-text="project.projectLocation||'Various Locations'"></p>
+          <div class="flex justify-between items-center">
+            <span class="text-xs text-gray-500 dark:text-gray-400"
+                  x-text="project.projectDurationMonths"></span>
+            <i class="fas fa-arrow-right text-primary dark:text-blue-300"></i>
+          </div>
+        </div>
+      </div>
+    </template>
 
-    <script>
-        document.addEventListener("alpine:init", () => {
-            Alpine.data('projectsApp', () => ({
-                state: {
-                    projects: [],
-                    selectedProject: null,
-                    isLoading: true,
-                    hasError: false,
-                    errorMessage: "We couldn't load the project data. Please try refreshing the page or contact support if the problem persists."
-                },
-                filters: {
-                    category: 'all',
-                    searchTerm: ''
-                },
-                pagination: {
-                    currentPage: 1,
-                    itemsPerPage: 9,
-                    totalPages: 1
-                },
-                imagePool: [
-                    'assets/pics/road nice .jpg',
-                    'assets/pics/machine and road nice 2.jpg',
-                    'assets/pics/machine and road nice 1.jpg',
-                    'assets/pics/machine and road nice.jpg',
-                    'assets/pics/machine average 1.jpg',
-                    'assets/pics/machine average.jpg',
-                    'assets/pics/meeting average.jpg',
-                    'assets/pics/machine nice.jpg',
-                    'assets/pics/road awful.jpg',
-                    'assets/pics/machine nice 1.jpg',
-                    'assets/pics/road machine and meeting.jpg',
-                    'assets/pics/meeting nicer.jpg'
-                ],
-                
-                // Bridge-specific images with descriptive comments
-                bridgeImages: [
-                    'assets/pics/bridge nice.jpg',     // Main bridge image
-                    'assets/pics/bridge nice 1.jpg',   // Secondary bridge image
-                    'assets/pics/meeting nicer.jpg'    // Bridge project planning/meeting
-                ],
-                
-                init() {
-                    this.loadProjects();
-                    
-                    // Initialize observers
-                    this.setupIntersectionObserver();
-                    
-                    // Watch for filter changes to reset pagination
-                    this.$watch('filters', () => {
-                        this.pagination.currentPage = 1;
-                        this.updateTotalPages();
-                    }, { deep: true });
-                },
+    <!-- empty -->
+    <div x-show="filteredProjects.length===0 && !state.isLoading && !state.hasError"
+         class="col-span-full text-center py-16 bg-white dark:bg-gray-800 rounded-lg shadow-sm">
+      <i class="fas fa-folder-open text-5xl text-gray-300 dark:text-gray-600 mb-4"></i>
+      <h3 class="text-xl font-semibold text-gray-600 dark:text-gray-300">No projects found</h3>
+      <p class="text-gray-500 dark:text-gray-400 mt-2">Try changing your filter criteria or search term.</p>
+      <button @click="resetFilters()"
+              class="mt-4 px-4 py-2 bg-primary text-white rounded hover:bg-blue-900">View all projects</button>
+    </div>
+  </div>
 
-                get imageCount() {
-                    return this.imagePool.length;
-                },
+  <!-- pagination -->
+  <div x-show="!state.isLoading && !state.hasError && filteredProjects.length > pagination.itemsPerPage"
+       class="mt-8 flex justify-center">
+    <nav class="flex items-center space-x-2" aria-label="Pagination">
+      <button @click="pagination.currentPage>1 && --pagination.currentPage"
+              class="px-3 py-1 rounded border border-gray-300 dark:border-gray-700"
+              :class="pagination.currentPage===1?'opacity-50 cursor-not-allowed':'hover:bg-gray-100 dark:hover:bg-gray-700'"
+              :disabled="pagination.currentPage===1"><i class="fas fa-chevron-left"></i></button>
 
-                setupIntersectionObserver() {
-                    if ('IntersectionObserver' in window) {
-                        this.lazyLoadObserver = new IntersectionObserver((entries) => {
-                            entries.forEach(entry => {
-                                if (entry.isIntersecting) {
-                                    const img = entry.target;
-                                    const index = img.dataset.imageIndex;
-                                    img.src = this.getImageUrl(index, this.state.projects.find(p => p.imageIndex === index));
-                                    img.classList.add('loaded');
-                                    this.lazyLoadObserver.unobserve(img);
-                                }
-                            });
-                        });
-                    }
-                },
+      <template x-for="page in getPaginationRange()" :key="page">
+        <button @click="goToPage(page)"
+                class="px-3 py-1 rounded"
+                :class="page===pagination.currentPage ? 'bg-primary text-white'
+                       :'border border-gray-300 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-700'">
+          <span x-text="page"></span>
+        </button>
+      </template>
 
-                initLazyLoad(el, index, project) {
-                    if (this.lazyLoadObserver) {
-                        el.dataset.imageIndex = index;
-                        // Use getImageUrl with the project directly
-                        el.src = this.getImageUrl(index, project);
-                        this.lazyLoadObserver.observe(el);
-                    } else {
-                        // Fallback for browsers without IntersectionObserver
-                        el.src = this.getImageUrl(index, project);
-                        setTimeout(() => {
-                            el.classList.add('loaded');
-                        }, 100);
-                    }
-                },
+      <button @click="pagination.currentPage<pagination.totalPages && ++pagination.currentPage"
+              class="px-3 py-1 rounded border border-gray-300 dark:border-gray-700"
+              :class="pagination.currentPage>=pagination.totalPages?'opacity-50 cursor-not-allowed':
+                       'hover:bg-gray-100 dark:hover:bg-gray-700'"
+              :disabled="pagination.currentPage>=pagination.totalPages">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </nav>
+  </div>
 
-                async loadProjects() {
-                    try {
-                        this.state.isLoading = true;
-                        this.state.hasError = false;
-                        
-                        // No artificial delay - removed the setTimeout
-                        
-                        const response = await fetch('assets/projects.json');
-                        if (!response.ok) {
-                            throw new Error(`Network error: ${response.status} ${response.statusText}`);
-                        }
-                        
-                        const data = await response.json();
-                        
-                        // Add image index to each project
-                        this.state.projects = data.map((project, index) => {
-                            return { 
-                                ...project, 
-                                imageIndex: index % this.imagePool.length 
-                            };
-                        });
-                        
-                        this.updateTotalPages();
-                    } catch (error) {
-                        console.error('Error loading projects:', error);
-                        this.state.hasError = true;
-                        this.state.errorMessage = `Failed to load projects: ${error.message}`;
-                    } finally {
-                        this.state.isLoading = false;
-                    }
-                },
+  <!-- modal -->
+  <div x-show="state.selectedProject" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50"
+       x-transition @click.self="closeModal()" @keydown.escape.window="closeModal()" role="dialog" aria-modal="true">
+    <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl max-w-4xl w-full max-h-[90vh] overflow-y-auto"
+         x-ref="modal" tabindex="-1">
+      <div class="relative">
+        <button @click="closeModal()" class="absolute top-4 right-4 bg-white dark:bg-gray-700 rounded-full p-2 shadow">
+          <i class="fas fa-times text-gray-600 dark:text-gray-300"></i>
+        </button>
+        <div class="h-64 overflow-hidden">
+          <img :src="getImageUrl(state.selectedProject.imageIndex,state.selectedProject)"
+               class="w-full h-full object-cover"
+               :alt="state.selectedProject.projectName+' image'">
+        </div>
+      </div>
 
-                getImageUrl(index, project) {
-                    // Enhanced bridge project detection with more specific checks
-                    const isBridgeProject = project && (
-                        // Check project name - must contain 'bridge' specifically
-                        (project.projectName?.toLowerCase().includes('bridge')) ||
-                        // Check specific services - must contain 'bridge' specifically
-                        (project.specificServicesRendered?.some(service => 
-                            service.toLowerCase().includes('bridge')
-                        ))
-                    );
-                    
-                    // Log for debugging
-                    console.log('Project:', project?.projectName, 'Is Bridge:', isBridgeProject);
-                    
-                    if (isBridgeProject) {
-                        // Use bridge-specific images with a more deterministic selection
-                        const bridgeIndex = Math.abs(project.projectName.length + index) % this.bridgeImages.length;
-                        return this.bridgeImages[bridgeIndex];
-                    }
-                    
-                    // Use regular image pool for non-bridge projects
-                    return this.imagePool[index % this.imagePool.length];
-                },
+      <div class="p-6">
+        <!-- tags -->
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="bg-primary/10 text-primary dark:text-blue-300 text-xs px-3 py-1 rounded-full">
+            <i class="fas fa-map-marker-alt mr-1"></i>
+            <span x-text="state.selectedProject.projectLocation||'Various Locations'"></span>
+          </span>
+          <span class="bg-secondary/10 text-secondary text-xs px-3 py-1 rounded-full">
+            <i class="fas fa-calendar-alt mr-1"></i>
+            <span x-text="state.selectedProject.projectDurationMonths"></span>
+          </span>
+          <span class="bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300 text-xs px-3 py-1 rounded-full">
+            <i class="fas fa-check-circle mr-1"></i>
+            <span x-text="state.selectedProject.projectStatus"></span>
+          </span>
+        </div>
 
-                updateTotalPages() {
-                    this.pagination.totalPages = Math.ceil(this.filteredProjects.length / this.pagination.itemsPerPage);
-                },
+        <h3 class="text-2xl font-bold text-primary dark:text-blue-300 mb-4"
+            x-text="state.selectedProject.projectName"></h3>
 
-                get filteredProjects() {
-                    let filtered = this.state.projects;
-                    
-                    // Apply category filter
-                    if (this.filters.category !== 'all') {
-                        filtered = filtered.filter(project => {
-                            return project.serviceCategory && project.serviceCategory.includes(this.filters.category);
-                        });
-                    }
-                    
-                    // Apply search filter
-                    if (this.filters.searchTerm.trim() !== '') {
-                        const searchTerm = this.filters.searchTerm.toLowerCase();
-                        filtered = filtered.filter(project => {
-                            return (
-                                (project.projectName && project.projectName.toLowerCase().includes(searchTerm)) ||
-                                (project.client && project.client.toLowerCase().includes(searchTerm)) ||
-                                (project.projectLocation && project.projectLocation.toLowerCase().includes(searchTerm)) ||
-                                (project.specificServicesRendered && project.specificServicesRendered.some(service => 
-                                    service.toLowerCase().includes(searchTerm)
-                                ))
-                            );
-                        });
-                    }
-                    
-                    return filtered;
-                },
+        <!-- details -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-6">
+          <div>
+            <h4 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center">
+              <i class="fas fa-info-circle mr-2 text-secondary"></i>Project Details
+            </h4>
+            <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg grid gap-3">
+              <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Reference&nbsp;No:</span>
+                <span x-text="state.selectedProject.referenceNo||'N/A'"
+                      class="text-gray-600 dark:text-gray-400"></span></div>
+              <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Road&nbsp;Length:</span>
+                <span x-text="state.selectedProject.roadLengthKm ? state.selectedProject.roadLengthKm+' km':'N/A'"
+                      class="text-gray-600 dark:text-gray-400"></span></div>
+              <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Pavement&nbsp;Type:</span>
+                <span x-text="state.selectedProject.pavementType||'N/A'"
+                      class="text-gray-600 dark:text-gray-400"></span></div>
+              <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Status:</span>
+                <span x-text="state.selectedProject.projectStatus"
+                      class="text-gray-600 dark:text-gray-400"></span></div>
+            </div>
+          </div>
 
-                get paginatedProjects() {
-                    const startIndex = (this.pagination.currentPage - 1) * this.pagination.itemsPerPage;
-                    const endIndex = startIndex + this.pagination.itemsPerPage;
-                    return this.filteredProjects.slice(startIndex, endIndex);
-                },
+          <div>
+            <h4 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center">
+              <i class="fas fa-building mr-2 text-secondary"></i>Client Information
+            </h4>
+            <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg grid gap-3">
+              <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Client:</span>
+                <span x-text="state.selectedProject.client"
+                      class="text-gray-600 dark:text-gray-400"></span></div>
+              <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Contract&nbsp;Value:</span>
+                <span x-text="state.selectedProject.contractValue||'N/A'"
+                      class="text-gray-600 dark:text-gray-400"></span></div>
+              <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Role:</span>
+                <span x-text="state.selectedProject.consultancyRole"
+                      class="text-gray-600 dark:text-gray-400"></span></div>
+              <div class="flex"><span class="font-medium w-32 text-gray-700 dark:text-gray-300">Source:</span>
+                <span x-text="state.selectedProject.sourceTestimony||'N/A'"
+                      class="text-gray-600 dark:text-gray-400"></span></div>
+            </div>
+          </div>
+        </div>
 
-                getPaginationRange() {
-                    const totalPages = this.pagination.totalPages;
-                    const currentPage = this.pagination.currentPage;
-                    
-                    if (totalPages <= 5) {
-                        return Array.from({ length: totalPages }, (_, i) => i + 1);
-                    }
-                    
-                    if (currentPage <= 3) {
-                        return [1, 2, 3, 4, 5];
-                    }
-                    
-                    if (currentPage >= totalPages - 2) {
-                        return [totalPages - 4, totalPages - 3, totalPages - 2, totalPages - 1, totalPages];
-                    }
-                    
-                    return [currentPage - 2, currentPage - 1, currentPage, currentPage + 1, currentPage + 2];
-                },
+        <!-- services -->
+        <div class="border-t border-gray-200 dark:border-gray-700 pt-6">
+          <h4 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center">
+            <i class="fas fa-tasks mr-2 text-secondary"></i>Services Rendered
+          </h4>
+          <div class="grid gap-2">
+            <template x-for="service in state.selectedProject.specificServicesRendered" :key="service">
+              <div class="flex items-start"><i class="fas fa-check text-secondary mt-1 mr-2"></i>
+                <span x-text="service" class="text-gray-700 dark:text-gray-300"></span></div>
+            </template>
+            <div x-show="!state.selectedProject.specificServicesRendered?.length"
+                 class="text-gray-600 dark:text-gray-400">No specific services listed.</div>
+          </div>
+        </div>
 
-                goToPage(page) {
-                    if (page >= 1 && page <= this.pagination.totalPages) {
-                        this.pagination.currentPage = page;
-                        // Scroll to top of project grid
-                        window.scrollTo({ top: document.querySelector('.grid').offsetTop - 100, behavior: 'smooth' });
-                    }
-                },
+        <!-- categories -->
+        <div class="border-t border-gray-200 dark:border-gray-700 pt-6 mt-6">
+          <h4 class="text-lg font-semibold text-primary dark:text-blue-300 mb-3 flex items-center">
+            <i class="fas fa-tag mr-2 text-secondary"></i>Service Category
+          </h4>
+          <div class="flex flex-wrap gap-2">
+            <template x-for="cat in state.selectedProject.serviceCategory" :key="cat">
+              <span class="bg-primary dark:bg-blue-900 text-white text-sm px-3 py-1 rounded-full" x-text="cat"></span>
+            </template>
+          </div>
+        </div>
+      </div>
 
-                resetFilters() {
-                    this.filters.category = 'all';
-                    this.filters.searchTerm = '';
-                },
+      <div class="bg-gray-50 dark:bg-gray-900 p-6 flex justify-end">
+        <button @click="closeModal()"
+                class="px-4 py-2 bg-secondary text-white rounded hover:bg-orange-600 focus:ring-2 focus:ring-offset-2
+                       focus:ring-secondary">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
 
-                selectProject(project) {
-                    this.state.selectedProject = project;
-                    document.body.classList.add('overflow-hidden');
-                    
-                    // Focus the modal after it's visible
-                    setTimeout(() => {
-                        if (this.$refs.modalContent) {
-                            this.$refs.modalContent.focus();
-                        }
-                    }, 100);
-                },
+<!-- ===== Footer ===== -->
+<div hx-get="components/footer.html" hx-trigger="load"></div>
 
-                closeModal() {
-                    document.body.classList.remove('overflow-hidden');
-                    this.state.selectedProject = null;
-                },
-                
-                projectIdSafe(project) {
-                    // Create a safe ID from project name
-                    return project ? project.projectName.replace(/[^a-z0-9]/gi, '-').toLowerCase() : '';
-                }
-            }));
-        });
-    </script>
+<!-- ==========================================================
+     Shared nav store (same block on every page)
+     ========================================================== -->
+<script>
+  function navStore(){
+    return{
+      open:false,dark:false,
+      init(){
+        this.dark=localStorage.getItem('darkMode')==='true';
+        document.documentElement.classList.toggle('dark',this.dark);
+      },
+      toggleMenu(){this.open=!this.open;document.body.style.overflow=this.open?'hidden':'';},
+      close(){this.open=false;document.body.style.overflow='';},
+      toggleDark(){
+        this.dark=!this.dark;
+        localStorage.setItem('darkMode',this.dark);
+        document.documentElement.classList.toggle('dark',this.dark);
+      }
+    }
+  }
+</script>
+
+<!-- ==========================================================
+     Entire projectsApp Alpine component (your original script)
+     ========================================================== -->
+<script>
+document.addEventListener('alpine:init',()=>{
+  Alpine.data('projectsApp',()=>({
+    /* ---------- STATE ---------- */
+    state:{
+      projects:[],
+      selectedProject:null,
+      isLoading:true,
+      hasError:false,
+      errorMessage:'We could not load the project data. Please try again later.'
+    },
+    filters:{category:'all',searchTerm:''},
+    pagination:{currentPage:1,itemsPerPage:9,totalPages:1},
+    imagePool:[
+      'assets/pics/road nice .jpg',
+      'assets/pics/machine and road nice 2.jpg',
+      'assets/pics/machine and road nice 1.jpg',
+      'assets/pics/machine and road nice.jpg',
+      'assets/pics/machine average 1.jpg',
+      'assets/pics/machine average.jpg',
+      'assets/pics/meeting average.jpg',
+      'assets/pics/machine nice.jpg',
+      'assets/pics/road awful.jpg',
+      'assets/pics/machine nice 1.jpg',
+      'assets/pics/road machine and meeting.jpg',
+      'assets/pics/meeting nicer.jpg'
+    ],
+    bridgeImages:[
+      'assets/pics/bridge nice.jpg',
+      'assets/pics/bridge nice 1.jpg',
+      'assets/pics/meeting nicer.jpg'
+    ],
+
+    /* ---------- INIT ---------- */
+    init(){
+      this.loadProjects();
+      this.$watch('filters',()=>{this.pagination.currentPage=1;this.updateTotalPages();},{deep:true});
+    },
+
+    /* ---------- METHODS ---------- */
+    async loadProjects(){
+      try{
+        this.state.isLoading=true;this.state.hasError=false;
+        const res=await fetch('assets/projects.json');
+        if(!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+        const data=await res.json();
+        this.state.projects=data.map((p,i)=>({...p,imageIndex:i%this.imagePool.length}));
+        this.updateTotalPages();
+      }catch(err){
+        this.state.hasError=true;this.state.errorMessage=err.message;
+      }finally{this.state.isLoading=false;}
+    },
+
+    getImageUrl(index,project){
+      const isBridge = project &&
+        (project.projectName?.toLowerCase().includes('bridge') ||
+         project.specificServicesRendered?.some(s=>s.toLowerCase().includes('bridge')));
+      if(isBridge){
+        const idx=Math.abs(project.projectName.length+index)%this.bridgeImages.length;
+        return this.bridgeImages[idx];
+      }
+      return this.imagePool[index%this.imagePool.length];
+    },
+
+    updateTotalPages(){this.pagination.totalPages=Math.ceil(this.filteredProjects.length/this.pagination.itemsPerPage);},
+    get filteredProjects(){
+      let arr=this.state.projects;
+      if(this.filters.category!=='all'){
+        arr=arr.filter(p=>p.serviceCategory?.includes(this.filters.category));
+      }
+      if(this.filters.searchTerm.trim()){
+        const q=this.filters.searchTerm.toLowerCase();
+        arr=arr.filter(p=>(
+          p.projectName?.toLowerCase().includes(q)||
+          p.client?.toLowerCase().includes(q)||
+          p.projectLocation?.toLowerCase().includes(q)||
+          p.specificServicesRendered?.some(s=>s.toLowerCase().includes(q))
+        ));
+      }
+      return arr;
+    },
+    get paginatedProjects(){
+      const start=(this.pagination.currentPage-1)*this.pagination.itemsPerPage;
+      return this.filteredProjects.slice(start,start+this.pagination.itemsPerPage);
+    },
+    getPaginationRange(){
+      const total=this.pagination.totalPages, cur=this.pagination.currentPage;
+      if(total<=5) return Array.from({length:total},(_,i)=>i+1);
+      if(cur<=3)   return [1,2,3,4,5];
+      if(cur>=total-2) return [total-4,total-3,total-2,total-1,total];
+      return [cur-2,cur-1,cur,cur+1,cur+2];
+    },
+    goToPage(p){if(p>=1&&p<=this.pagination.totalPages){this.pagination.currentPage=p;
+      window.scrollTo({top:document.querySelector('.grid').offsetTop-100,behavior:'smooth'});}},
+    resetFilters(){this.filters.category='all';this.filters.searchTerm='';},
+
+    selectProject(p){this.state.selectedProject=p;document.body.classList.add('overflow-hidden');this.$nextTick(()=>this.$refs.modal?.focus());},
+    closeModal(){document.body.classList.remove('overflow-hidden');this.state.selectedProject=null;}
+  }));
+});
+</script>
 </body>
 </html>

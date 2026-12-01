@@ -1,701 +1,546 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Hitcon Engineering - Excellence in Engineering Solutions</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://unpkg.com/htmx.org@1.9.5"></script>
-    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
-    <link rel="stylesheet" href="assets/style.css">
-    <link rel="stylesheet" href="assets/css/main.css">
-    <script src="assets/js/pageLoader.js"></script>
-    <script src="assets/js/theme.js"></script>
-    <script src="assets/js/mobileMenu.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/intersection-observer@0.12.2/intersection-observer.min.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About – Hitcon Engineering</title>
 
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#1a365d',
-                        secondary: '#f97316',
-                        dark: '#0f172a',
-                        light: '#f8fafc'
-                    }
-                }
-            },
-            darkMode: 'class'
+  <!-- Frameworks -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/htmx.org@1.9.5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+  <link  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+
+  <!-- Your bundles -->
+  <link  href="assets/style.css"    rel="stylesheet"/>
+  <link  href="assets/css/main.css" rel="stylesheet"/>
+  <script src="assets/js/pageLoader.js"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary:   '#1a365d',
+            secondary: '#f97316',
+            dark:      '#0f172a',
+            light:     '#f8fafc'
+          }
         }
-    </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      }
+    };
+  </script>
+
+  <!-- Minimal nav CSS (same as projects.html) -->
+  <style>
+    .mobile-menu{
+      position:fixed;top:0;left:0;height:100vh;width:85vw;max-width:320px;z-index:50;padding:1.5rem;overflow-y:auto;
+      background:#fff;box-shadow:2px 0 10px rgba(0,0,0,.1);transform:translateX(-100%);transition:transform .3s;
+    }
+    .mobile-menu.open{transform:translateX(0)}
+    .dark .mobile-menu{background:#1e293b;box-shadow:2px 0 10px rgba(0,0,0,.3)}
+
+    .mobile-menu-overlay{
+      position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.5);backdrop-filter:blur(3px);
+      opacity:0;pointer-events:none;transition:opacity .3s;
+    }
+    .mobile-menu-overlay.open{opacity:1;pointer-events:auto}
+
+    .nav-link{position:relative;transition:color .3s}
+    .nav-link:hover::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:2px;background:#f97316}
+
+    .navbar-logo img{width:40px;height:40px}
+    @media(max-width:640px){.navbar-logo img{width:32px;height:32px}}
+  </style>
 </head>
+
 <body class="font-sans bg-white dark:bg-gray-900">
-    <!-- TopNavbar -->
-    <div hx-get="components/topNavBar.html" hx-trigger="load"></div>
-    
-    <!-- Page Header with Parallax Effect -->
-    <section 
-        class="relative h-[400px] bg-cover bg-center"
-        style="background-image: url('assets/pics/machine and road nice 2.jpg')"
-    >
-        <div class="absolute inset-0 bg-gradient-to-b from-primary/80 to-primary/40"></div>
-        <div class="absolute inset-0 flex items-center justify-center">
-            <div class="text-center px-4 max-w-4xl">
-                <div class="mb-6 inline-block">
-                    <h1 class="text-5xl md:text-6xl font-bold text-white mb-4 inline-block relative">
-                        ABOUT HITCON
-                        <div class="absolute -bottom-3 left-0 w-full h-1 bg-secondary"></div>
-                    </h1>
-                </div>
-                <p class="text-xl text-white max-w-2xl mx-auto leading-relaxed">
-                    A premier engineering consultancy delivering exceptional solutions for transportation and infrastructure projects across Ethiopia and beyond.
-                </p>
-            </div>
-        </div>
-        
-        <!-- Scroll Indicator -->
-        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-            <div class="w-8 h-8 rounded-full bg-white/30 flex items-center justify-center backdrop-blur-sm">
-                <i class="fas fa-chevron-down text-white"></i>
-            </div>
-        </div>
-    </section>
 
-    <!-- About HITCON Highlight Section -->
-    <section class="py-16 bg-white dark:bg-gray-800 overflow-hidden relative">
-        <!-- Background Decoration -->
-        <div class="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/3"></div>
-        <div class="absolute bottom-0 left-0 w-64 h-64 bg-secondary/5 rounded-full translate-y-1/3 -translate-x-1/4"></div>
-        
-        <div class="container mx-auto px-4 relative">
-            <div class="max-w-4xl mx-auto">
-                <div class="flex flex-col md:flex-row items-center gap-12">
-                    <div class="md:w-6/12 order-2 md:order-1">
-                        <div class="mb-6">
-                            <span class="px-4 py-1 bg-secondary/10 text-secondary font-semibold rounded-full text-sm">Est. 2002</span>
-                        </div>
-                        <h2 class="text-3xl font-bold text-primary dark:text-blue-300 mb-6">About HITCON Engineering PLC</h2>
-                        <p class="text-lg text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-                            HITCON Engineering PLC specializes in highway, transport, and bridge consulting, offering a full range of services for road and infrastructure projects. Registered with the Ministry of Works, Infrastructure, and MoFED, the company provides expert solutions in engineering design, project management, and contract supervision.
-                        </p>
-                        
-                        <div class="grid grid-cols-2 gap-4 mb-8">
-                            <div class="flex items-start">
-                                <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3 flex-shrink-0">
-                                    <i class="fas fa-check text-white"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-primary dark:text-blue-300">Excellence</h4>
-                                    <p class="text-sm text-gray-600 dark:text-gray-400">Committed to delivering high-quality solutions</p>
-                                </div>
-                            </div>
-                            
-                            <div class="flex items-start">
-                                <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3 flex-shrink-0">
-                                    <i class="fas fa-lightbulb text-white"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-primary dark:text-blue-300">Innovation</h4>
-                                    <p class="text-sm text-gray-600 dark:text-gray-400">Embracing new technologies and methods</p>
-                                </div>
-                            </div>
-                            
-                            <div class="flex items-start">
-                                <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3 flex-shrink-0">
-                                    <i class="fas fa-handshake text-white"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-primary dark:text-blue-300">Partnership</h4>
-                                    <p class="text-sm text-gray-600 dark:text-gray-400">Building lasting relationships with clients</p>
-                                </div>
-                            </div>
-                            
-                            <div class="flex items-start">
-                                <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3 flex-shrink-0">
-                                    <i class="fas fa-leaf text-white"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-primary dark:text-blue-300">Sustainability</h4>
-                                    <p class="text-sm text-gray-600 dark:text-gray-400">Creating solutions with lasting positive impact</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="md:w-6/12 order-1 md:order-2 relative">
-                        <div class="relative">
-                            <!-- Main Image -->
-                            <div class="rounded-lg overflow-hidden shadow-xl z-10 relative">
-                                <img src="assets/pics/machine and road nice.jpg" alt="HITCON Engineering project" class="w-full h-auto">
-                            </div>
-                            
-                            <!-- Decorative Elements -->
-                            <div class="absolute -bottom-6 -right-6 w-32 h-32 border-4 border-secondary rounded-lg z-0"></div>
-                            <div class="absolute -top-6 -left-6 w-24 h-24 bg-primary/10 rounded-lg z-0"></div>
-                            
-                            <!-- Stats -->
-                            <div class="absolute -bottom-8 left-8 bg-white dark:bg-gray-700 px-6 py-4 rounded-lg shadow-lg z-20">
-                                <div class="flex items-center gap-6">
-                                    <div class="text-center">
-                                        <span class="text-2xl font-bold text-secondary block">15+</span>
-                                        <span class="text-xs text-gray-600 dark:text-gray-300">Years</span>
-                                    </div>
-                                    <div class="w-px h-10 bg-gray-200 dark:bg-gray-600"></div>
-                                    <div class="text-center">
-                                        <span class="text-2xl font-bold text-secondary block">50+</span>
-                                        <span class="text-xs text-gray-600 dark:text-gray-300">Staff</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- ═════════════════  NAVIGATION + SOCIAL BAR  ═════════════════ -->
+<div x-data="navStore()" x-init="init()">
+  <!-- Social strip -->
+  <div class="bg-primary dark:bg-blue-900 py-2">
+    <div class="container mx-auto px-4 flex justify-end">
+      <div class="flex space-x-4 text-white">
+        <a aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
 
-    <!-- Vision and Core Values Section -->
-    <section id="vision" class="py-16 bg-white">
-        <div class="container mx-auto px-4">
-            <div class="mb-16">
-                <h2 class="text-3xl font-bold text-primary mb-4 text-center">OUR VISION</h2>
-                <div class="w-24 h-1 bg-secondary mx-auto mb-8"></div>
-                <div class="max-w-4xl mx-auto bg-gray-50 p-8 rounded-lg shadow-lg">
-                    <p class="text-gray-700 mb-4 italic text-lg">
-                        "Hitcon Engineering PLC envisions a world where safe, sustainable infrastructure unites communities. Our commitment extends beyond contracting; it's about connecting people, nurturing progress, and leaving a lasting legacy. As we build roads and bridges, we pave the way for economic growth, environmental stewardship, and safer journeys. Our vision is to be the trusted partner that transforms landscapes, enhances mobility, and shapes a brighter future."
-                    </p>
-                </div>
-            </div>
-            
-            <div>
-                <h2 class="text-3xl font-bold text-primary mb-4 text-center">CORE VALUES</h2>
-                <div class="w-24 h-1 bg-secondary mx-auto mb-8"></div>
-                <p class="text-center mb-8 text-gray-700">Hitcon Engineering PLC, Highway and transport consultancy our core values are, but not limited to:</p>
-                
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <!-- Value 1 -->
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
-                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
-                            <i class="fas fa-handshake text-white text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-primary mb-3 text-center">Integrity</h3>
-                        <p class="text-gray-700 text-center">
-                            We uphold the highest ethical standards in all our interactions. Trust is the foundation of our relationships with clients, partners, and colleagues.
-                        </p>
-                    </div>
-                    
-                    <!-- Value 2 -->
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
-                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
-                            <i class="fas fa-award text-white text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-primary mb-3 text-center">Excellence</h3>
-                        <p class="text-gray-700 text-center">
-                            We strive for excellence in every project. Quality skill, attention to detail, and continuous improvement are non-negotiable.
-                        </p>
-                    </div>
-                    
-                    <!-- Value 3 -->
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
-                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
-                            <i class="fas fa-users text-white text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-primary mb-3 text-center">Collaboration</h3>
-                        <p class="text-gray-700 text-center">
-                            We believe in the power of teamwork. Collaboration fuels innovation, and diverse perspectives lead to better solutions.
-                        </p>
-                    </div>
-                    
-                    <!-- Value 4 -->
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
-                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
-                            <i class="fas fa-leaf text-white text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-primary mb-3 text-center">Sustainability</h3>
-                        <p class="text-gray-700 text-center">
-                            We are stewards of the environment. Our commitment to sustainable practices ensures a positive impact on future generations.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- Main nav -->
+  <nav class="bg-white dark:bg-gray-800 shadow-lg sticky top-0 z-30">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-center h-16">
+        <!-- logo -->
+        <a href="index.html" class="flex items-center space-x-2 navbar-logo flex-shrink-0">
+          <img src="/assets/logo.png" alt="Hitcon logo" class="rounded-full object-cover">
+          <div class="flex items-baseline space-x-1 leading-none">
+            <span class="font-bold text-primary dark:text-blue-300 text-base sm:text-lg">HITCON</span>
+            <span class="font-semibold text-secondary text-sm sm:text-base tracking-wide">ENGINEERING</span>
+          </div>
+        </a>
 
-    <!-- Company Profile Section -->
-    <section class="py-16 bg-gray-100">
-        <div class="container mx-auto px-4">
-            <div class="max-w-5xl mx-auto">
-                <h2 class="text-3xl font-bold text-primary mb-4 text-center">COMPANY PROFILE</h2>
-                <div class="w-24 h-1 bg-secondary mx-auto mb-8"></div>
-                
-                <div class="bg-white rounded-lg shadow-lg overflow-hidden" x-data="{ activeSection: 'overview' }">
-                    <!-- Profile Navigation -->
-                    <div class="bg-primary text-white flex flex-wrap">
-                        <button 
-                            @click="activeSection = 'overview'" 
-                            :class="activeSection === 'overview' ? 'bg-secondary text-white' : 'hover:bg-primary-dark'"
-                            class="py-3 px-5 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-inset"
-                        >
-                            <i class="fas fa-building mr-2"></i>Overview
-                        </button>
-                        <button 
-                            @click="activeSection = 'expertise'" 
-                            :class="activeSection === 'expertise' ? 'bg-secondary text-white' : 'hover:bg-primary-dark'"
-                            class="py-3 px-5 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-inset"
-                        >
-                            <i class="fas fa-lightbulb mr-2"></i>Expertise
-                        </button>
-                        <button 
-                            @click="activeSection = 'approach'" 
-                            :class="activeSection === 'approach' ? 'bg-secondary text-white' : 'hover:bg-primary-dark'"
-                            class="py-3 px-5 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-inset"
-                        >
-                            <i class="fas fa-compass mr-2"></i>Approach
-                        </button>
-                        <button 
-                            @click="activeSection = 'team'" 
-                            :class="activeSection === 'team' ? 'bg-secondary text-white' : 'hover:bg-primary-dark'"
-                            class="py-3 px-5 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-inset"
-                        >
-                            <i class="fas fa-users mr-2"></i>Our Team
-                        </button>
-                    </div>
-                    
-                    <!-- Overview Content -->
-                    <div x-show="activeSection === 'overview'" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 transform -translate-x-2" x-transition:enter-end="opacity-100 transform translate-x-0" class="p-8">
-                        <div class="flex flex-col md:flex-row gap-8">
-                            <div class="md:w-1/2">
-                                <h3 class="text-xl font-bold text-primary mb-4 flex items-center">
-                                    <span class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-3">
-                                        <i class="fas fa-info text-white text-sm"></i>
-                                    </span>
-                                    Company Overview
-                                </h3>
-                                <p class="text-gray-700 mb-4 leading-relaxed">
-                                    HITCON Engineering PLC is a multidisciplinary consulting firm established to deliver comprehensive civil engineering solutions for infrastructure projects both within Ethiopia and internationally.
-                                </p>
-                                <p class="text-gray-700 leading-relaxed">
-                                    The firm specializes in engineering management consulting, including feasibility studies, detailed design, contract administration, and supervision of road and infrastructure development projects.
-                                </p>
-                                
-                                <div class="mt-6 flex gap-4">
-                                    <div class="bg-gray-50 rounded-lg p-4 text-center flex-1">
-                                        <span class="text-secondary text-2xl font-bold block">15+</span>
-                                        <span class="text-gray-600 text-sm">Years Experience</span>
-                                    </div>
-                                    <div class="bg-gray-50 rounded-lg p-4 text-center flex-1">
-                                        <span class="text-secondary text-2xl font-bold block">200+</span>
-                                        <span class="text-gray-600 text-sm">Projects Completed</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="md:w-1/2">
-                                <img src="assets/pics/meeting nicer.jpg" alt="HITCON Engineering office" class="rounded-lg shadow-md w-full h-full object-cover">
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Expertise Content -->
-                    <div x-show="activeSection === 'expertise'" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 transform -translate-x-2" x-transition:enter-end="opacity-100 transform translate-x-0" class="p-8">
-                        <h3 class="text-xl font-bold text-primary mb-4 flex items-center">
-                            <span class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-3">
-                                <i class="fas fa-cogs text-white text-sm"></i>
-                            </span>
-                            Our Expertise
-                        </h3>
-                        <p class="text-gray-700 mb-6">
-                            Our expertise spans across multiple engineering disciplines, enabling us to deliver comprehensive solutions:
-                        </p>
-                        
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            <div class="bg-gray-50 p-5 rounded-lg shadow-sm">
-                                <div class="flex items-center mb-3">
-                                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3">
-                                        <i class="fas fa-road text-white"></i>
-                                    </div>
-                                    <h4 class="font-bold text-primary">Civil Engineering</h4>
-                                </div>
-                                <p class="text-gray-600 text-sm">
-                                    Specializing in transportation infrastructure, including highways, roads, bridges, and related structures.
-                                </p>
-                            </div>
-                            
-                            <div class="bg-gray-50 p-5 rounded-lg shadow-sm">
-                                <div class="flex items-center mb-3">
-                                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3">
-                                        <i class="fas fa-drafting-compass text-white"></i>
-                                    </div>
-                                    <h4 class="font-bold text-primary">Structural Engineering</h4>
-                                </div>
-                                <p class="text-gray-600 text-sm">
-                                    Design and analysis of structural systems for bridges, culverts, and other infrastructure.
-                                </p>
-                            </div>
-                            
-                            <div class="bg-gray-50 p-5 rounded-lg shadow-sm">
-                                <div class="flex items-center mb-3">
-                                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3">
-                                        <i class="fas fa-leaf text-white"></i>
-                                    </div>
-                                    <h4 class="font-bold text-primary">Environmental Engineering</h4>
-                                </div>
-                                <p class="text-gray-600 text-sm">
-                                    Environmental impact assessments and sustainable infrastructure solutions.
-                                </p>
-                            </div>
-                            
-                            <div class="bg-gray-50 p-5 rounded-lg shadow-sm">
-                                <div class="flex items-center mb-3">
-                                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3">
-                                        <i class="fas fa-tasks text-white"></i>
-                                    </div>
-                                    <h4 class="font-bold text-primary">Project Management</h4>
-                                </div>
-                                <p class="text-gray-600 text-sm">
-                                    Comprehensive management services from project inception through completion.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Approach Content -->
-                    <div x-show="activeSection === 'approach'" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 transform -translate-x-2" x-transition:enter-end="opacity-100 transform translate-x-0" class="p-8">
-                        <h3 class="text-xl font-bold text-primary mb-4 flex items-center">
-                            <span class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-3">
-                                <i class="fas fa-compass text-white text-sm"></i>
-                            </span>
-                            Our Approach
-                        </h3>
-                        <p class="text-gray-700 mb-6">
-                            HITCON Engineering PLC has expanded into specialized services such as Asset Management and Road Impact Assessment—key areas often overlooked in traditional road development initiatives.
-                        </p>
-                        
-                        <div class="bg-gray-50 p-6 rounded-lg shadow-sm border-l-4 border-primary mb-6">
-                            <h4 class="font-bold text-primary mb-3">Our Methodology</h4>
-                            <div class="flex flex-wrap gap-4">
-                                <div class="flex items-center bg-white px-4 py-2 rounded-full shadow-sm">
-                                    <span class="w-6 h-6 bg-secondary rounded-full flex items-center justify-center text-white font-bold mr-2">1</span>
-                                    <span class="text-gray-700">Assessment</span>
-                                </div>
-                                <div class="flex items-center bg-white px-4 py-2 rounded-full shadow-sm">
-                                    <span class="w-6 h-6 bg-secondary rounded-full flex items-center justify-center text-white font-bold mr-2">2</span>
-                                    <span class="text-gray-700">Planning</span>
-                                </div>
-                                <div class="flex items-center bg-white px-4 py-2 rounded-full shadow-sm">
-                                    <span class="w-6 h-6 bg-secondary rounded-full flex items-center justify-center text-white font-bold mr-2">3</span>
-                                    <span class="text-gray-700">Design</span>
-                                </div>
-                                <div class="flex items-center bg-white px-4 py-2 rounded-full shadow-sm">
-                                    <span class="w-6 h-6 bg-secondary rounded-full flex items-center justify-center text-white font-bold mr-2">4</span>
-                                    <span class="text-gray-700">Implementation</span>
-                                </div>
-                                <div class="flex items-center bg-white px-4 py-2 rounded-full shadow-sm">
-                                    <span class="w-6 h-6 bg-secondary rounded-full flex items-center justify-center text-white font-bold mr-2">5</span>
-                                    <span class="text-gray-700">Monitoring</span>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <p class="text-gray-700">
-                            Our approach combines technical excellence with innovative thinking to deliver sustainable solutions that meet the unique requirements of each project.
-                        </p>
-                    </div>
-                    
-                    <!-- Team Content -->
-                    <div x-show="activeSection === 'team'" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 transform -translate-x-2" x-transition:enter-end="opacity-100 transform translate-x-0" class="p-8">
-                        <h3 class="text-xl font-bold text-primary mb-4 flex items-center">
-                            <span class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-3">
-                                <i class="fas fa-users text-white text-sm"></i>
-                            </span>
-                            Our Team
-                        </h3>
-                        <p class="text-gray-700 mb-6">
-                            The strength of HITCON lies in its highly qualified team, whose extensive professional experience predates the company's establishment and ensures the delivery of high-quality, technically sound, and sustainable engineering solutions.
-                        </p>
-                        
-                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                            <div class="text-center">
-                                <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-3 flex items-center justify-center">
-                                    <i class="fas fa-user-hard-hat text-white text-xl"></i>
-                                </div>
-                                <h5 class="font-bold text-primary">31+</h5>
-                                <p class="text-sm text-gray-600">Engineers</p>
-                            </div>
-                            
-                            <div class="text-center">
-                                <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-3 flex items-center justify-center">
-                                    <i class="fas fa-clipboard-check text-white text-xl"></i>
-                                </div>
-                                <h5 class="font-bold text-primary">20+</h5>
-                                <p class="text-sm text-gray-600">Inspectors</p>
-                            </div>
-                            
-                            <div class="text-center">
-                                <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-3 flex items-center justify-center">
-                                    <i class="fas fa-water text-white text-xl"></i>
-                                </div>
-                                <h5 class="font-bold text-primary">4</h5>
-                                <p class="text-sm text-gray-600">Hydrologists</p>
-                            </div>
-                            
-                            <div class="text-center">
-                                <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-3 flex items-center justify-center">
-                                    <i class="fas fa-leaf text-white text-xl"></i>
-                                </div>
-                                <h5 class="font-bold text-primary">3+</h5>
-                                <p class="text-sm text-gray-600">Environmentalists</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <!-- desktop links -->
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="index.html"              class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">HOME</a>
+          <a href="about.html"              class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">ABOUT&nbsp;US</a>
+          <a href="about.html#ourexpertise" class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">SERVICES</a>
+          <a href="projects.html"           class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">PROJECTS</a>
+          <a href="#contact"                class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">CONTACT</a>
         </div>
-    </section>
 
-    <!-- Expertise Section -->
-    <section class="py-16 bg-white">
-        <div class="container mx-auto px-4">
-            <div class="max-w-5xl mx-auto">
-                <h2 class="text-3xl font-bold text-primary mb-6 text-center" id="ourexpertise">Our Expertise</h2>
-                <div class="w-24 h-1 bg-secondary mx-auto mb-10"></div>
-                
-                <p class="text-lg text-gray-700 mb-8 text-center max-w-3xl mx-auto">
-                    HITCON Engineering PLC is built on a team of highly skilled professionals with extensive experience in various engineering disciplines.
-                </p>
-                
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
-                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
-                            <i class="fas fa-user-hard-hat text-white text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-primary mb-3 text-center">Engineering Team</h3>
-                        <ul class="space-y-2 text-gray-700">
-                            <li class="flex items-start">
-                                <i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>
-                                <span>Resident Engineers</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>
-                                <span>Highway Engineers</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>
-                                <span>Structural Engineers</span>
-                            </li>
-                        </ul>
-                    </div>
-                    
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
-                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
-                            <i class="fas fa-microscope text-white text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-primary mb-3 text-center">Technical Specialists</h3>
-                        <ul class="space-y-2 text-gray-700">
-                            <li class="flex items-start">
-                                <i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>
-                                <span>Hydrologists</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>
-                                <span>Geotechnical Engineers</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>
-                                <span>Material Engineers</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>
-                                <span>Contract Engineers</span>
-                            </li>
-                        </ul>
-                    </div>
-                    
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
-                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
-                            <i class="fas fa-users text-white text-2xl"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-primary mb-3 text-center">Support Team</h3>
-                        <ul class="space-y-2 text-gray-700">
-                            <li class="flex items-start">
-                                <i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>
-                                <span>Transport Economists</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>
-                                <span>Environmentalists</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>
-                                <span>Technicians</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-                
-                <p class="text-lg text-gray-700 text-center">
-                    With our experienced staff and unwavering commitment to excellence, we ensure high-quality project execution at every stage.
-                </p>
-            </div>
+        <!-- desktop dark-mode -->
+        <button @click="toggleDark()"
+                class="hidden md:flex p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-white
+                       hover:bg-gray-300 dark:hover:bg-gray-600"
+                aria-label="Toggle dark mode">
+          <i class="fas" :class="dark ? 'fa-sun' : 'fa-moon'"></i>
+        </button>
+
+        <!-- burger -->
+        <button @click="toggleMenu()"
+                class="md:hidden p-2 rounded-md text-primary dark:text-gray-200 hover:text-secondary focus:ring-2
+                       focus:ring-secondary" aria-label="Toggle menu">
+          <i class="fas text-xl" :class="open ? 'fa-times' : 'fa-bars'"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- mobile drawer -->
+  <div class="mobile-menu-overlay" :class="{open}" @click="close()"></div>
+
+  <div class="mobile-menu dark:bg-gray-800" :class="{open}">
+    <div class="flex justify-between items-center mb-8 pb-4 border-b border-gray-200 dark:border-gray-700">
+      <span class="text-xl font-bold text-primary dark:text-blue-300">MENU</span>
+      <button @click="close()" class="p-2 text-primary dark:text-gray-200">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+    <nav class="space-y-2 mb-8">
+      <a href="index.html"              class="block py-3 px-4" @click="close()">HOME</a>
+      <a href="about.html"              class="block py-3 px-4" @click="close()">ABOUT&nbsp;US</a>
+      <a href="about.html#ourexpertise" class="block py-3 px-4" @click="close()">SERVICES</a>
+      <a href="projects.html"           class="block py-3 px-4" @click="close()">PROJECTS</a>
+      <a href="#contact"                class="block py-3 px-4" @click="close()">CONTACT</a>
+    </nav>
+
+    <button @click="toggleDark()" class="w-full py-3 px-4 flex items-center">
+      <i class="fas mr-3" :class="dark ? 'fa-sun' : 'fa-moon'"></i>
+      <span x-text="dark ? 'Switch to Light Mode' : 'Switch to Dark Mode'"></span>
+    </button>
+  </div>
+</div>
+<!-- ═══════════════════════════════════════════ -->
+
+<!-- ============== Page-header with parallax ============== -->
+<section class="relative h-[400px] bg-cover bg-center"
+         style="background-image:url('assets/pics/machine and road nice 2.jpg')">
+  <div class="absolute inset-0 bg-gradient-to-b from-primary/80 to-primary/40"></div>
+  <div class="absolute inset-0 flex items-center justify-center">
+    <div class="text-center px-4 max-w-4xl">
+      <h1 class="text-5xl md:text-6xl font-bold text-white mb-4 inline-block relative">
+        ABOUT HITCON
+        <span class="absolute -bottom-3 left-0 w-full h-1 bg-secondary"></span>
+      </h1>
+      <p class="text-xl text-white max-w-2xl mx-auto">A premier engineering consultancy delivering exceptional solutions for transportation and infrastructure projects across Ethiopia and beyond.</p>
+    </div>
+  </div>
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+    <div class="w-8 h-8 rounded-full bg-white/30 flex items-center justify-center backdrop-blur-sm">
+      <i class="fas fa-chevron-down text-white"></i>
+    </div>
+  </div>
+</section>
+
+<!-- ============== About highlight section ============== -->
+<section class="py-16 bg-white dark:bg-gray-800 relative overflow-hidden">
+  <div class="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/3"></div>
+  <div class="absolute bottom-0 left-0 w-64 h-64 bg-secondary/5 rounded-full translate-y-1/3 -translate-x-1/4"></div>
+
+  <div class="container mx-auto px-4 relative">
+    <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-12">
+      <!-- text -->
+      <div class="md:w-6/12 order-2 md:order-1">
+        <span class="px-4 py-1 bg-secondary/10 text-secondary font-semibold rounded-full text-sm mb-6 inline-block">Est. 2002</span>
+        <h2 class="text-3xl font-bold text-primary dark:text-blue-300 mb-6">About HITCON Engineering PLC</h2>
+        <p class="text-lg text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
+          HITCON Engineering PLC specializes in highway, transport, and bridge consulting, offering a full range of services for road and infrastructure projects. Registered with the Ministry of Works, Infrastructure, and MoFED, the company provides expert solutions in engineering design, project management, and contract supervision.
+        </p>
+
+        <div class="grid grid-cols-2 gap-4 mb-8">
+          <div class="flex items-start">
+            <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white mr-3"><i class="fas fa-check"></i></div>
+            <div><h4 class="font-bold text-primary dark:text-blue-300">Excellence</h4><p class="text-sm text-gray-600 dark:text-gray-400">Committed to delivering high-quality solutions</p></div>
+          </div>
+          <div class="flex items-start">
+            <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white mr-3"><i class="fas fa-lightbulb"></i></div>
+            <div><h4 class="font-bold text-primary dark:text-blue-300">Innovation</h4><p class="text-sm text-gray-600 dark:text-gray-400">Embracing new technologies and methods</p></div>
+          </div>
+          <div class="flex items-start">
+            <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white mr-3"><i class="fas fa-handshake"></i></div>
+            <div><h4 class="font-bold text-primary dark:text-blue-300">Partnership</h4><p class="text-sm text-gray-600 dark:text-gray-400">Building lasting relationships with clients</p></div>
+          </div>
+          <div class="flex items-start">
+            <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white mr-3"><i class="fas fa-leaf"></i></div>
+            <div><h4 class="font-bold text-primary dark:text-blue-300">Sustainability</h4><p class="text-sm text-gray-600 dark:text-gray-400">Creating solutions with lasting impact</p></div>
+          </div>
         </div>
-    </section>
+      </div>
 
-    <!-- Office Facilities Section -->
-    <section class="py-16 bg-gray-100">
-        <div class="container mx-auto px-4">
-            <div class="max-w-5xl mx-auto">
-                <h2 class="text-3xl font-bold text-primary mb-6 text-center">Office Facilities & Equipment</h2>
-                <div class="w-24 h-1 bg-secondary mx-auto mb-10"></div>
-                
-                <div class="flex flex-col md:flex-row items-center md:items-start gap-10">
-                    <div class="md:w-1/2">
-                        <p class="text-lg text-gray-700 mb-2">
-                            HITCON Engineering PLC operates from a fully equipped 40+ sq. m office with essential facilities for engineering consultancy.
-                        </p>
-                        
-
-                    </div>
-                    
-                    <div class="md:w-1/2">
-                        <img src="/assets/pics/office.png">
-                    </div>
-                </div>
-            </div>
+      <!-- image -->
+      <div class="md:w-6/12 order-1 md:order-2 relative">
+        <div class="rounded-lg overflow-hidden shadow-xl relative z-10">
+          <img src="assets/pics/machine and road nice.jpg" alt="HITCON Engineering project" class="w-full h-auto"/>
         </div>
-    </section>
-
-    <!-- Software Section -->
-    <section class="py-16 bg-white">
-        <div class="container mx-auto px-4">
-            <div class="max-w-5xl mx-auto">
-                <h2 class="text-3xl font-bold text-primary mb-6 text-center">Software & In-House Applications</h2>
-                <div class="w-24 h-1 bg-secondary mx-auto mb-10"></div>
-                
-                <p class="text-lg text-gray-700 mb-8 text-center">
-                    HITCON Engineering PLC utilizes advanced engineering and project management software to deliver exceptional results.
-                </p>
-                
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
-                        <h3 class="text-xl font-bold text-primary mb-4">Design & Planning Software</h3>
-                        <ul class="space-y-3 text-gray-700">
-                            <li class="flex items-start">
-                                <i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>
-                                <span>AutoCAD</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>
-                                <span>In-Roads</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>
-                                <span>Primavera</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>
-                                <span>MS Project</span>
-                            </li>
-                        </ul>
-                    </div>
-                    
-                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
-                        <h3 class="text-xl font-bold text-primary mb-4">Bridge & Road Analysis</h3>
-                        <ul class="space-y-3 text-gray-700">
-                            <li class="flex items-start">
-                                <i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>
-                                <span>Bridge Management Software (BMS)</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>
-                                <span>Bridge Maintenance Cost Estimate</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+        <div class="absolute -bottom-6 -right-6 w-32 h-32 border-4 border-secondary rounded-lg"></div>
+        <div class="absolute -top-6 -left-6 w-24 h-24 bg-primary/10 rounded-lg"></div>
+        <div class="absolute -bottom-8 left-8 bg-white dark:bg-gray-700 px-6 py-4 rounded-lg shadow-lg z-20">
+          <div class="flex gap-6">
+            <div class="text-center"><span class="text-2xl font-bold text-secondary block">15+</span><span class="text-xs text-gray-600 dark:text-gray-300">Years</span></div>
+            <div class="w-px h-10 bg-gray-200 dark:bg-gray-600"></div>
+            <div class="text-center"><span class="text-2xl font-bold text-secondary block">50+</span><span class="text-xs text-gray-600 dark:text-gray-300">Staff</span></div>
+          </div>
         </div>
-    </section>
-    <!-- Staff Table Section -->
-    <!-- <section class="py-16 bg-white">
-        <div class="container mx-auto px-4">
-            <div class="max-w-7xl mx-auto">
-                <h2 class="text-3xl font-bold text-primary mb-6 text-center">Our Team</h2>
-                <div class="w-24 h-1 bg-secondary mx-auto mb-10"></div>
-                
-                <div class="overflow-x-auto shadow-lg rounded-lg">
-                    <table class="min-w-full divide-y divide-gray-200" x-data="{ staff: [] }" x-init="fetch('assets/staff.json')
-                    .then(response => response.json())
-                    .then(data => staff = data)">
-                    <thead class="bg-primary">
-                        <tr>
-                            <th class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Staff's Name</th>
-                            <th class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Profession</th>
-                            <th class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Education Qualification</th>
-                            <th class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Total Experience</th>
-                            <th class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Experience in Respective Position</th>
-                            <th class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">No of Year with the Firm</th>
-                            <th class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Relation With the Firm</th>
-                        </tr>
-                    </thead>
-                    <tbody class="bg-white divide-y divide-gray-200">
-                        <template x-for="person in staff" :key="person.name">
-                            <tr>
-                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900" x-text="person.name"></td>
-                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500" x-text="person.profession"></td>
-                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500" x-text="person.education"></td>
-                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500" x-text="person.total_experience"></td>
-                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500" x-text="person.position_experience"></td>
-                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500" x-text="person.years_with_firm"></td>
-                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500" x-text="person.relation"></td>
-                            </tr>
-                        </template>
-                    </tbody>
-                </table>
-                </div>
-            </div>
-        </div>
-    </section> -->
-     <!-- Footer Section -->
-     <div hx-get="components/footer.html" hx-trigger="load"></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <script>
-        // Check for saved dark mode preference
-        document.addEventListener('alpine:init', () => {
-            Alpine.store('theme', {
-                dark: localStorage.getItem('darkMode') === 'true',
-                toggle() {
-                    this.dark = !this.dark;
-                    localStorage.setItem('darkMode', this.dark);
-                }
-            });
-            
-            // Initialize dark mode from localStorage
-            if (localStorage.getItem('darkMode') === 'true') {
-                document.querySelector('html').classList.add('dark');
-                Alpine.store('darkMode', true);
-            }
+<!-- ============== Vision and Core Values ============== -->
+<section id="vision" class="py-16 bg-white">
+  <div class="container mx-auto px-4">
+    <!-- vision -->
+    <div class="mb-16">
+      <h2 class="text-3xl font-bold text-primary mb-4 text-center">OUR VISION</h2>
+      <div class="w-24 h-1 bg-secondary mx-auto mb-8"></div>
+      <div class="max-w-4xl mx-auto bg-gray-50 p-8 rounded-lg shadow-lg">
+        <p class="text-gray-700 italic text-lg">
+          "Hitcon Engineering PLC envisions a world where safe, sustainable infrastructure unites communities.
+           Our commitment extends beyond contracting; it's about connecting people, nurturing progress, and leaving a lasting legacy…"
+        </p>
+      </div>
+    </div>
+
+    <!-- core values -->
+    <h2 class="text-3xl font-bold text-primary mb-4 text-center">CORE VALUES</h2>
+    <div class="w-24 h-1 bg-secondary mx-auto mb-8"></div>
+    <p class="text-center mb-8 text-gray-700">Hitcon Engineering PLC, Highway and transport consultancy – our core values include:</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Integrity -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+        <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-4 flex items-center justify-center">
+          <i class="fas fa-handshake text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-primary mb-3">Integrity</h3>
+        <p class="text-gray-700">We uphold the highest ethical standards in all our interactions. Trust is the foundation of our relationships with clients, partners, and colleagues.</p>
+      </div>
+      <!-- Excellence -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+        <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-4 flex items-center justify-center">
+          <i class="fas fa-award text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-primary mb-3">Excellence</h3>
+        <p class="text-gray-700">We strive for excellence in every project. Quality skill, attention to detail, and continuous improvement are non-negotiable.</p>
+      </div>
+      <!-- Collaboration -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+        <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-4 flex items-center justify-center">
+          <i class="fas fa-users text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-primary mb-3">Collaboration</h3>
+        <p class="text-gray-700">We believe in the power of teamwork. Collaboration fuels innovation, and diverse perspectives lead to better solutions.</p>
+      </div>
+      <!-- Sustainability -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+        <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-4 flex items-center justify-center">
+          <i class="fas fa-leaf text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-primary mb-3">Sustainability</h3>
+        <p class="text-gray-700">We are stewards of the environment. Our commitment to sustainable practices ensures a positive impact on future generations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Company Profile (tabbed) ============== -->
+<section class="py-16 bg-gray-100">
+  <div class="container mx-auto px-4">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold text-primary mb-4 text-center">COMPANY PROFILE</h2>
+      <div class="w-24 h-1 bg-secondary mx-auto mb-8"></div>
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden" x-data="{tab:'overview'}">
+        <!-- tab bar -->
+        <div class="bg-primary text-white flex flex-wrap">
+          <template x-for="t in ['overview','expertise','approach','team']" :key="t">
+            <button @click="tab=t"
+                    :class="tab===t?'bg-secondary':''"
+                    class="py-3 px-5 font-medium transition-colors focus:outline-none">
+              <template x-if="t==='overview'"><span><i class="fas fa-building mr-2"></i>Overview</span></template>
+              <template x-if="t==='expertise'"><span><i class="fas fa-lightbulb mr-2"></i>Expertise</span></template>
+              <template x-if="t==='approach'"><span><i class="fas fa-compass mr-2"></i>Approach</span></template>
+              <template x-if="t==='team'"><span><i class="fas fa-users mr-2"></i>Our Team</span></template>
+            </button>
+          </template>
+        </div>
+
+        <!-- Overview -->
+        <div x-show="tab==='overview'" x-transition class="p-8">
+          <div class="flex flex-col md:flex-row gap-8">
+            <div class="md:w-1/2">
+              <h3 class="text-xl font-bold text-primary mb-4 flex items-center"><i class="fas fa-info text-primary mr-2"></i>Company Overview</h3>
+              <p class="text-gray-700 mb-4 leading-relaxed">HITCON Engineering PLC is a multidisciplinary consulting firm established to deliver comprehensive civil engineering solutions for infrastructure projects both within Ethiopia and internationally.</p>
+              <p class="text-gray-700 leading-relaxed">The firm specializes in engineering management consulting, including feasibility studies, detailed design, contract administration, and supervision of road and infrastructure development projects.</p>
+
+              <div class="flex gap-4 mt-6">
+                <div class="bg-gray-50 rounded-lg p-4 text-center flex-1">
+                  <span class="text-secondary text-2xl font-bold block">15+</span>
+                  <span class="text-gray-600 text-sm">Years Experience</span>
+                </div>
+                <div class="bg-gray-50 rounded-lg p-4 text-center flex-1">
+                  <span class="text-secondary text-2xl font-bold block">200+</span>
+                  <span class="text-gray-600 text-sm">Projects Completed</span>
+                </div>
+              </div>
+            </div>
+            <div class="md:w-1/2">
+              <img src="assets/pics/meeting nicer.jpg" alt="Office" class="rounded-lg shadow-md w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+
+        <!-- Expertise -->
+        <div x-show="tab==='expertise'" x-transition class="p-8">
+          <h3 class="text-xl font-bold text-primary mb-4 flex items-center"><i class="fas fa-cogs mr-2 text-primary"></i>Our Expertise</h3>
+          <p class="text-gray-700 mb-6">Our expertise spans across multiple engineering disciplines, enabling us to deliver comprehensive solutions:</p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- item -->
+            <div class="bg-gray-50 p-5 rounded-lg shadow-sm">
+              <div class="flex items-center mb-3">
+                <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3"><i class="fas fa-road text-white"></i></div>
+                <h4 class="font-bold text-primary">Civil Engineering</h4>
+              </div>
+              <p class="text-gray-600 text-sm">Specializing in transportation infrastructure, including highways, roads, bridges, and related structures.</p>
+            </div>
+
+            <div class="bg-gray-50 p-5 rounded-lg shadow-sm">
+              <div class="flex items-center mb-3">
+                <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3"><i class="fas fa-drafting-compass text-white"></i></div>
+                <h4 class="font-bold text-primary">Structural Engineering</h4>
+              </div>
+              <p class="text-gray-600 text-sm">Design and analysis of structural systems for bridges, culverts, and other infrastructure.</p>
+            </div>
+
+            <div class="bg-gray-50 p-5 rounded-lg shadow-sm">
+              <div class="flex items-center mb-3">
+                <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3"><i class="fas fa-leaf text-white"></i></div>
+                <h4 class="font-bold text-primary">Environmental Engineering</h4>
+              </div>
+              <p class="text-gray-600 text-sm">Environmental impact assessments and sustainable infrastructure solutions.</p>
+            </div>
+
+            <div class="bg-gray-50 p-5 rounded-lg shadow-sm">
+              <div class="flex items-center mb-3">
+                <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3"><i class="fas fa-tasks text-white"></i></div>
+                <h4 class="font-bold text-primary">Project Management</h4>
+              </div>
+              <p class="text-gray-600 text-sm">Comprehensive management services from project inception through completion.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Approach -->
+        <div x-show="tab==='approach'" x-transition class="p-8">
+          <h3 class="text-xl font-bold text-primary mb-4 flex items-center"><i class="fas fa-compass mr-2 text-primary"></i>Our Approach</h3>
+          <p class="text-gray-700 mb-6">HITCON has expanded into specialized services such as Asset Management and Road Impact Assessment—key areas often overlooked in traditional road development initiatives.</p>
+
+          <div class="bg-gray-50 p-6 rounded-lg shadow-sm border-l-4 border-primary mb-6">
+            <h4 class="font-bold text-primary mb-3">Our Methodology</h4>
+            <div class="flex flex-wrap gap-4">
+              <template x-for="step in ['Assessment','Planning','Design','Implementation','Monitoring']" :key="step">
+                <div class="flex items-center bg-white px-4 py-2 rounded-full shadow-sm">
+                  <span class="w-6 h-6 bg-secondary rounded-full flex items-center justify-center text-white font-bold mr-2"
+                        x-text="$index+1"></span>
+                  <span class="text-gray-700" x-text="step"></span>
+                </div>
+              </template>
+            </div>
+          </div>
+
+          <p class="text-gray-700">Our approach combines technical excellence with innovative thinking to deliver sustainable solutions that meet the unique requirements of each project.</p>
+        </div>
+
+        <!-- Team stats -->
+        <div x-show="tab==='team'" x-transition class="p-8">
+          <h3 class="text-xl font-bold text-primary mb-4 flex items-center"><i class="fas fa-users mr-2 text-primary"></i>Our Team</h3>
+          <p class="text-gray-700 mb-6">The strength of HITCON lies in its highly qualified team whose extensive professional experience predates the company's establishment and ensures the delivery of high-quality, technically sound, and sustainable engineering solutions.</p>
+
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="text-center">
+              <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-3 flex items-center justify-center"><i class="fas fa-user-hard-hat text-white text-xl"></i></div>
+              <h5 class="font-bold text-primary">31+</h5><p class="text-sm text-gray-600">Engineers</p>
+            </div>
+            <div class="text-center">
+              <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-3 flex items-center justify-center"><i class="fas fa-clipboard-check text-white text-xl"></i></div>
+              <h5 class="font-bold text-primary">20+</h5><p class="text-sm text-gray-600">Inspectors</p>
+            </div>
+            <div class="text-center">
+              <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-3 flex items-center justify-center"><i class="fas fa-water text-white text-xl"></i></div>
+              <h5 class="font-bold text-primary">4</h5><p class="text-sm text-gray-600">Hydrologists</p>
+            </div>
+            <div class="text-center">
+              <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-3 flex items-center justify-center"><i class="fas fa-leaf text-white text-xl"></i></div>
+              <h5 class="font-bold text-primary">3+</h5><p class="text-sm text-gray-600">Environmentalists</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Expertise cards ============== -->
+<section id="ourexpertise" class="py-16 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-primary mb-6">Our Expertise</h2>
+      <div class="w-24 h-1 bg-secondary mx-auto mb-10"></div>
+      <p class="text-lg text-gray-700 mb-8">HITCON Engineering PLC is built on a team of highly skilled professionals with extensive experience in various engineering disciplines.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+      <!-- Engineering -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-user-hard-hat text-white text-2xl"></i></div>
+        <h3 class="text-xl font-bold text-primary mb-3 text-center">Engineering Team</h3>
+        <ul class="space-y-2 text-gray-700">
+          <li class="flex"><i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>Resident Engineers</li>
+          <li class="flex"><i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>Highway Engineers</li>
+          <li class="flex"><i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>Structural Engineers</li>
+        </ul>
+      </div>
+      <!-- Technical -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-microscope text-white text-2xl"></i></div>
+        <h3 class="text-xl font-bold text-primary mb-3 text-center">Technical Specialists</h3>
+        <ul class="space-y-2 text-gray-700">
+          <li class="flex"><i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>Hydrologists</li>
+          <li class="flex"><i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>Geotechnical Engineers</li>
+          <li class="flex"><i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>Material Engineers</li>
+          <li class="flex"><i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>Contract Engineers</li>
+        </ul>
+      </div>
+      <!-- Support -->
+      <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-users text-white text-2xl"></i></div>
+        <h3 class="text-xl font-bold text-primary mb-3 text-center">Support Team</h3>
+        <ul class="space-y-2 text-gray-700">
+          <li class="flex"><i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>Transport Economists</li>
+          <li class="flex"><i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>Environmentalists</li>
+          <li class="flex"><i class="fas fa-circle text-secondary text-xs mt-1.5 mr-2"></i>Technicians</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="text-lg text-gray-700 text-center max-w-3xl mx-auto">With our experienced staff and unwavering commitment to excellence, we ensure high-quality project execution at every stage.</p>
+  </div>
+</section>
+
+<!-- ============== Office Facilities ============== -->
+<section class="py-16 bg-gray-100">
+  <div class="container mx-auto px-4">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold text-primary mb-6 text-center">Office Facilities &amp; Equipment</h2>
+      <div class="w-24 h-1 bg-secondary mx-auto mb-10"></div>
+
+      <div class="flex flex-col md:flex-row items-center gap-10">
+        <div class="md:w-1/2">
+          <p class="text-lg text-gray-700 mb-2">HITCON Engineering PLC operates from a fully equipped 40+ m² office with essential facilities for engineering consultancy.</p>
+        </div>
+        <div class="md:w-1/2"><img src="/assets/pics/office.png" alt="Office facilities"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Software ============== -->
+<section class="py-16 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold text-primary mb-6 text-center">Software &amp; In-House Applications</h2>
+      <div class="w-24 h-1 bg-secondary mx-auto mb-10"></div>
+      <p class="text-lg text-gray-700 mb-8 text-center">HITCON Engineering PLC utilizes advanced engineering and project-management software to deliver exceptional results.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+        <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+          <h3 class="text-xl font-bold text-primary mb-4">Design &amp; Planning Software</h3>
+          <ul class="space-y-3 text-gray-700">
+            <li class="flex items-start"><i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>AutoCAD</li>
+            <li class="flex items-start"><i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>In-Roads</li>
+            <li class="flex items-start"><i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>Primavera</li>
+            <li class="flex items-start"><i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>MS Project</li>
+          </ul>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+          <h3 class="text-xl font-bold text-primary mb-4">Bridge &amp; Road Analysis</h3>
+          <ul class="space-y-3 text-gray-700">
+            <li class="flex items-start"><i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>Bridge Management Software (BMS)</li>
+            <li class="flex items-start"><i class="fas fa-check-circle text-secondary mt-1 mr-2"></i>Bridge Maintenance Cost Estimate</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- (Optional staff table section remains commented out) -->
+
+<!-- ===== Footer ===== -->
+<div hx-get="components/footer.html" hx-trigger="load"></div>
+
+<!-- ======================================================
+     NAV store (shared with projects.html)
+     ====================================================== -->
+<script>
+  function navStore(){
+    return{
+      open:false,dark:false,
+      init(){
+        this.dark=localStorage.getItem('darkMode')==='true';
+        document.documentElement.classList.toggle('dark',this.dark);
+      },
+      toggleMenu(){this.open=!this.open;document.body.style.overflow=this.open?'hidden':'';},
+      close(){this.open=false;document.body.style.overflow='';},
+      toggleDark(){
+        this.dark=!this.dark;
+        localStorage.setItem('darkMode',this.dark);
+        document.documentElement.classList.toggle('dark',this.dark);
+      }
+    }
+  }
+</script>
+
+<!-- Lazy-load “loaded” class helper -->
+<script>
+  document.addEventListener('DOMContentLoaded',()=>{
+    if('IntersectionObserver'in window){
+      const imgs=document.querySelectorAll('img[loading="lazy"]');
+      const ob=new IntersectionObserver(entries=>{
+        entries.forEach(e=>{
+          if(e.isIntersecting){e.target.classList.add('loaded');ob.unobserve(e.target);}
         });
-        
-        // Add lazy loading for images
-        document.addEventListener('DOMContentLoaded', () => {
-            if ('IntersectionObserver' in window) {
-                const lazyImages = document.querySelectorAll('img[loading="lazy"]');
-                const imageObserver = new IntersectionObserver((entries) => {
-                    entries.forEach(entry => {
-                        if (entry.isIntersecting) {
-                            const img = entry.target;
-                            img.classList.add('loaded');
-                            imageObserver.unobserve(img);
-                        }
-                    });
-                });
-                
-                lazyImages.forEach(img => {
-                    imageObserver.observe(img);
-                });
-            }
-        });
-    </script>
+      });
+      imgs.forEach(img=>ob.observe(img));
+    }
+  });
+</script>
 </body>
 </html>

@@ -1,358 +1,340 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hitcon Engineering - Excellence in Engineering Solutions</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://unpkg.com/htmx.org@1.9.5"></script>
-    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
-    <link rel="stylesheet" href="assets/style.css">
-    <link rel="stylesheet" href="assets/css/main.css">
-    <script src="assets/js/pageLoader.js"></script>
-    <script src="assets/js/theme.js"></script>
-    <script src="assets/js/mobileMenu.js"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#1a365d',
-                        secondary: '#f97316',
-                        dark: '#0f172a',
-                        light: '#f8fafc'
-                    }
-                }
-            },
-            darkMode: 'class'
-        }
-    </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hitcon Engineering – Excellence in Engineering Solutions</title>
+
+  <!-- Frameworks & icons -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/htmx.org@1.9.5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+  <link  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+
+  <!-- Your bundles -->
+  <link  href="assets/style.css"    rel="stylesheet"/>
+  <link  href="assets/css/main.css" rel="stylesheet"/>
+  <script src="assets/js/pageLoader.js"></script>
+  <script src="assets/js/theme.js"></script><!-- delete if you no longer use it -->
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary:   '#1a365d',
+            secondary: '#f97316',
+            dark:      '#0f172a',
+            light:     '#f8fafc',
+          },
+        },
+      },
+    };
+  </script>
 </head>
+
 <body class="font-sans bg-white dark:bg-gray-900">
-    <!-- TopNavbar -->
-    <div hx-get="components/topNavBar.html" hx-trigger="load"></div>
 
-    <!-- Hero Section -->
-    <section 
-        x-data="{
-            images: [
-                {
-                    url: 'assets/pics/machine nice.jpg',
-                    title: 'HITCON ENGINEERING',
-                    description: 'HITCON Engineering PLC is a consulting firm specializing in development, highways, transport, and bridges. Registered with the Ministry of Works, Infrastructure, and MoFED, it operates from Sarbet Karl Square, Dokimas Building, 2nd floor.'
-                },
+<!-- ══════════════════  TOP SOCIAL BAR + MAIN NAV  ══════════════════ -->
+<div x-data="navigationData()" x-init="init()">
 
-                {
-                    url: 'assets/pics/machine and road nice 1.jpg',
-                    title: 'Infrastructure Development',
-                    description: 'Comprehensive engineering solutions for Ethiopia\'s infrastructure, from concept to completion.'
-                },
-                {
-                    url: 'assets/pics/road nice .jpg',
-                    title: 'Highway Engineering',
-                    description: 'Expert highway design and construction management, ensuring safe and efficient transportation networks.'
-                },
-                {
-                    url: 'assets/pics/bridge nice.jpg',
-                    title: 'Bridge Engineering Excellence',
-                    description: 'Specialized in bridge design and construction supervision, delivering innovative solutions for Ethiopia\'s infrastructure development.'
-                },
-                {
-                    url: 'assets/pics/meeting nicer.jpg',
-                    title: 'Technical Assistance',
-                    description: 'Professional oversight and technical support for major infrastructure projects across Ethiopia.'
-                }
-            ],
-            activeIndex: 0,
-            isTransitioning: false,
-            loadedImages: {},
-            init() {
-                // Preload images
-                this.images.forEach((image, index) => {
-                    const img = new Image();
-                    img.onload = () => {
-                        this.loadedImages[index] = true;
-                    };
-                    img.onerror = () => {
-                        console.error(`Failed to load image: ${image.url}`);
-                        // Fallback to a default image if loading fails
-                        this.images[index].url = 'assets/pics/road nice .jpg';
-                    };
-                    img.src = image.url;
-                });
+  <!-- Social bar -->
+  <div class="bg-primary dark:bg-blue-900 py-2">
+    <div class="container mx-auto px-4 flex justify-end">
+      <div class="flex space-x-4">
+        <a class="text-white hover:text-secondary transition-colors" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a class="text-white hover:text-secondary transition-colors" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a class="text-white hover:text-secondary transition-colors" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a class="text-white hover:text-secondary transition-colors" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
 
-                setInterval(() => {
-                    this.activeIndex = (this.activeIndex + 1) % this.images.length;
-                }, 6000);
-            }
-        }"
-        class="relative h-[600px] overflow-hidden"
-        aria-label="Hero banner with rotating background images"
+  <!-- Sticky nav -->
+  <nav class="bg-white dark:bg-gray-800 shadow-lg sticky top-0 z-30">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-center h-16">
+        <!-- logo -->
+        <a href="index.html" class="flex items-center space-x-3 flex-shrink-0 navbar-logo">
+          <img src="/assets/logo.png" alt="HITCON Logo" class="rounded-full object-cover">
+          <div class="flex items-baseline space-x-1 leading-none logo-text">
+            <span class="font-bold text-primary dark:text-blue-300 text-base sm:text-lg">HITCON</span>
+            <span class="font-semibold text-secondary text-base sm:text-lg">ENGINEERING</span>
+          </div>                  
+        </a>
+
+        <!-- desktop links -->
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="index.html"              class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">HOME</a>
+          <a href="about.html"              class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">ABOUT&nbsp;US</a>
+          <a href="about.html#ourexpertise" class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">SERVICES</a>
+          <a href="projects.html"           class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">PROJECTS</a>
+          <a href="#contact"                class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">CONTACT</a>
+        </div>
+
+        <!-- desktop dark-mode -->
+        <button  @click="toggleDarkMode()"
+                 class="hidden md:flex p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-white transition-colors hover:bg-gray-300 dark:hover:bg-gray-600"
+                 aria-label="Toggle dark mode">
+          <i class="fas" :class="darkMode ? 'fa-sun' : 'fa-moon'"></i>
+        </button>
+
+        <!-- burger -->
+        <button @click="toggleMobileMenu()"
+                class="md:hidden p-2 rounded-md text-primary dark:text-gray-200 hover:text-secondary focus:outline-none focus:ring-2 focus:ring-secondary"
+                aria-label="Toggle mobile menu"
+                :aria-expanded="mobileMenuOpen">
+          <i class="fas text-xl" :class="mobileMenuOpen ? 'fa-times' : 'fa-bars'"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- overlay & slide-in panel -->
+  <div  class="mobile-menu-overlay" :class="{open:mobileMenuOpen}" @click="closeMobileMenu()"></div>
+
+  <div  class="mobile-menu dark:bg-gray-800" :class="{open:mobileMenuOpen}" aria-label="Mobile navigation">
+    <div class="flex justify-between items-center mb-8 pb-4 border-b border-gray-200 dark:border-gray-700">
+      <span class="text-xl font-bold text-primary dark:text-blue-300">MENU</span>
+      <button @click="closeMobileMenu()" class="p-2 text-primary dark:text-gray-200 hover:text-secondary" aria-label="Close">
+        <i class="fas fa-times text-lg"></i>
+      </button>
+    </div>
+
+    <div class="space-y-2 mb-8">
+      <a href="index.html"              class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-home mr-3"></i>HOME</a>
+      <a href="about.html"              class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-info-circle mr-3"></i>ABOUT&nbsp;US</a>
+      <a href="about.html#ourexpertise" class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-cogs mr-3"></i>SERVICES</a>
+      <a href="projects.html"           class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-briefcase mr-3"></i>PROJECTS</a>
+      <a href="#contact"                class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-envelope mr-3"></i>CONTACT</a>
+    </div>
+
+    <button @click="toggleDarkMode()"
+            class="flex items-center w-full py-3 px-4 text-primary dark:text-gray-200 hover:text-secondary border-b border-gray-200 dark:border-gray-700">
+      <i class="fas mr-3" :class="darkMode ? 'fa-sun' : 'fa-moon'"></i>
+      <span x-text="darkMode ? 'Switch to Light Mode' : 'Switch to Dark Mode'"></span>
+    </button>
+
+    <div class="pt-4">
+      <p class="text-sm font-medium text-gray-600 dark:text-gray-400 mb-4">FOLLOW US</p>
+      <div class="flex space-x-6">
+        <a class="text-primary dark:text-gray-200 hover:text-secondary" aria-label="Facebook"><i class="fab fa-facebook-f text-lg"></i></a>
+        <a class="text-primary dark:text-gray-200 hover:text-secondary" aria-label="LinkedIn"><i class="fab fa-linkedin-in text-lg"></i></a>
+        <a class="text-primary dark:text-gray-200 hover:text-secondary" aria-label="Twitter"><i class="fab fa-twitter text-lg"></i></a>
+        <a class="text-primary dark:text-gray-200 hover:text-secondary" aria-label="Instagram"><i class="fab fa-instagram text-lg"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+
+
+<!-- ============================== HERO SECTION ============================== -->
+<section 
+  x-data="{
+    images:[
+      {url:'assets/pics/machine nice.jpg',        title:'HITCON ENGINEERING',        description:`HITCON Engineering PLC is a consulting firm specializing in development, highways, transport, and bridges. Registered with the Ministry of Works, Infrastructure, and MoFED, it operates from Sarbet Karl Square, Dokimas Building, 2nd floor.`},
+      {url:'assets/pics/machine and road nice 1.jpg', title:'Infrastructure Development', description:`Comprehensive engineering solutions for Ethiopia's infrastructure, from concept to completion.`},
+      {url:'assets/pics/road nice .jpg',          title:'Highway Engineering',       description:`Expert highway design and construction management, ensuring safe and efficient transportation networks.`},
+      {url:'assets/pics/bridge nice.jpg',         title:'Bridge Engineering Excellence', description:`Specialized in bridge design and construction supervision, delivering innovative solutions for Ethiopia's infrastructure development.`},
+      {url:'assets/pics/meeting nicer.jpg',       title:'Technical Assistance',      description:`Professional oversight and technical support for major infrastructure projects across Ethiopia.`},
+    ],
+    activeIndex:0, loaded:{},
+    init(){
+      this.images.forEach((img,i)=>{
+        const el=new Image();
+        el.onload=()=>this.loaded[i]=true;
+        el.onerror=()=>{console.error('Failed to load',img.url); this.images[i].url='assets/pics/road nice .jpg';};
+        el.src=img.url;
+      });
+      setInterval(()=>this.activeIndex=(this.activeIndex+1)%this.images.length,6000);
+    }
+  }"
+  class="relative h-[600px] overflow-hidden"
+  aria-label="Hero banner with rotating background images"
+>
+  <!-- loader -->
+  <div x-show="!loaded[activeIndex]" class="absolute inset-0 bg-gray-900/80 flex items-center justify-center z-20">
+    <div class="animate-spin rounded-full h-16 w-16 border-t-4 border-b-4 border-secondary"></div>
+  </div>
+
+  <!-- hero img -->
+  <img :src="images[activeIndex].url" :alt="images[activeIndex].title" class="absolute inset-0 w-full h-full object-cover"/>
+
+  <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/70 z-10"></div>
+  <div class="container mx-auto px-4 h-full flex items-center relative z-10">
+    <div class="max-w-3xl"
+        x-transition:enter="transition ease-out duration-300"
+        x-transition:enter-start="opacity-0 translate-y-4"
+        x-transition:enter-end="opacity-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-200"
+        x-transition:leave-start="opacity-100 translate-y-0"
+        x-transition:leave-end="opacity-0 -translate-y-4"
     >
-        <!-- Loading State -->
-        <div x-show="!loadedImages[activeIndex]" class="absolute inset-0 bg-gray-900 flex items-center justify-center z-20">
-            <div class="animate-spin rounded-full h-16 w-16 border-t-4 border-b-4 border-secondary"></div>
+      <h1 class="text-5xl md:text-6xl font-bold text-white mb-4" x-text="images[activeIndex].title"></h1>
+      <p  class="text-xl text-white mb-8" x-text="images[activeIndex].description"></p>
+      <div class="flex gap-4">
+        <a href="projects.html" class="btn btn-secondary focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2">EXPLORE OUR PROJECTS</a>
+        <a href="about.html"    class="inline-flex items-center px-6 py-3 border-2 border-secondary text-white hover:bg-secondary transition-colors duration-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2">LEARN MORE</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- dots -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex space-x-2 z-10">
+    <template x-for="(_,idx) in images" :key="idx">
+      <button @click="activeIndex=idx"
+              class="w-3 h-3 rounded-full transition-all duration-300"
+              :class="activeIndex===idx?'bg-secondary scale-125':'bg-white/50 hover:bg-white/75'"
+              :aria-label="'Go to slide '+(idx+1)"></button>
+    </template>
+  </div>
+</section>
+
+<!-- ============================= SERVICES (HTMX) ============================ -->
+<div hx-get="components/servicesSection.html" hx-trigger="load"></div>
+
+<!-- ============================== TEAM STATS ================================ -->
+<section class="py-12 bg-white dark:bg-gray-800">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl font-bold text-primary dark:text-blue-300 mb-4">OUR TEAM</h2>
+      <div class="w-24 h-1 bg-secondary mx-auto"></div>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-lg shadow-md">
+        <div class="text-4xl font-bold text-secondary mb-2">31+</div><div class="text-lg font-medium text-primary dark:text-blue-300">Engineers</div>
+      </div>
+      <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-lg shadow-md">
+        <div class="text-4xl font-bold text-secondary mb-2">20+</div><div class="text-lg font-medium text-primary dark:text-blue-300">Inspectors</div>
+      </div>
+      <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-lg shadow-md">
+        <div class="text-4xl font-bold text-secondary mb-2">4</div><div class="text-lg font-medium text-primary dark:text-blue-300">Hydrologists</div>
+      </div>
+      <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-lg shadow-md">
+        <div class="text-4xl font-bold text-secondary mb-2">3+</div><div class="text-lg font-medium text-primary dark:text-blue-300">Environmentalists</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================ ABOUT =================================== -->
+<section class="py-16 bg-gray-100 dark:bg-gray-900" x-data="{expanded:false}">
+  <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+    <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+      <h2 class="text-3xl font-bold text-primary dark:text-blue-300 mb-4">INNOVATIVE ENGINEERING SOLUTIONS</h2>
+      <div class="w-24 h-1 bg-secondary mb-6"></div>
+
+      <p class="text-gray-700 dark:text-gray-300 mb-4">HITCON Engineering is a premier multidisciplinary engineering firm with extensive experience in Structures, Transportation Infrastructure, Energy, Water Resources, and Environmental Engineering.</p>
+      <p class="text-gray-700 dark:text-gray-300 mb-4">Since our founding, we have been providing exceptional Architectural &amp; Engineering Services and Development Consulting Services globally, implementing projects across Asia, the Middle East, Europe, Africa, and the Americas.</p>
+      <p class="text-gray-700 dark:text-gray-300 mb-6">Our team of highly qualified professionals is committed to delivering innovative and sustainable solutions that exceed client expectations.</p>
+
+      <template x-if="expanded">
+        <p class="text-gray-700 dark:text-gray-300 mb-6">HITCON takes pride in adopting cutting-edge technologies, fostering collaborative partnerships, and staying ahead of the curve in a rapidly evolving global engineering landscape.</p>
+      </template>
+
+      <button @click="expanded=!expanded" class="btn btn-primary" x-text="expanded?'SHOW LESS':'LEARN MORE'" aria-expanded="expanded.toString()"></button>
+    </div>
+
+    <div class="md:w-1/2">
+      <img class="lazy-load rounded-lg shadow-lg" data-src="assets/pics/pole poster awful.jpg" alt="HITCON Engineering team working on a project" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PROJECTS GRID =============================== -->
+<section class="py-16 bg-white dark:bg-gray-800" x-data="{hoverIndex:null}">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl font-bold text-primary dark:text-blue-300 mb-4">FEATURED PROJECTS</h2>
+      <div class="w-24 h-1 bg-secondary mx-auto"></div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- card 1 -->
+      <div class="group relative overflow-hidden rounded-lg shadow-lg" @mouseenter="hoverIndex=0" @mouseleave="hoverIndex=null" tabindex="0">
+        <img class="lazy-load w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110" data-src="assets/pics/machine and road nice.jpg" alt="Road Safety Works project" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-70"></div>
+        <div class="absolute bottom-0 left-0 p-6">
+          <h3 class="text-xl font-bold text-white mb-2">Road Safety Works: Adigrat, Combolcha &amp; Alemgena</h3>
+          <p class="text-gray-200">Construction Supervision Services</p>
         </div>
-
-        <!-- Hero Image -->
-        <img 
-            :src="images[activeIndex].url"
-            :alt="images[activeIndex].title"
-            class="absolute inset-0 w-full h-full object-cover"
-        >
-
-        <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/70 transition-opacity z-10"></div>
-        <div class="container mx-auto px-4 h-full flex items-center relative z-10">
-            <div class="max-w-3xl" 
-                x-transition:enter="transition ease-out duration-300"
-                x-transition:enter-start="opacity-0 transform translate-y-4"
-                x-transition:enter-end="opacity-100 transform translate-y-0"
-                x-transition:leave="transition ease-in duration-200"
-                x-transition:leave-start="opacity-100 transform translate-y-0"
-                x-transition:leave-end="opacity-0 transform -translate-y-4"
-            >
-                <h1 class="text-5xl md:text-6xl font-bold text-white mb-4" x-text="images[activeIndex].title"></h1>
-                <p class="text-xl text-white mb-8" x-text="images[activeIndex].description"></p>
-                <div class="flex gap-4">
-                    <a href="projects.html" class="btn btn-secondary focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2">
-                        EXPLORE OUR PROJECTS
-                    </a>
-                    <a href="about.html" class="inline-flex items-center px-6 py-3 border-2 border-secondary text-white !text-white hover:bg-secondary hover:!text-white transition-colors duration-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2">
-                        LEARN MORE
-                    </a>
-                </div>
-            </div>
+        <div class="absolute inset-0 bg-primary bg-opacity-80 flex items-center justify-center transition-opacity duration-300" :class="hoverIndex===0?'opacity-100':'opacity-0'">
+          <a href="projects.html" class="btn btn-secondary">View Project</a>
         </div>
-        
-        <!-- Image Navigation Dots -->
-        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex space-x-2 z-10">
-            <template x-for="(image, index) in images" :key="index">
-                <button 
-                    @click="activeIndex = index"
-                    class="w-3 h-3 rounded-full transition-all duration-300"
-                    :class="activeIndex === index ? 'bg-secondary scale-125' : 'bg-white/50 hover:bg-white/75'"
-                    :aria-label="'Go to slide ' + (index + 1)"
-                ></button>
-            </template>
+      </div>
+
+      <!-- card 2 -->
+      <div class="group relative overflow-hidden rounded-lg shadow-lg" @mouseenter="hoverIndex=1" @mouseleave="hoverIndex=null" tabindex="0">
+        <img class="lazy-load w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110" data-src="assets/pics/machine and road nice 2.jpg" alt="Koshe – Mito – Werabe" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-70"></div>
+        <div class="absolute bottom-0 left-0 p-6">
+          <h3 class="text-xl font-bold text-white mb-2">Koshe – Mito – Werabe Design &amp; Build Supervision</h3>
+          <p class="text-gray-200">Construction Supervision Services</p>
         </div>
-    </section>
-
-    <!-- Our Services -->
-    <div hx-get="components/servicesSection.html" hx-trigger="load"></div>
-
-    <!-- Team Stats Section -->
-    <section class="py-12 bg-white dark:bg-gray-800">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold text-primary dark:text-blue-300 mb-4">OUR TEAM</h2>
-                <div class="w-24 h-1 bg-secondary mx-auto"></div>
-            </div>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-                <!-- Stat 1 -->
-                <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-lg shadow-md">
-                    <div class="text-4xl font-bold text-secondary mb-2">31+</div>
-                    <div class="text-lg font-medium text-primary dark:text-blue-300">Engineers</div>
-                </div>
-                
-                <!-- Stat 2 -->
-                <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-lg shadow-md">
-                    <div class="text-4xl font-bold text-secondary mb-2">20+</div>
-                    <div class="text-lg font-medium text-primary dark:text-blue-300">Inspectors</div>
-                </div>
-                
-                <!-- Stat 3 -->
-                <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-lg shadow-md">
-                    <div class="text-4xl font-bold text-secondary mb-2">4</div>
-                    <div class="text-lg font-medium text-primary dark:text-blue-300">Hydrologists</div>
-                </div>
-                
-                <!-- Stat 4 -->
-                <div class="p-6 bg-gray-50 dark:bg-gray-700 rounded-lg shadow-md">
-                    <div class="text-4xl font-bold text-secondary mb-2">3+</div>
-                    <div class="text-lg font-medium text-primary dark:text-blue-300">Environmentalists</div>
-                </div>
-            </div>
+        <div class="absolute inset-0 bg-primary bg-opacity-80 flex items-center justify-center transition-opacity duration-300" :class="hoverIndex===1?'opacity-100':'opacity-0'">
+          <a href="projects.html" class="btn btn-secondary">View Project</a>
         </div>
-    </section>
+      </div>
 
-    <!-- About Section -->
-    <section class="py-16 bg-gray-100 dark:bg-gray-900" x-data="{ expanded: false }">
-        <div class="container mx-auto px-4">
-            <div class="flex flex-col md:flex-row items-center">
-                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
-                    <h2 class="text-3xl font-bold text-primary dark:text-blue-300 mb-4">INNOVATIVE ENGINEERING SOLUTIONS</h2>
-                    <div class="w-24 h-1 bg-secondary mb-6"></div>
-                    <p class="text-gray-700 dark:text-gray-300 mb-4">
-                        HITCON Engineering is a premier multidisciplinary engineering firm with extensive experience in Structures, Transportation Infrastructure, Energy, Water Resources, and Environmental Engineering.
-                    </p>
-                    <p class="text-gray-700 dark:text-gray-300 mb-4">
-                        Since our founding, we have been providing exceptional Architectural & Engineering Services and Development Consulting Services globally, implementing projects across Asia, the Middle East, Europe, Africa, and the Americas.
-                    </p>
-                    <p class="text-gray-700 dark:text-gray-300 mb-6">
-                        Our team of highly qualified professionals is committed to delivering innovative and sustainable solutions that exceed client expectations.
-                    </p>
-                    <template x-if="expanded">
-                        <p class="text-gray-700 dark:text-gray-300 mb-6 transition-all duration-300 ease-in-out">
-                            HITCON takes pride in adopting cutting-edge technologies, fostering collaborative partnerships, and staying ahead of the curve in a rapidly evolving global engineering landscape.
-                        </p>
-                    </template>
-                    <button 
-                        @click="expanded = !expanded"
-                        class="btn btn-primary"
-                        x-text="expanded ? 'SHOW LESS' : 'LEARN MORE'"
-                        aria-expanded="expanded ? 'true' : 'false'"
-                    ></button>
-                </div>
-                <div class="md:w-1/2">
-                    <img 
-                        class="lazy-load rounded-lg shadow-lg"
-                        data-src="assets/pics/pole poster awful.jpg" 
-                        alt="HITCON Engineering team working on a project" 
-                        loading="lazy"
-                    >
-                </div>
-            </div>
+      <!-- card 3 -->
+      <div class="group relative overflow-hidden rounded-lg shadow-lg" @mouseenter="hoverIndex=2" @mouseleave="hoverIndex=null" tabindex="0">
+        <img class="lazy-load w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110" data-src="assets/pics/meeting nicer.jpg" alt="Road Management Support" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-70"></div>
+        <div class="absolute bottom-0 left-0 p-6">
+          <h3 class="text-xl font-bold text-white mb-2">Road Management Support: Adigrat &amp; Gonder</h3>
+          <p class="text-gray-200">Technical Assistance Services</p>
         </div>
-    </section>
-
-    <!-- Projects Showcase -->
-    <section class="py-16 bg-white dark:bg-gray-800">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold text-primary dark:text-blue-300 mb-4">FEATURED PROJECTS</h2>
-                <div class="w-24 h-1 bg-secondary mx-auto"></div>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" x-data="{
-                hoverIndex: null
-            }">
-  
-                <!-- Project 1 -->
-                <div 
-                    class="group relative overflow-hidden rounded-lg shadow-lg" 
-                    @mouseenter="hoverIndex = 0" 
-                    @mouseleave="hoverIndex = null"
-                    @focus="hoverIndex = 0"
-                    @blur="hoverIndex = null"
-                    tabindex="0"
-                >
-                    <img 
-                        class="lazy-load w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
-                        data-src="assets/pics/machine and road nice.jpg" 
-                        alt="Road Safety Works project in Adigrat, Combolcha & Alemgena" 
-                        loading="lazy"
-                    >
-                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-70"></div>
-                    <div class="absolute bottom-0 left-0 p-6">
-                        <h3 class="text-xl font-bold text-white mb-2">Road Safety Works: Adigrat, Combolcha & Alemgena</h3>
-                        <p class="text-gray-200">Construction Supervision Services</p>
-                    </div>
-                    <div 
-                        class="absolute inset-0 bg-primary bg-opacity-80 flex items-center justify-center transition-opacity duration-300"
-                        :class="hoverIndex === 0 ? 'opacity-100' : 'opacity-0'"
-                    >
-                        <a 
-                            href="projects.html" 
-                            class="btn btn-secondary"
-                        >
-                            View Project
-                        </a>
-                    </div>
-                </div>
-  
-                <!-- Project 2 -->
-                <div 
-                    class="group relative overflow-hidden rounded-lg shadow-lg" 
-                    @mouseenter="hoverIndex = 1" 
-                    @mouseleave="hoverIndex = null"
-                    @focus="hoverIndex = 1"
-                    @blur="hoverIndex = null"
-                    tabindex="0"
-                >
-                    <img 
-                        class="lazy-load w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
-                        data-src="assets/pics/machine and road nice 2.jpg" 
-                        alt="Koshe – Mito – Werabe Design & Build Supervision project" 
-                        loading="lazy"
-                    >
-                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-70"></div>
-                    <div class="absolute bottom-0 left-0 p-6">
-                        <h3 class="text-xl font-bold text-white mb-2">Koshe – Mito – Werabe Design & Build Supervision</h3>
-                        <p class="text-gray-200">Construction Supervision Services</p>
-                    </div>
-                    <div 
-                        class="absolute inset-0 bg-primary bg-opacity-80 flex items-center justify-center transition-opacity duration-300"
-                        :class="hoverIndex === 1 ? 'opacity-100' : 'opacity-0'"
-                    >
-                        <a 
-                            href="projects.html" 
-                            class="btn btn-secondary"
-                        >
-                            View Project
-                        </a>
-                    </div>
-                </div>
-  
-                <!-- Project 3 -->
-                <div 
-                    class="group relative overflow-hidden rounded-lg shadow-lg" 
-                    @mouseenter="hoverIndex = 2" 
-                    @mouseleave="hoverIndex = null"
-                    @focus="hoverIndex = 2"
-                    @blur="hoverIndex = null"
-                    tabindex="0"
-                >
-                    <img 
-                        class="lazy-load w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
-                        data-src="assets/pics/meeting nicer.jpg" 
-                        alt="Road Management Support project in Adigrat & Gonder" 
-                        loading="lazy"
-                    >
-                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-70"></div>
-                    <div class="absolute bottom-0 left-0 p-6">
-                        <h3 class="text-xl font-bold text-white mb-2">Road Management Support: Adigrat & Gonder</h3>
-                        <p class="text-gray-200">Technical Assistance Services</p>
-                    </div>
-                    <div 
-                        class="absolute inset-0 bg-primary bg-opacity-80 flex items-center justify-center transition-opacity duration-300"
-                        :class="hoverIndex === 2 ? 'opacity-100' : 'opacity-0'"
-                    >
-                        <a 
-                            href="projects.html" 
-                            class="btn btn-secondary"
-                        >
-                            View Project
-                        </a>
-                    </div>
-                </div>
-            </div>
-  
-            <div class="text-center mt-12">
-                <a 
-                    href="projects.html" 
-                    class="btn btn-primary"
-                >
-                    VIEW ALL PROJECTS
-                </a>
-            </div>
+        <div class="absolute inset-0 bg-primary bg-opacity-80 flex items-center justify-center transition-opacity duration-300" :class="hoverIndex===2?'opacity-100':'opacity-0'">
+          <a href="projects.html" class="btn btn-secondary">View Project</a>
         </div>
-    </section>
+      </div>
+    </div>
 
-    <!-- Call to Action -->
-    <section class="py-20 bg-primary dark:bg-gray-900 text-white">
-        <div class="container mx-auto px-4 text-center">
-            <h2 class="text-3xl font-bold mb-6">READY TO WORK WITH US?</h2>
-            <p class="text-xl mb-8 max-w-3xl mx-auto">Let's discuss how HITCON Engineering can help bring your project to life with our innovative engineering solutions.</p>
-            <a 
-                href="#contact" 
-                class="btn btn-secondary"
-            >
-                CONTACT US TODAY
-            </a>
-        </div>
-    </section>
+    <div class="text-center mt-12">
+      <a href="projects.html" class="btn btn-primary">VIEW ALL PROJECTS</a>
+    </div>
+  </div>
+</section>
 
-    <!-- Footer Section -->
-    <div hx-get="components/footer.html" hx-trigger="load"></div>
+<!-- ============================ CALL TO ACTION ============================= -->
+<section class="py-20 bg-primary dark:bg-gray-900 text-white">
+  <div class="container mx-auto px-4 text-center">
+    <h2 class="text-3xl font-bold mb-6">READY TO WORK WITH US?</h2>
+    <p class="text-xl mb-8 max-w-3xl mx-auto">Let's discuss how HITCON Engineering can help bring your project to life with our innovative engineering solutions.</p>
+    <a href="#contact" class="btn btn-secondary">CONTACT US TODAY</a>
+  </div>
+</section>
+
+<!-- ============================== FOOTER (HTMX) ============================ -->
+<div hx-get="components/footer.html" hx-trigger="load"></div>
+
+
+<!-- Alpine store -->
+<script>
+  function navigationData(){
+    return{
+      mobileMenuOpen:false,
+      darkMode:false,
+
+      init(){
+        const stored=localStorage.getItem('darkMode');
+        this.darkMode= stored?stored==='true':window.matchMedia('(prefers-color-scheme: dark)').matches;
+        this.applyDark();
+      },
+
+      toggleMobileMenu(){
+        this.mobileMenuOpen=!this.mobileMenuOpen;
+        document.body.style.overflow=this.mobileMenuOpen?'hidden':'';
+      },
+      closeMobileMenu(){ this.mobileMenuOpen=false; document.body.style.overflow=''; },
+
+      toggleDarkMode(){ this.darkMode=!this.darkMode; this.persist(); this.applyDark(); },
+      applyDark(){ document.documentElement.classList.toggle('dark',this.darkMode); },
+      persist(){ localStorage.setItem('darkMode',this.darkMode); },
+    }
+  }
+</script>
 </body>
 </html>
