@@ -57,86 +57,102 @@
 
 <body class="font-sans bg-white dark:bg-gray-900">
 
-<!-- ═════════════════  NAVIGATION + SOCIAL BAR  ═════════════════ -->
-<div x-data="navStore()" x-init="init()">
-  <!-- Social strip -->
+<!-- ══════════════════  TOP SOCIAL BAR + MAIN NAV  ══════════════════ -->
+<div x-data="navigationData()" x-init="init()">
+
+  <!-- Social bar -->
   <div class="bg-primary dark:bg-blue-900 py-2">
     <div class="container mx-auto px-4 flex justify-end">
-      <div class="flex space-x-4 text-white">
-        <a aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-        <a aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <div class="flex space-x-4">
+        <a class="text-white hover:text-secondary transition-colors" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a class="text-white hover:text-secondary transition-colors" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a class="text-white hover:text-secondary transition-colors" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a class="text-white hover:text-secondary transition-colors" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
       </div>
     </div>
   </div>
 
-  <!-- Main nav -->
+  <!-- Sticky nav -->
   <nav class="bg-white dark:bg-gray-800 shadow-lg sticky top-0 z-30">
     <div class="container mx-auto px-4">
       <div class="flex justify-between items-center h-16">
         <!-- logo -->
-        <a href="index.html" class="flex items-center space-x-2 navbar-logo flex-shrink-0">
-          <img src="/assets/logo.png" alt="Hitcon logo" class="rounded-full object-cover">
-          <div class="flex items-baseline space-x-1 leading-none">
+        <a href="index.html" class="flex items-center space-x-3 flex-shrink-0 navbar-logo">
+          <img src="/assets/logo.png" alt="HITCON Logo" class="rounded-full object-cover">
+          <div class="flex items-baseline space-x-1 leading-none logo-text">
             <span class="font-bold text-primary dark:text-blue-300 text-base sm:text-lg">HITCON</span>
-            <span class="font-semibold text-secondary text-sm sm:text-base tracking-wide">ENGINEERING</span>
-          </div>
+            <span class="font-semibold text-secondary text-base sm:text-lg">ENGINEERING</span>
+          </div>                  
         </a>
 
         <!-- desktop links -->
-        <div class="hidden md:flex items-center space-x-8">
+        <div class="hidden lg:flex items-center space-x-8">
           <a href="index.html"              class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">HOME</a>
           <a href="about.html"              class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">ABOUT&nbsp;US</a>
           <a href="about.html#ourexpertise" class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">SERVICES</a>
           <a href="projects.html"           class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">PROJECTS</a>
           <a href="#contact"                class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">CONTACT</a>
+          <a href="https://hitcon1.com:2096" target="_blank" rel="noopener" title="Staff email login – sign in with your full email address"
+             class="inline-flex items-center px-4 py-1.5 border-2 border-secondary text-secondary rounded-lg text-sm font-semibold hover:bg-secondary hover:text-white transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2 dark:focus:ring-offset-gray-800">
+            <i class="fas fa-sign-in-alt mr-2"></i>LOGIN</a>
         </div>
 
         <!-- desktop dark-mode -->
-        <button @click="toggleDark()"
-                class="hidden md:flex p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-white
-                       hover:bg-gray-300 dark:hover:bg-gray-600"
-                aria-label="Toggle dark mode">
-          <i class="fas" :class="dark ? 'fa-sun' : 'fa-moon'"></i>
+        <button  @click="toggleDarkMode()"
+                 class="hidden lg:flex p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-white transition-colors hover:bg-gray-300 dark:hover:bg-gray-600"
+                 aria-label="Toggle dark mode">
+          <i class="fas" :class="darkMode ? 'fa-sun' : 'fa-moon'"></i>
         </button>
 
         <!-- burger -->
-        <button @click="toggleMenu()"
-                class="md:hidden p-2 rounded-md text-primary dark:text-gray-200 hover:text-secondary focus:ring-2
-                       focus:ring-secondary" aria-label="Toggle menu">
-          <i class="fas text-xl" :class="open ? 'fa-times' : 'fa-bars'"></i>
+        <button @click="toggleMobileMenu()"
+                class="lg:hidden p-2 rounded-md text-primary dark:text-gray-200 hover:text-secondary focus:outline-none focus:ring-2 focus:ring-secondary"
+                aria-label="Toggle mobile menu"
+                :aria-expanded="mobileMenuOpen">
+          <i class="fas text-xl" :class="mobileMenuOpen ? 'fa-times' : 'fa-bars'"></i>
         </button>
       </div>
     </div>
   </nav>
 
-  <!-- mobile drawer -->
-  <div class="mobile-menu-overlay" :class="{open}" @click="close()"></div>
+  <!-- overlay & slide-in panel -->
+  <div  class="mobile-menu-overlay" :class="{open:mobileMenuOpen}" @click="closeMobileMenu()"></div>
 
-  <div class="mobile-menu dark:bg-gray-800" :class="{open}">
+  <div  class="mobile-menu dark:bg-gray-800" :class="{open:mobileMenuOpen}" aria-label="Mobile navigation">
     <div class="flex justify-between items-center mb-8 pb-4 border-b border-gray-200 dark:border-gray-700">
       <span class="text-xl font-bold text-primary dark:text-blue-300">MENU</span>
-      <button @click="close()" class="p-2 text-primary dark:text-gray-200">
-        <i class="fas fa-times"></i>
+      <button @click="closeMobileMenu()" class="p-2 text-primary dark:text-gray-200 hover:text-secondary" aria-label="Close">
+        <i class="fas fa-times text-lg"></i>
       </button>
     </div>
 
-    <nav class="space-y-2 mb-8">
-      <a href="index.html"              class="block py-3 px-4" @click="close()">HOME</a>
-      <a href="about.html"              class="block py-3 px-4" @click="close()">ABOUT&nbsp;US</a>
-      <a href="about.html#ourexpertise" class="block py-3 px-4" @click="close()">SERVICES</a>
-      <a href="projects.html"           class="block py-3 px-4" @click="close()">PROJECTS</a>
-      <a href="#contact"                class="block py-3 px-4" @click="close()">CONTACT</a>
-    </nav>
+    <div class="space-y-2 mb-8">
+      <a href="index.html"              class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-home mr-3"></i>HOME</a>
+      <a href="about.html"              class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-info-circle mr-3"></i>ABOUT&nbsp;US</a>
+      <a href="about.html#ourexpertise" class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-cogs mr-3"></i>SERVICES</a>
+      <a href="projects.html"           class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-briefcase mr-3"></i>PROJECTS</a>
+      <a href="#contact"                class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-envelope mr-3"></i>CONTACT</a>
+      <a href="https://hitcon1.com:2096" target="_blank" rel="noopener" title="Staff email login – sign in with your full email address" class="mobile-menu-item py-3 px-4 block text-secondary font-semibold border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-sign-in-alt mr-3"></i>LOGIN</a>
+    </div>
 
-    <button @click="toggleDark()" class="w-full py-3 px-4 flex items-center">
-      <i class="fas mr-3" :class="dark ? 'fa-sun' : 'fa-moon'"></i>
-      <span x-text="dark ? 'Switch to Light Mode' : 'Switch to Dark Mode'"></span>
+    <button @click="toggleDarkMode()"
+            class="flex items-center w-full py-3 px-4 text-primary dark:text-gray-200 hover:text-secondary border-b border-gray-200 dark:border-gray-700">
+      <i class="fas mr-3" :class="darkMode ? 'fa-sun' : 'fa-moon'"></i>
+      <span x-text="darkMode ? 'Switch to Light Mode' : 'Switch to Dark Mode'"></span>
     </button>
+
+    <div class="pt-4">
+      <p class="text-sm font-medium text-gray-600 dark:text-gray-400 mb-4">FOLLOW US</p>
+      <div class="flex space-x-6">
+        <a class="text-primary dark:text-gray-200 hover:text-secondary" aria-label="Facebook"><i class="fab fa-facebook-f text-lg"></i></a>
+        <a class="text-primary dark:text-gray-200 hover:text-secondary" aria-label="LinkedIn"><i class="fab fa-linkedin-in text-lg"></i></a>
+        <a class="text-primary dark:text-gray-200 hover:text-secondary" aria-label="Twitter"><i class="fab fa-twitter text-lg"></i></a>
+        <a class="text-primary dark:text-gray-200 hover:text-secondary" aria-label="Instagram"><i class="fab fa-instagram text-lg"></i></a>
+      </div>
+    </div>
   </div>
 </div>
-<!-- ═══════════════════════════════════════════ -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
 
 <!-- ============== Page-header with parallax ============== -->
 <section class="relative h-[400px] bg-cover bg-center"
@@ -510,20 +526,26 @@
      NAV store (shared with projects.html)
      ====================================================== -->
 <script>
-  function navStore(){
+  function navigationData(){
     return{
-      open:false,dark:false,
+      mobileMenuOpen:false,
+      darkMode:false,
+
       init(){
-        this.dark=localStorage.getItem('darkMode')==='true';
-        document.documentElement.classList.toggle('dark',this.dark);
+        const stored=localStorage.getItem('darkMode');
+        this.darkMode= stored?stored==='true':window.matchMedia('(prefers-color-scheme: dark)').matches;
+        this.applyDark();
       },
-      toggleMenu(){this.open=!this.open;document.body.style.overflow=this.open?'hidden':'';},
-      close(){this.open=false;document.body.style.overflow='';},
-      toggleDark(){
-        this.dark=!this.dark;
-        localStorage.setItem('darkMode',this.dark);
-        document.documentElement.classList.toggle('dark',this.dark);
-      }
+
+      toggleMobileMenu(){
+        this.mobileMenuOpen=!this.mobileMenuOpen;
+        document.body.style.overflow=this.mobileMenuOpen?'hidden':'';
+      },
+      closeMobileMenu(){ this.mobileMenuOpen=false; document.body.style.overflow=''; },
+
+      toggleDarkMode(){ this.darkMode=!this.darkMode; this.persist(); this.applyDark(); },
+      applyDark(){ document.documentElement.classList.toggle('dark',this.darkMode); },
+      persist(){ localStorage.setItem('darkMode',this.darkMode); },
     }
   }
 </script>

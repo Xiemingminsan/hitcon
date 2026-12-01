@@ -65,24 +65,27 @@
         </a>
 
         <!-- desktop links -->
-        <div class="hidden md:flex items-center space-x-8">
+        <div class="hidden lg:flex items-center space-x-8">
           <a href="index.html"              class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">HOME</a>
           <a href="about.html"              class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">ABOUT&nbsp;US</a>
           <a href="about.html#ourexpertise" class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">SERVICES</a>
           <a href="projects.html"           class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">PROJECTS</a>
           <a href="#contact"                class="nav-link text-primary dark:text-gray-200 hover:text-secondary font-medium">CONTACT</a>
+          <a href="https://hitcon1.com:2096" target="_blank" rel="noopener" title="Staff email login – sign in with your full email address"
+             class="inline-flex items-center px-4 py-1.5 border-2 border-secondary text-secondary rounded-lg text-sm font-semibold hover:bg-secondary hover:text-white transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2 dark:focus:ring-offset-gray-800">
+            <i class="fas fa-sign-in-alt mr-2"></i>LOGIN</a>
         </div>
 
         <!-- desktop dark-mode -->
         <button  @click="toggleDarkMode()"
-                 class="hidden md:flex p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-white transition-colors hover:bg-gray-300 dark:hover:bg-gray-600"
+                 class="hidden lg:flex p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-white transition-colors hover:bg-gray-300 dark:hover:bg-gray-600"
                  aria-label="Toggle dark mode">
           <i class="fas" :class="darkMode ? 'fa-sun' : 'fa-moon'"></i>
         </button>
 
         <!-- burger -->
         <button @click="toggleMobileMenu()"
-                class="md:hidden p-2 rounded-md text-primary dark:text-gray-200 hover:text-secondary focus:outline-none focus:ring-2 focus:ring-secondary"
+                class="lg:hidden p-2 rounded-md text-primary dark:text-gray-200 hover:text-secondary focus:outline-none focus:ring-2 focus:ring-secondary"
                 aria-label="Toggle mobile menu"
                 :aria-expanded="mobileMenuOpen">
           <i class="fas text-xl" :class="mobileMenuOpen ? 'fa-times' : 'fa-bars'"></i>
@@ -108,6 +111,7 @@
       <a href="about.html#ourexpertise" class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-cogs mr-3"></i>SERVICES</a>
       <a href="projects.html"           class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-briefcase mr-3"></i>PROJECTS</a>
       <a href="#contact"                class="mobile-menu-item py-3 px-4 block text-primary dark:text-gray-200 border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-envelope mr-3"></i>CONTACT</a>
+      <a href="https://hitcon1.com:2096" target="_blank" rel="noopener" title="Staff email login – sign in with your full email address" class="mobile-menu-item py-3 px-4 block text-secondary font-semibold border-b dark:border-gray-700" @click="closeMobileMenu()"><i class="fas fa-sign-in-alt mr-3"></i>LOGIN</a>
     </div>
 
     <button @click="toggleDarkMode()"
